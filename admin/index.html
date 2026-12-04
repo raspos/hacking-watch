@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hacking워치 관리자</title>
+<style>
+body{margin:0;font:14px/1.5 "Malgun Gothic",system-ui,sans-serif;background:#f4f3ef;color:#16181c}
+header{background:#0b0e13;color:#fff;padding:10px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header b{font-size:16px} header button{background:#ff5a36;color:#fff;border:0;border-radius:6px;padding:6px 10px;cursor:pointer}
+nav{display:flex;gap:4px;padding:8px 18px;background:#fff;border-bottom:1px solid #ddd;flex-wrap:wrap}
+nav button{border:1px solid #ccc;background:#fff;border-radius:6px;padding:5px 10px;cursor:pointer} nav button.on{background:#16181c;color:#fff}
+main{padding:16px 18px;max-width:1200px} table{border-collapse:collapse;width:100%;background:#fff} td,th{border-bottom:1px solid #e5e2da;padding:6px 8px;text-align:left;font-size:13px;vertical-align:top}
+textarea{width:100%;min-height:420px;font:12px Consolas,monospace} input,select{font:inherit;padding:4px 6px} .row{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0;align-items:center}
+.box{background:#fff;border:1px solid #ddd;border-radius:8px;padding:12px;margin-bottom:12px} pre{background:#111;color:#ddd;padding:10px;overflow:auto;max-height:340px;font-size:12px}
+.muted{color:#777} .err{color:#c0392b} button.s{padding:3px 8px;cursor:pointer}
+</style></head><body>
+<header><b>Hacking워치 관리자</b><span class="muted" id="st"></span>
+<button data-run="collect">자동 수집 실행</button><button data-run="build">연결·빌드</button><button data-run="test">테스트</button>
+<a href="#" id="dlc" style="color:#fff">CSV</a><a href="#" id="dlj" style="color:#fff">JSON</a></header>
+<nav id="nav"><button data-v="list" class="on">사고 목록</button><button data-v="edit">사고 등록·수정</button><button data-v="damage">피해 규모 변경</button>
+<button data-v="merge">병합·출처·검증</button><button data-v="cand">뉴스 검토 대기</button><button data-v="logs">수집 로그</button></nav>
+<main id="m"></main>
+<script>
+const T=new URLSearchParams(location.search).get('token');let S=null;
+dlc.href='/download/incidents.csv?token='+T;dlj.href='/download/incidents.json?token='+T;
+const api=(p,b)=>fetch(p,{method:'POST',headers:{'X-Admin-Token':T,'Content-Type':'application/json'},body:JSON.stringify(b||{})}).then(r=>r.json());
+const e=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function load(){S=await api('/api/state');st.textContent=`사고 ${S.db.incidents.length} · 검토 대기 ${S.candidates.items.filter(c=>c.status=='pending').length} · DB ${S.db.updated}`}
+const opts=(a,v)=>a.map(x=>`<option ${x==v?'selected':''}>${e(x)}</option>`).join('');
+const incOpts=()=>S.db.incidents.filter(i=>!i.hidden).map(i=>`<option value="${i.id}">${i.id} ${e(i.company)} — ${e(i.title).slice(0,30)}</option>`).join('');
+const V={
+list:()=>`<table><tr><th>ID</th><th>기업</th><th>공개일</th><th>인원</th><th>건수</th><th>상태</th><th>검증</th><th>출처</th><th></th></tr>${S.db.incidents.map(i=>`<tr style="${i.hidden?'opacity:.4':''}"><td>${i.id}</td><td>${e(i.company)}<br><span class="muted">${e(i.title)}</span></td><td>${i.dates.disclosed||''}</td><td>${i.damage.people?.current??'미공개'}</td><td>${i.damage.records?.current??''}</td><td>${e(i.status)}</td><td>${e(i.verification)}</td><td>${i.sources.length}</td><td><button class="s" onclick="edit('${i.id}')">수정</button></td></tr>`).join('')}</table>`,
+edit:(id)=>{const blank={id:'',company:'',sector:'은행',group:'',aliases:[],title:'',summary:'',dates:{occurred:null,intrusion_est:null,detected:null,reported:null,disclosed:null},damage:{people:null,records:null,money_krw:null,downtime_hours:null},data_types:[],attack_type:'미확인',attack_path:null,attacker:null,response:[],authority:[],status:'조사 중',verification:'확인 중',sources:[],last_checked:'',notes:'',legal_note:null};
+ const inc=id?S.db.incidents.find(i=>i.id==id):blank;
+ return `<div class="box"><p class="muted">피해 수치는 여기서 바꾸지 말고 '피해 규모 변경'에서 이력으로 추가하세요. 값: 업권 ${S.enums.sectors.join('/')} · 공격 ${S.enums.attack.join('/')} · 검증 ${S.enums.verifs.join('/')} · 상태 ${S.enums.statuses.join('/')}</p>
+ <textarea id="js">${e(JSON.stringify(inc,null,1))}</textarea><div class="row"><button onclick="saveInc()">저장(${id?'수정':'신규 등록'})</button><span id="msg"></span></div></div>`},
+damage:()=>`<div class="box"><div class="row"><select id="di">${incOpts()}</select><select id="dk"><option value="people">유출 인원(명)</option><option value="records">유출 건수(건)</option><option value="money_krw">금전 피해(원)</option><option value="downtime_hours">서비스 중단(시간)</option></select>
+ <input id="dd" type="date"><input id="dv" type="number" placeholder="값"><select id="dkind"><option>최초 발표</option><option>추가 피해</option><option>재조사 정정</option></select>
+ <label><input type="checkbox" id="da">약</label></div><div class="row"><input id="dn" placeholder="변경 사유" size="60"><input id="du" placeholder="근거 기사 URL" size="50"><input id="dt" placeholder="기사 제목" size="30"><input id="do" placeholder="언론사" size="8"></div>
+ <button onclick="addDmg()">이력 추가</button> <span id="msg"></span><p class="muted">추가 피해 = 새 공격으로 늘어난 피해 / 재조사 정정 = 같은 사고의 집계 정정. 기존 값은 지워지지 않습니다.</p></div>`,
+merge:()=>`<div class="box"><h3>중복 사고 병합</h3><div class="row"><select id="mf">${incOpts()}</select> 을(를) <select id="mi">${incOpts()}</select> 에 병합 <button onclick="merge()">병합</button></div></div>
+ <div class="box"><h3>출처 추가</h3><div class="row"><select id="si">${incOpts()}</select><input id="st1" placeholder="제목" size="40"><input id="so" placeholder="언론사/기관" size="10"><input id="su" placeholder="URL" size="40"><input id="sd" type="date"><button onclick="addSrc()">추가</button></div></div>
+ <div class="box"><h3>검증·상태 변경</h3><div class="row"><select id="vi">${incOpts()}</select><select id="vv">${opts(S.enums.verifs)}</select><select id="vs"><option value="">상태 유지</option>${opts(S.enums.statuses)}</select><button onclick="setVer()">변경</button></div><span id="msg"></span></div>`,
+cand:()=>`<table><tr><th>구분</th><th>기업</th><th>기사</th><th>상태</th><th></th></tr>${S.candidates.items.map(c=>`<tr><td>${e(c.kind)}${c.reported?`<br>${c.current}→${c.reported}`:''}</td><td>${e(c.company)}</td><td>${c.articles.map(a=>`<a href="${e(a.url)}" target="_blank">${e(a.published?.slice(0,10))} ${e(a.outlet)} ${e(a.title)}</a>`).join('<br>')}</td><td>${c.status}</td><td>${c.status=='pending'?`<button class="s" onclick="cand('${e(c.key)}','accepted')">반영함</button> <button class="s" onclick="cand('${e(c.key)}','rejected')">무시</button>`:''}</td></tr>`).join('')||'<tr><td>검토 대기 없음</td></tr>'}</table><p class="muted">'반영함'은 표시만 바꿉니다. 실제 수정은 사고 등록·수정/피해 규모 변경에서 하세요.</p>`,
+logs:()=>S.runs.map(r=>`<div class="box"><b>${r.started}</b> ${r.mode} · 검색 ${r.queries} · 수집 ${r.fetched} · 신규 ${r.added} ${r.errors.length?`<pre class="err">${e(r.errors.map(x=>x.where+' '+x.msg).join('\n'))}</pre>`:'· 오류 없음'}</div>`).join('')};
+function show(v,a){document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('on',b.dataset.v==v));m.innerHTML=V[v](a)}
+nav.onclick=ev=>{const b=ev.target.closest('[data-v]');if(b)show(b.dataset.v)};
+window.edit=id=>show('edit',id);
+const done=r=>{(document.getElementById('msg')||{}).textContent=r.error?'오류: '+r.error:'저장됨 '+(r.id||'');return load()};
+window.saveInc=()=>{let inc;try{inc=JSON.parse(js.value)}catch(x){msg.textContent='JSON 오류: '+x.message;return}api('/api/save_incident',{incident:inc}).then(done)};
+window.addDmg=()=>api('/api/add_damage',{id:di.value,key:dk.value,date:dd.value,value:dv.value,kind:dkind.value,note:dn.value,approx:da.checked,source:du.value?{title:dt.value,outlet:do_.value,url:du.value,date:dd.value}:null}).then(done);
+window.merge=()=>{if(mf.value==mi.value)return;if(confirm(mf.value+' 을 '+mi.value+' 에 병합할까요?'))api('/api/merge',{from:mf.value,into:mi.value}).then(done)};
+window.addSrc=()=>api('/api/add_source',{id:si.value,title:st1.value,outlet:so.value,url:su.value,date:sd.value}).then(done);
+window.setVer=()=>api('/api/set_verification',{id:vi.value,verification:vv.value,status:vs.value}).then(done);
+window.cand=(k,s)=>api('/api/candidate',{key:k,status:s}).then(()=>load().then(()=>show('cand')));
+document.querySelectorAll('[data-run]').forEach(b=>b.onclick=async()=>{b.disabled=true;m.innerHTML='<p>실행 중…</p>';const r=await api('/api/run',{what:b.dataset.run});b.disabled=false;m.innerHTML='<pre>'+e(JSON.stringify(r,null,1))+'</pre>';load()});
+const do_={get value(){return document.getElementById('do').value}};
+load().then(()=>show('list'));
+</script></body></html>

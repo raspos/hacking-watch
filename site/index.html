@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hacking워치 — 대한민국 해킹·정보유출 사고 현황판 | databrew</title>
+<meta name="description" content="2025년 이후 국내 금융권 해킹·정보유출 사고를 사고별로 추적합니다. 피해 규모 변화, 발견·공개까지 걸린 시간, 당국 조사와 제재, 관련 뉴스를 한 화면에서.">
+<link rel="canonical" href="https://hacking.databrew.co.kr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="databrew">
+<meta property="og:title" content="Hacking워치 — 대한민국 해킹·정보유출 사고 현황판">
+<meta property="og:description" content="금융권 해킹·정보유출 사고를 발생부터 피해 확정, 당국 조사, 제재·보상까지 추적합니다.">
+<meta property="og:url" content="https://hacking.databrew.co.kr/">
+<meta property="og:image" content="https://hacking.databrew.co.kr/og.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hacking워치 — 대한민국 해킹·정보유출 사고 현황판">
+<meta name="twitter:description" content="금융권 해킹·정보유출 사고를 발생부터 피해 확정, 당국 조사, 제재·보상까지 추적합니다.">
+<meta name="twitter:image" content="https://hacking.databrew.co.kr/og.png">
+<meta name="theme-color" content="#0b0e13">
+<link rel="alternate" type="application/rss+xml" title="Hacking워치 사고 업데이트" href="rss.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0e13'/%3E%3Cpath d='M9 15v-3a7 7 0 0 1 14 0v3' fill='none' stroke='%23ff5a36' stroke-width='3'/%3E%3Crect x='7' y='15' width='18' height='11' rx='2' fill='%23ff5a36'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Hacking워치 금융권 해킹·정보유출 사고 데이터","description":"2025년 1월 이후 국내 금융권 해킹·정보유출 사고 사고별 데이터(피해 규모 변경 이력, 날짜, 당국 조치, 출처)","url":"https://hacking.databrew.co.kr/","inLanguage":"ko-KR","creator":{"@type":"Organization","name":"databrew","url":"https://databrew.co.kr/"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://hacking.databrew.co.kr/downloads/incidents.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://hacking.databrew.co.kr/downloads/incidents.json"}]}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="https://databrew.co.kr/" aria-label="databrew 홈">databrew</a>
+    <nav class="nav" aria-label="섹션">
+      <a href="#timeline">타임라인</a><a href="#table">전체 현황</a><a href="#analysis">분석</a><a href="#news">NEWS</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="밝기 전환">◐</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <p class="kicker">WATCH SERIES</p>
+    <h1><a href="./" class="home">Hacking워치</a></h1>
+    <p class="sub">대한민국 해킹·정보유출 사고 현황판</p>
+    <p class="stamp" id="stamp"></p>
+  </section>
+
+  <section class="wrap" aria-labelledby="h-kpi">
+    <h2 class="sr" id="h-kpi">핵심 지표</h2>
+    <div class="kpis" id="kpis"></div>
+    <div class="official" id="official"></div>
+  </section>
+
+  <section class="wrap block" id="timeline" aria-labelledby="h-tl">
+    <div class="head"><h2 id="h-tl">사고 타임라인</h2>
+      <div class="chips" id="tlChips" role="group" aria-label="타임라인 구분"></div></div>
+    <ol class="tl" id="tl"></ol>
+    <button class="more" id="tlMore" type="button">더 보기</button>
+  </section>
+
+  <section class="wrap block" id="table" aria-labelledby="h-tb">
+    <div class="head"><h2 id="h-tb">사고 전체 현황</h2>
+      <span class="count" id="tbCount"></span></div>
+    <div class="filters" id="filters">
+      <input type="search" id="fQ" placeholder="기업명 검색" aria-label="기업명 검색">
+      <select id="fSector" aria-label="업권"></select>
+      <select id="fYear" aria-label="연도"></select>
+      <select id="fMonth" aria-label="월"></select>
+      <select id="fAttack" aria-label="공격 유형"></select>
+      <select id="fScale" aria-label="피해 규모">
+        <option value="">피해 규모 전체</option><option value="1e5">유출 10만명 이상</option><option value="1e4">1만명 이상</option>
+        <option value="1e3">1천명 이상</option><option value="0">인원 미공개</option></select>
+      <select id="fStatus" aria-label="사고 상태"></select>
+      <select id="fVerify" aria-label="확인 수준"></select>
+      <button type="button" id="fReset" class="ghost">초기화</button>
+    </div>
+    <div class="tbl-wrap"><table class="tbl" id="tbl">
+      <thead><tr>
+        <th data-k="disclosed_on" aria-sort="descending">공개일</th><th data-k="company">기업</th><th data-k="sector">업권</th>
+        <th data-k="people" class="num">유출 인원</th><th data-k="records" class="num">유출 건수</th><th data-k="money" class="num">금전 피해</th>
+        <th data-k="attack_type">공격 유형</th><th data-k="status">상태</th><th data-k="verification">확인</th>
+      </tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="wrap block" id="analysis" aria-labelledby="h-an">
+    <div class="head"><h2 id="h-an">분석</h2></div>
+    <div class="tabs" role="tablist" id="tabs">
+      <button role="tab" data-tab="trend" aria-selected="true">추이</button>
+      <button role="tab" data-tab="rank">피해 규모 순위</button>
+      <button role="tab" data-tab="path">해킹의 경로</button>
+      <button role="tab" data-tab="detect">얼마나 늦게 발견했나</button>
+      <button role="tab" data-tab="notify">얼마나 늦게 알렸나</button>
+      <button role="tab" data-tab="change">피해 규모는 얼마나 달라졌나</button>
+    </div>
+    <div class="panel" id="panel"></div>
+  </section>
+
+  <section class="wrap block" id="news" aria-labelledby="h-nw">
+    <div class="head"><h2 id="h-nw">Hacking NEWS</h2>
+      <div class="chips" id="newsChips" role="group" aria-label="뉴스 유형"></div></div>
+    <ul class="news" id="newsList"></ul>
+    <button class="more" id="newsMore" type="button">더 보기</button>
+  </section>
+
+  <section class="wrap block foot-info">
+    <details>
+      <summary>자료와 기준</summary>
+      <div class="notes" id="notes">
+        <p>사고는 기업·당국 발표와 연합뉴스·뉴시스·뉴스1·중앙일보 보도를 근거로 사고별로 정리합니다. 같은 사고를 다룬 기사는 한 사고로 묶어 셉니다.</p>
+        <p>유출 인원(명)과 유출 건수(건)는 따로 셉니다. 공개되지 않은 값은 '미공개'로 두고 합계에 넣지 않습니다. 최초 발표 수치는 지우지 않고 변경 이력으로 남깁니다.</p>
+        <p>확인 수준 — 공식 확인: 회사·당국 발표 확인 / 복수 출처: 두 곳 이상 보도 / 단일 출처: 한 곳 보도 / 확인 중: 규모 등 핵심 사실 미확정.</p>
+        <p>경과 일수는 공개된 날짜 사이의 차이일 뿐이며 법령상 신고 기한 위반 여부를 뜻하지 않습니다.</p>
+        <p>뉴스는 하루 네 번(08·12·18·23시) 자동 수집합니다. 기사 본문은 싣지 않고 제목과 원문 링크만 보여 줍니다.</p>
+      </div>
+    </details>
+    <p class="dl">내려받기 <a href="downloads/incidents.csv" download>CSV</a> · <a href="downloads/incidents.json" download>JSON</a> · <a href="rss.xml">RSS</a>
+      · <button type="button" class="linkish" id="share">공유</button></p>
+  </section>
+</main>
+
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-bg" data-close></div>
+  <aside class="drawer-in" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+    <button class="x" type="button" data-close aria-label="닫기">×</button>
+    <div id="dBody"></div>
+  </aside>
+</div>
+<div class="tip" id="tip" role="tooltip" hidden></div>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><a href="https://databrew.co.kr/">databrew</a> WATCH 시리즈 · Hacking워치 · 조회 <span data-pv>–</span></p>
+    <p class="fine">공개 자료를 정리한 현황판이며 특정 기업의 법적 책임을 판단하지 않습니다. 공격을 재현할 수 있는 기술 정보는 싣지 않습니다.</p>
+  </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

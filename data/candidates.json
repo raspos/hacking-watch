@@ -1,0 +1,105 @@
+{
+ "items": [
+  {
+   "key": "new|토스뱅크|2026-41",
+   "kind": "신규 사고 후보",
+   "company": "토스뱅크",
+   "status": "pending",
+   "created": "2026-12-04T19:44+09:00",
+   "articles": [
+    {
+     "id": "568145168289",
+     "title": "토스뱅크서도 해킹 시도…일부 보험사도 공격 흔적 포착",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13UE92LUpYeVM1VTZVR3BfRVV0aGRnckRfNWRiWDNTOXcyVUQ0Si1kclZSeFFQYU9CQWQzZjRkXzhSNk5Rdlp1Y2hSNEROeTdjcHdEenhJQUdSbzVjNzhWWNIBeEFVX3lxTE9BSkZYMkhQMFNmR2pDV1I5R1U3cXlYc1M0enZSNVJEaTR2TkdrYkwwVnNRZ2c2R1Q1OC10ZXEzdENUMGZJWTdxeDd4T1dCdEkxa0pQRVJDRnZMUHBObThnTENZN0MyYm9UUlF2MDJVa3JCdTdiWGxJSQ?oc=5",
+     "published": "2026-10-05T16:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "new|카카오뱅크|2026-41",
+   "kind": "신규 사고 후보",
+   "company": "카카오뱅크",
+   "status": "pending",
+   "created": "2026-12-04T19:44+09:00",
+   "articles": [
+    {
+     "id": "92fe6bbb9aae",
+     "title": "토뱅 이어 카뱅·케뱅에도 서버 접근…시중은행 해킹 IP와 동일(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYRmozc2Q5bjMwc3ZXa0FIanZkNXJXeTVhMkRnTGx6NnVBaDZVWXNkcEVrbW5TNHRUZ29ROXBTWG91NE50RFFxTGk1bThuVEFYNTZKNjFOSHJmYnfSAWBBVV95cUxOOWk2ZTJDR2drUkY4REl6VzVxRTdRMDJERE10c2xLVjIzS25BU294ZHRMbkpJd184RG94dVlmbUYwWkVyNXpjMklfNTVnMTQ5R3JzWk96TUdxb1lIYnpHako?oc=5",
+     "published": "2026-10-06T16:00+09:00"
+    },
+    {
+     "id": "0f654a27db5d",
+     "title": "AI 해킹 공격 막은 토스뱅크…케이뱅크·카카오뱅크도 접속 시도",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fa0pyTzJfNnNnSDlONC1lRXRqVjFaWmpIVkJlMXhJb1Fqb3FDNXNwR3RrVG41WC0xOVhGSEh5MjBxNkNzLTkxRnBwMEpWUnJkeExQNHg5R3AyMW5rZDU4RdIBeEFVX3lxTE1CSjdGWlRJd2otNDdrQkh3Um5HdzNoOC03R1RmS0lkWFpKZm1lY0RPcldaYV8wNUhoSDNGSDYyM2xXMkRqa2RuVzloNElCb3AxQWlOQjFabzNPNDJPc2RBSEhoNWU3NTdaZnB1T2dWeDdIdUxiVDI5NQ?oc=5",
+     "published": "2026-10-06T16:00+09:00"
+    },
+    {
+     "id": "b0bccde0f173",
+     "title": "은행권 해킹 IP가 카뱅·케뱅·토뱅까지 훑었다…금융권 전방위 공격 정황",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WdjI5NW9NMDhjTURvQ3NOR1AwT2JlY0UxOVV1QzNidDEtQTFheDF4aGhHc2pvNHpqQkdCM0pVY282VnNEQVlLeC1lS05ZQi0zYnJyTXZ3?oc=5",
+     "published": "2026-10-05T16:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "new|빗썸|2026-42",
+   "kind": "신규 사고 후보",
+   "company": "빗썸",
+   "status": "pending",
+   "created": "2026-12-04T19:44+09:00",
+   "articles": [
+    {
+     "id": "a70d742666a1",
+     "title": "빗썸, 개인정보 2차 피해 예방 캠페인 진행",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4N09sX054TGFWRHk3V3p6WEthYTZ0U2ZKVzJZSVJTdlQ5X2R3bC1URGh2NngwbkNCU1Etc3J4UVpOSDZsNXNncVZNSjV6ZXI2NU9wR0NqM1M2c2RDRWNxY9IBeEFVX3lxTE8xWW1uUm1RWEJYUDhtX1Qzb3E1aTdVblo5a29kUkdoeHg4bVNqZ21NdVNZZmtHSFY2b0VJX2NsOHZrUU9HSjJMN3hvbjhWNlVBdTJwWnZyclJVUlJGaTJvTWw2cnNlbENULUNjNVNQcG1IRG1EaURleg?oc=5",
+     "published": "2026-10-16T16:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "new|금융보안원|2026-42",
+   "kind": "신규 사고 후보",
+   "company": "금융보안원",
+   "status": "pending",
+   "created": "2026-12-04T19:44+09:00",
+   "articles": [
+    {
+     "id": "0ce106e1277f",
+     "title": "해킹 피해 16곳 중 6곳 금융보안원 미가입…중소 금융권 '보안 공백'",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBocFlXMzBPNTk5TkdHOTViRkpQLTNpa0g1emkzLTN4SHNia0Z5S3ZpOFBrNnlOUGk3TXd0WUd5TXYwV2tjQTVFd18wQTVUNWN0WmRFQ2dNSVJFRUZqYmQ5eNIBeEFVX3lxTE05ZkhDa0hCNFVUMFp2X21WTWlDOVBQbXU2cnMtdTJYYmhzTlVsYWZtcnViU1Fqa2JlYmt1X1ZaSFNVdDBRWW9oeHU4MUJCVFpPbWdZTEFsS2tBQlhfUENDVjZqbXJuUjRYTmVGaWlHNjJLNFJhWXRBMA?oc=5",
+     "published": "2026-10-16T16:00+09:00"
+    },
+    {
+     "id": "8a55aed5fbe1",
+     "title": "[단독]침해사고 금융사 16곳 중 6곳, 금융보안원 미가입…중소사 보안 공백",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwSWkwQ3RQSzhFVENIc3dzQXpUdExTbFROVnJGaEVjbXpCZ0VRQkdsaGhBZFVXMHZJc0dWaHRBd0djNmRsb0hyaDRWWjJSVDlXOFk1ODZjN21mWWtRVlI4RWtR?oc=5",
+     "published": "2026-10-16T16:00+09:00"
+    }
+   ]
+  },
+  {
+   "key": "new|케이뱅크|2026-47",
+   "kind": "신규 사고 후보",
+   "company": "케이뱅크",
+   "status": "pending",
+   "created": "2026-12-04T19:44+09:00",
+   "articles": [
+    {
+     "id": "e97d9babecda",
+     "title": "금감원, 케이뱅크 정기검사 착수…해킹 대응체계 집중 점검 전망",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KRlM5WW9EN204dXNrVEVuVy02X0lnanFrc016SnJlUXkzZDM4czVuS3NURmFMblVJdjlSb19YZjQtbUV3TVpvMXBkd3Z0N1BVei1QT2otdFczOUN0amR5N9IBeEFVX3lxTE1ocDJubHAxcDhEUS04TDU2NVRFcm1vcDJEdGY3T0lMazNsZW9WQTdnYnB1aFNVUEdaNW5QUUczVEpqSVdYa0dMQm1JVjZVSGw0OXdPTF8tY2FsYlBNQkhPWmlTbUkxMGxCQk4wWTRGeGFUdmNRbk1meA?oc=5",
+     "published": "2026-11-20T17:00+09:00"
+    }
+   ]
+  }
+ ]
+}

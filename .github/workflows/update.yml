@@ -1,0 +1,56 @@
+# Hacking워치 자동 갱신 + GitHub Pages 배포
+# 정기 수집: 한국시간 08·12·18·23시 (UTC 23·03·09·14시). 수동 실행(workflow_dispatch)도 가능.
+# 푸시(사고 DB·화면 수정)는 수집 없이 빌드·배포만 한다.
+# 사전 조건: 저장소 Settings → Pages → Source = GitHub Actions.
+# 선택 시크릿: NAVER_CLIENT_ID / NAVER_CLIENT_SECRET (있으면 네이버 뉴스 검색 API로 원문 링크 보강).
+name: hacking-watch-update
+on:
+  schedule:
+    - cron: "0 23,3,9,14 * * *"
+  workflow_dispatch:
+    inputs:
+      collect:
+        description: "뉴스 수집까지 실행"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths: ["data/incidents.json", "site/**", "pipeline/**", "tests/**", ".github/workflows/update.yml"]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: hacking-watch
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: 테스트
+        run: python -X utf8 -m unittest discover -s tests -q
+      - name: 뉴스 수집
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.collect)
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: python -X utf8 pipeline/collect.py
+      - name: 사고 연결·검토 후보 등록
+        run: python -X utf8 pipeline/link.py
+      - name: 정적 데이터 빌드
+        run: python -X utf8 pipeline/build.py
+      - name: 수집 결과 저장(커밋)
+        run: |
+          git config user.name "hacking-watch-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/news.json data/candidates.json data/runlog.json site/data site/downloads site/rss.xml site/sitemap.xml
+          if git diff --cached --quiet; then echo "변경 없음"; else git commit -q -m "data: 자동 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')" && git push -q; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: deploy
+        uses: actions/deploy-pages@v4

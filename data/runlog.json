@@ -1,0 +1,49 @@
+{
+ "runs": [
+  {
+   "started": "2026-12-04T19:25:38+09:00",
+   "finished": "2026-12-04T19:34:05+09:00",
+   "mode": "backfill",
+   "queries": 256,
+   "fetched": 1115,
+   "added": 600,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:침해사고 금융 site:joongang.co.kr after:2025-11-12 before:2025-12-27",
+     "msg": "<HTTPError 404: 'Not Found'>"
+    },
+    {
+     "level": "error",
+     "where": "google:침해사고 금융 site:news1.kr after:2026-03-27 before:2026-05-11",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:개인정보 유출 금융 site:joongang.co.kr after:2026-03-27 before:2026-05-11",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:침해사고 금융 site:joongang.co.kr after:2026-03-27 before:2026-05-11",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:랜섬웨어 금융 site:yna.co.kr after:2026-05-11 before:2026-06-25",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:랜섬웨어 금융 site:newsis.com after:2026-06-25 before:2026-08-09",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:개인정보 유출 금융 site:news1.kr after:2026-06-25 before:2026-08-09",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  }
+ ]
+}
