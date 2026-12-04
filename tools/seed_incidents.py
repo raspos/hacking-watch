@@ -365,6 +365,42 @@ UNNAMED = [
      "source": S("[단독] 법인카드도 뚫렸다…해킹으로 수백만원 결제까지", "한국경제", "https://www.hankyung.com/article/2026110957461", "2026-11-09")},
 ]
 
+
+# ── 2026-12-04 보강: 뚫린 곳(공개된 침해 지점)·유출 없음·근거가 보도된 공격 유형 ─────────────────
+BA, BB, BC, BD, BE, BF, BG, BH, BZ = ("고객용 홈페이지·앱", "대출조회·계좌개설", "직원 업무 시스템", "위탁·협력 업체",
+                             "가상자산·자금 이체", "전산망(랜섬웨어 등)", "디도스(접속 장애)", "내부 직원", "공개 안 됨")
+BREACH = {
+    "HW-2025-001": BZ, "HW-2025-002": BC, "HW-2025-003": BZ, "HW-2025-004": BZ, "HW-2025-005": BG, "HW-2025-006": BF,
+    "HW-2025-007": BG, "HW-2025-008": BF, "HW-2025-009": BA, "HW-2025-010": BE, "HW-2025-011": BH,
+    "HW-2026-001": BD, "HW-2026-010": BB, "HW-2026-011": BC, "HW-2026-012": BC, "HW-2026-013": BZ, "HW-2026-014": BB,
+    "HW-2026-015": BZ, "HW-2026-016": BZ, "HW-2026-017": BF, "HW-2026-018": BF, "HW-2026-019": BZ, "HW-2026-020": BA,
+    "HW-2026-021": BA, "HW-2026-022": BD, "HW-2026-023": BZ, "HW-2026-024": BE, "HW-2026-025": BA, "HW-2026-026": BB,
+    "HW-2026-027": BC, "HW-2026-028": BC, "HW-2026-029": BE, "HW-2026-030": BD, "HW-2026-031": BA, "HW-2026-032": BC,
+    "HW-2026-033": BD, "HW-2026-034": BB, "HW-2026-035": BA, "HW-2026-036": BA, "HW-2026-037": BA, "HW-2026-038": BE,
+    "HW-2026-039": BC, "HW-2026-040": BC, "HW-2026-041": BA, "HW-2026-042": BA, "HW-2026-043": BZ, "HW-2026-044": BD,
+    "HW-2026-045": BA,
+}
+NO_LEAK = {"HW-2025-005", "HW-2025-007", "HW-2026-017", "HW-2026-018"}  # 회사가 정보 유출 없다고 밝힘(디도스·악성코드)
+ENRICH = {
+    "HW-2026-020": dict(attack_path="대출신청 웹페이지·모바일 예금 웹페이지", attack_type="웹 시스템 취약점"),
+    "HW-2026-022": dict(attack_type="위탁업체·공급망 침해"),
+    "HW-2026-033": dict(attack_path="그룹웨어 운영사(다우기술) 경유", attack_type="위탁업체·공급망 침해",
+                        add=S("사내 그룹웨어 시스템 침해로 이메일 첨부 개인정보 유출", "한국센터뉴스", "https://www.koreancenter.or.kr/news/articleView.html?idxno=1438657", "2026-11-14")),
+    "HW-2026-036": dict(attack_path="모바일 홈페이지 비정상 접근",
+                        add=S("한국투자저축은행 고객 8만6000명 정보 유출…저축은행 중 최대", "머니투데이방송", "https://news.mtn.co.kr/article/2026112519170743814", "2026-11-25")),
+    "HW-2026-037": dict(attack_path="홈페이지 본인정보 조회 서비스(실명번호 대입)", attack_type="인증·계정 관리 취약점",
+                        add=S("Sh수협은행도 뚫렸다⋯고객 54명 대출·신용정보 유출", "아이뉴스24", "https://inews24.com/view/2031098", "2026-11-27")),
+}
+for inc in INC:
+    inc["breach_point"] = BREACH.get(inc["id"], BZ)
+    inc["no_leak"] = inc["id"] in NO_LEAK
+    e = ENRICH.get(inc["id"], {})
+    for k in ("attack_path", "attack_type"):
+        if k in e:
+            inc[k] = e[k]
+    if e.get("add") and e["add"]["url"] not in {x["url"] for x in inc["sources"]}:
+        inc["sources"].append(e["add"])
+
 NEWS = read_json(ROOT / "data" / "news.json", {"articles": []})["articles"]
 import datetime as _dt
 for inc in INC:

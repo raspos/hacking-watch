@@ -47,7 +47,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "금감원 제출자료(강민국 의원실)의 날짜만 공개. 날짜가 발생일인지 신고일인지 명시되지 않음.",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
   },
   {
    "id": "HW-2025-002",
@@ -100,7 +102,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "직원 업무 시스템",
+   "no_leak": false
   },
   {
    "id": "HW-2025-003",
@@ -147,7 +151,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
   },
   {
    "id": "HW-2025-004",
@@ -194,7 +200,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
   },
   {
    "id": "HW-2025-005",
@@ -235,7 +243,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "디도스(접속 장애)",
+   "no_leak": true
   },
   {
    "id": "HW-2025-006",
@@ -314,7 +324,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "전산망(랜섬웨어 등)",
+   "no_leak": false
   },
   {
    "id": "HW-2025-007",
@@ -355,7 +367,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "디도스(접속 장애)",
+   "no_leak": true
   },
   {
    "id": "HW-2025-008",
@@ -404,7 +418,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "피해 법인: 웰릭스에프앤아이대부(보도).",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "전산망(랜섬웨어 등)",
+   "no_leak": false
   },
   {
    "id": "HW-2025-009",
@@ -535,7 +551,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "유출 기간은 보도마다 7월 22일~8월 27일, 8월 14~27일로 다르다. 개인정보위 의결 기준 주민번호 유출 45만명.",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
   },
   {
    "id": "HW-2025-010",
@@ -632,7 +650,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "배후로 특정 해킹조직이 거론됐으나 공식 확정 발표는 확인되지 않아 공격 주체는 비워 둔다.",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "가상자산·자금 이체",
+   "no_leak": false
   },
   {
    "id": "HW-2025-011",
@@ -712,7 +732,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "유출 기간 2022년 3월~2025년 5월. 외부 해킹이 아닌 내부자 유출.",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "내부 직원",
+   "no_leak": false
   },
   {
    "id": "HW-2026-001",
@@ -792,7 +814,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "위탁·협력 업체",
+   "no_leak": false
   },
   {
    "id": "HW-2026-010",
@@ -896,7 +920,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "대출조회·계좌개설",
+   "no_leak": false
   },
   {
    "id": "HW-2026-011",
@@ -994,7 +1020,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "직원 업무 시스템",
+   "no_leak": false
   },
   {
    "id": "HW-2026-012",
@@ -1063,7 +1091,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "직원 업무 시스템",
+   "no_leak": false
   },
   {
    "id": "HW-2026-013",
@@ -1126,7 +1156,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
   },
   {
    "id": "HW-2026-014",
@@ -1203,7 +1235,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "대출조회·계좌개설",
+   "no_leak": false
   },
   {
    "id": "HW-2026-015",
@@ -1300,7 +1334,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
   },
   {
    "id": "HW-2026-016",
@@ -1381,7 +1417,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
   },
   {
    "id": "HW-2026-017",
@@ -1428,7 +1466,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "전산망(랜섬웨어 등)",
+   "no_leak": true
   },
   {
    "id": "HW-2026-018",
@@ -1469,7 +1509,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "전산망(랜섬웨어 등)",
+   "no_leak": true
   },
   {
    "id": "HW-2026-019",
@@ -1544,7 +1586,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
   },
   {
    "id": "HW-2026-020",
@@ -1578,8 +1622,8 @@
     "downtime_hours": null
    },
    "data_types": [],
-   "attack_type": "미확인",
-   "attack_path": null,
+   "attack_type": "웹 시스템 취약점",
+   "attack_path": "대출신청 웹페이지·모바일 예금 웹페이지",
    "attacker": null,
    "response": [],
    "authority": [
@@ -1619,7 +1663,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
   },
   {
    "id": "HW-2026-021",
@@ -1676,7 +1722,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
   },
   {
    "id": "HW-2026-022",
@@ -1713,7 +1761,7 @@
     "주민등록번호",
     "휴대전화번호"
    ],
-   "attack_type": "미확인",
+   "attack_type": "위탁업체·공급망 침해",
    "attack_path": "위탁업체",
    "attacker": null,
    "response": [],
@@ -1736,7 +1784,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "위탁·협력 업체",
+   "no_leak": false
   },
   {
    "id": "HW-2026-023",
@@ -1817,7 +1867,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
   },
   {
    "id": "HW-2026-024",
@@ -1912,7 +1964,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "가상자산·자금 이체",
+   "no_leak": false
   },
   {
    "id": "HW-2026-025",
@@ -2027,7 +2081,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
   },
   {
    "id": "HW-2026-026",
@@ -2132,7 +2188,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "대출조회·계좌개설",
+   "no_leak": false
   },
   {
    "id": "HW-2026-027",
@@ -2213,7 +2271,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "뉴시스는 '개인정보 700건', 뉴스1은 '844명'으로 보도(단위·시점 다름). 외부 그룹웨어 솔루션 경유.",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "직원 업무 시스템",
+   "no_leak": false
   },
   {
    "id": "HW-2026-028",
@@ -2284,7 +2344,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "직원 업무 시스템",
+   "no_leak": false
   },
   {
    "id": "HW-2026-029",
@@ -2344,7 +2406,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "온라인투자연계금융업(온투업).",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "가상자산·자금 이체",
+   "no_leak": false
   },
   {
    "id": "HW-2026-030",
@@ -2433,7 +2497,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "위탁·협력 업체",
+   "no_leak": false
   },
   {
    "id": "HW-2026-031",
@@ -2525,7 +2591,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
   },
   {
    "id": "HW-2026-032",
@@ -2626,7 +2694,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "유출 건수는 보도마다 300여건·650여건·850여건으로 다르다.",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "직원 업무 시스템",
+   "no_leak": false
   },
   {
    "id": "HW-2026-033",
@@ -2660,8 +2730,8 @@
     "downtime_hours": null
    },
    "data_types": [],
-   "attack_type": "미확인",
-   "attack_path": null,
+   "attack_type": "위탁업체·공급망 침해",
+   "attack_path": "그룹웨어 운영사(다우기술) 경유",
    "attacker": null,
    "response": [],
    "authority": [],
@@ -2675,6 +2745,12 @@
      "date": "2026-11-13"
     },
     {
+     "title": "사내 그룹웨어 시스템 침해로 이메일 첨부 개인정보 유출",
+     "outlet": "한국센터뉴스",
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1438657",
+     "date": "2026-11-14"
+    },
+    {
      "title": "고팍스·빗썸·프라뱅 이어 플라이빗도 고객정보 유출…코인업계 덮친 '해킹'",
      "outlet": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40ODBieTg5bWRUd1d0Yzc3ajZfMW1GbkhLZmtneUplajNzM2lJY1FwM0NELXFSa2RZckhvMF95eEpFT0wyeGd5UUxRSTdhdjdwaWozSXQtS2NTMUJad0p5MFpULTNkdw?oc=5",
@@ -2683,7 +2759,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "위탁·협력 업체",
+   "no_leak": false
   },
   {
    "id": "HW-2026-034",
@@ -2737,7 +2815,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "대출조회·계좌개설",
+   "no_leak": false
   },
   {
    "id": "HW-2026-035",
@@ -2830,7 +2910,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
   },
   {
    "id": "HW-2026-036",
@@ -2867,7 +2949,7 @@
     "개인정보 5개 항목"
    ],
    "attack_type": "미확인",
-   "attack_path": null,
+   "attack_path": "모바일 홈페이지 비정상 접근",
    "attacker": null,
    "response": [],
    "authority": [
@@ -2893,6 +2975,12 @@
      "date": "2026-11-25"
     },
     {
+     "title": "한국투자저축은행 고객 8만6000명 정보 유출…저축은행 중 최대",
+     "outlet": "머니투데이방송",
+     "url": "https://news.mtn.co.kr/article/2026112519170743814",
+     "date": "2026-11-25"
+    },
+    {
      "title": "금감원, '8.6만 명 정보 유출' 한국투자저축은행 현장점검 착수",
      "outlet": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lNERYUFNJTG1IbEVtTGVUSm9oSUpBTmRXa3NJc3FuOEJuZGRURGtsZVhpLVV1eEJfYXQzRm1nSjFmSU9VMUVPYmJ3U2p2OFh4aWJzTEM1Sk85WFNRaVRiejdB?oc=5",
@@ -2901,7 +2989,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
   },
   {
    "id": "HW-2026-037",
@@ -2940,8 +3030,8 @@
     "전화번호",
     "이메일"
    ],
-   "attack_type": "미확인",
-   "attack_path": null,
+   "attack_type": "인증·계정 관리 취약점",
+   "attack_path": "홈페이지 본인정보 조회 서비스(실명번호 대입)",
    "attacker": null,
    "response": [],
    "authority": [],
@@ -2952,6 +3042,12 @@
      "title": "Sh수협은행도 해킹 공격…고객 54명 정보 유출, 은행 5곳으로(종합)",
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/general-finance/6368152",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Sh수협은행도 뚫렸다⋯고객 54명 대출·신용정보 유출",
+     "outlet": "아이뉴스24",
+     "url": "https://inews24.com/view/2031098",
      "date": "2026-11-27"
     },
     {
@@ -2969,7 +3065,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
   },
   {
    "id": "HW-2026-038",
@@ -3028,7 +3126,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "뉴스1은 약 25억원 탈취로 보도했으나 금감원은 피해액을 확인하지 않았고 회사는 고객 자금·정보 유출이 없다고 밝혀 금액은 미공개로 둔다. 관리자 검토 대상.",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "가상자산·자금 이체",
+   "no_leak": false
   },
   {
    "id": "HW-2026-039",
@@ -3116,7 +3216,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "뉴스1 일부 기사는 '240여명'으로 보도 → 관리자 검토 대상.",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "직원 업무 시스템",
+   "no_leak": false
   },
   {
    "id": "HW-2026-040",
@@ -3196,7 +3298,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "직원 업무 시스템",
+   "no_leak": false
   },
   {
    "id": "HW-2026-041",
@@ -3245,7 +3349,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
   },
   {
    "id": "HW-2026-042",
@@ -3323,7 +3429,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
   },
   {
    "id": "HW-2026-043",
@@ -3420,7 +3528,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
   },
   {
    "id": "HW-2026-044",
@@ -3491,7 +3601,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "위탁·협력 업체",
+   "no_leak": false
   },
   {
    "id": "HW-2026-045",
@@ -3558,7 +3670,9 @@
    ],
    "last_checked": "2026-12-04",
    "notes": "",
-   "legal_note": null
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
   }
  ],
  "official_tallies": [

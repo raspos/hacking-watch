@@ -32,10 +32,11 @@
   }
   function val(inc, k, unit) {
     var v = cur(inc, k);
-    if (v == null) return '<span class="na">미공개</span>';
+    if (v == null) return (inc.no_leak && k !== 'money_krw') ? '<span class="na">유출 없음</span>' : '<span class="na">–</span>';
     var s = k === 'money_krw' ? won(v) : num(v) + (unit || '');
     return (approx(inc, k) ? '약 ' : '') + s;
   }
+  function bp(i) { return i.breach_point && i.breach_point !== '공개 안 됨' ? i.breach_point : ''; }
   function d(s) { return s ? s.slice(0, 10) : ''; }
   function dShort(s) { if (!s) return ''; var p = s.slice(0, 10).split('-'); return p[0].slice(2) + '.' + p[1] + '.' + (p[2] || ''); }
   function daysBetween(a, b) { return Math.round((new Date(b) - new Date(a)) / 864e5); }
@@ -101,7 +102,7 @@
     var ev = events().filter(function (e) { return state.tlFilter === 'all' || (state.tlFilter === 'new' ? e.kind === 'new' : e.kind !== 'new'); });
     $('#tl').innerHTML = ev.slice(0, state.tlShow).map(function (e) {
       var i = e.inc;
-      var meta = e.kind === 'new' ? '<div class="meta"><span>유출 <b>' + val(i, 'people', '명') + '</b></span>' + (cur(i, 'records') != null ? '<span>건수 <b>' + val(i, 'records', '건') + '</b></span>' : '') + (cur(i, 'money_krw') != null ? '<span>금전 피해 <b>' + val(i, 'money_krw') + '</b></span>' : '') + '<span>' + esc(i.attack_type || '미확인') + '</span><span>' + esc(i.status) + '</span></div>' : '';
+      var meta = e.kind === 'new' ? '<div class="meta">' + (cur(i, 'people') != null || i.no_leak ? '<span>유출 <b>' + val(i, 'people', '명') + '</b></span>' : '') + (cur(i, 'records') != null ? '<span>건수 <b>' + val(i, 'records', '건') + '</b></span>' : '') + (cur(i, 'money_krw') != null ? '<span>금전 피해 <b>' + val(i, 'money_krw') + '</b></span>' : '') + (bp(i) ? '<span>' + esc(bp(i)) + '</span>' : '') + '<span>' + esc(i.status) + '</span></div>' : '';
       return '<li class="' + e.kind + '"><span class="when">' + dShort(e.date) + '</span><span class="lab ' + e.kind + '">' + e.label + '</span>' +
         '<button class="card" type="button" data-inc="' + i.id + '"><span class="co">' + esc(i.company) + '</span><span class="sec">' + esc(i.sector) + '</span><div class="what">' + esc(e.text) + '</div>' + meta + '</button></li>';
     }).join('');
@@ -118,7 +119,7 @@
     opts($('#fSector'), '업권 전체', uniq(function (i) { return i.sector; }));
     opts($('#fYear'), '연도 전체', uniq(function (i) { return d(i.disclosed_on).slice(0, 4); }).reverse());
     opts($('#fMonth'), '월 전체', ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'].map(function (m) { return m + '월'; }));
-    opts($('#fAttack'), '공격 유형 전체', D.attack.types);
+    opts($('#fAttack'), '뚫린 곳 전체', D.breach.points);
     opts($('#fStatus'), '상태 전체', uniq(function (i) { return i.status; }));
     opts($('#fVerify'), '확인 수준 전체', ['공식 확인', '복수 출처 확인', '단일 출처 보도', '확인 중']);
     ['fQ', 'fSector', 'fYear', 'fMonth', 'fAttack', 'fScale', 'fStatus', 'fVerify'].forEach(function (id) { $('#' + id).addEventListener('input', renderTable); });
@@ -142,7 +143,7 @@
       if (sec && i.sector !== sec) return false;
       if (yr && d(i.disclosed_on).slice(0, 4) !== yr) return false;
       if (mo && Number(d(i.disclosed_on).slice(5, 7)) !== Number(mo)) return false;
-      if (at && (i.attack_type || '미확인') !== at) return false;
+      if (at && (i.breach_point || '공개 안 됨') !== at) return false;
       if (sc !== '') { var p = cur(i, 'people'); if (sc === '0') { if (p != null) return false; } else if (p == null || p < Number(sc)) return false; }
       if (stv && i.status !== stv) return false;
       if (vv && i.verification !== vv) return false;
@@ -157,7 +158,7 @@
     $('#tbl tbody').innerHTML = rows.map(function (i) {
       return '<tr data-inc="' + i.id + '" tabindex="0"><td class="num">' + dShort(i.disclosed_on) + '</td><td><span class="co">' + esc(i.company) + '</span></td><td>' + esc(i.sector) + '</td>' +
         '<td class="num">' + val(i, 'people', '') + '</td><td class="num">' + val(i, 'records', '') + '</td><td class="num">' + (cur(i, 'money_krw') != null ? val(i, 'money_krw') : '<span class="na">–</span>') + '</td>' +
-        '<td>' + esc(i.attack_type || '미확인') + '</td><td><span class="st' + (OPEN[i.status] ? ' open' : '') + '">' + esc(i.status) + '</span></td>' +
+        '<td>' + (bp(i) ? esc(bp(i)) : '<span class="na">–</span>') + '</td><td><span class="st' + (OPEN[i.status] ? ' open' : '') + '">' + esc(i.status) + '</span></td>' +
         '<td><span class="badge ' + VER[i.verification] + '">' + VER_SHORT[i.verification] + '</span></td></tr>';
     }).join('') || '<tr><td colspan="9" class="na" style="padding:18px">조건에 맞는 사고가 없습니다.</td></tr>';
   }
@@ -203,6 +204,12 @@
     });
     return h + '</tbody></table></div>';
   }
+  function breachBox() {
+    var known = D.breach.total.filter(function (t) { return t.n && t.point !== '공개 안 됨'; }).sort(function (a, b) { return b.n - a.n; });
+    var hidden = (D.breach.total.filter(function (t) { return t.point === '공개 안 됨'; })[0] || {}).n || 0;
+    return box('어디가 뚫렸나', '회사·당국이 밝힌 침해 지점 · 건' + (hidden ? ' · 그 외 ' + hidden + '건은 공개되지 않음' : ''),
+      hbars(known.map(function (t) { return { label: t.point, value: t.n }; }), function (v) { return v + '건'; }));
+  }
   var TABS = {
     trend: function () {
       var m = D.monthly, lab = function (x) { return x.month.replace('-', '.'); }, tick = function (x) { return x.month.slice(5) === '01' ? x.month.slice(2, 4) + '.01' : x.month.slice(5); };
@@ -210,7 +217,7 @@
         box('월별 해킹 사고', '공개 월 기준 · 건', vbars(m.map(function (x) { return { label: lab(x), tick: tick(x), value: x.incidents }; }), { label: '월별 사고 건수', fmt: function (v) { return v + '건'; } })) +
         box('월별 개인정보 유출 인원', '공개 월 기준 · 인원이 공개된 사고만 · 명', vbars(m.map(function (x) { return { label: lab(x), tick: tick(x), value: x.people }; }), { label: '월별 유출 인원', fmt: function (v) { return num(v) + '명'; } })) +
         box('업권별 사고 건수', '건', hbars(D.sectors.slice().sort(function (a, b) { return b.n - a.n; }).map(function (s) { return { label: s.sector, value: s.n }; }), function (v) { return v + '건'; })) +
-        box('공격 유형별 사고 비중', '공개적으로 확인된 범위에서 분류', hbars(D.attack.total.filter(function (t) { return t.n; }).sort(function (a, b) { return b.n - a.n; }).map(function (t) { return { label: t.type, value: t.n }; }), function (v) { var tot = D.incidents.length; return v + '건 · ' + Math.round(100 * v / tot) + '%'; })) +
+        breachBox() +
         '</div>';
     },
     rank: function () {
@@ -224,26 +231,10 @@
         '</div>';
     },
     path: function () {
-      var types = D.attack.types, months = Object.keys(D.attack.by_month).filter(function (m) { return m >= '2026-01'; });
-      var sectors = Object.keys(D.attack.by_sector);
-      var colsUsed = types.filter(function (t) { return D.attack.total.some(function (x) { return x.type === t && x.n; }); });
-      return '<div class="grid2">' +
-        box('공격 유형별 사고', '건', hbars(D.attack.total.filter(function (t) { return t.n; }).sort(function (a, b) { return b.n - a.n; }).map(function (t) { return { label: t.type, value: t.n }; }), function (v) { return v + '건'; })) +
-        box('업권별 공격 유형', '건', heat('업권', sectors, colsUsed, function (r, c) { return D.attack.by_sector[r][c] || 0; })) +
-        '</div><div class="box" style="margin-top:16px"><h3>월별 공격 유형 변화</h3><p class="unit">2026년 · 공개 월 기준 · 건</p>' +
-        heat('월', months, colsUsed, function (r, c) { return D.attack.by_month[r][c] || 0; }) + '</div>';
-    },
-    detect: function () {
-      var rows = D.delays.detect;
-      return box('사고 발생부터 인지까지', '발생일과 인지일이 모두 공개된 사고만 · 일', hbars(rows.map(function (x) { return { label: x.company, value: x.days, id: x.id, x: x }; }), function (v, r) { return v + '일 · ' + dShort(r.x.occurred) + '→' + dShort(r.x.detected); }, true));
-    },
-    notify: function () {
-      var rows = D.delays.disclose.filter(function (x) { return x.to_disclose != null; });
-      var rep = D.delays.disclose.filter(function (x) { return x.to_report != null; });
-      return '<div class="grid2">' +
-        box('인지부터 대외 공개까지', '인지일과 공개일이 모두 공개된 사고만 · 일', hbars(rows.map(function (x) { return { label: x.company, value: x.to_disclose, id: x.id, x: x }; }), function (v, r) { return v + '일 · ' + dShort(r.x.detected) + '→' + dShort(r.x.disclosed); }, true)) +
-        box('인지부터 당국 신고까지', '신고일이 공개된 사고만 · 일', hbars(rep.map(function (x) { return { label: x.company, value: x.to_report, id: x.id, x: x }; }), function (v, r) { return v + '일 · ' + dShort(r.x.detected) + '→' + dShort(r.x.reported); }, true)) +
-        '</div>';
+      var cols = D.breach.points.filter(function (t) { return t !== '공개 안 됨' && D.breach.total.some(function (x) { return x.point === t && x.n; }); });
+      var sectors = Object.keys(D.breach.by_sector);
+      return '<div class="grid2">' + breachBox() +
+        box('업권별 뚫린 곳', '건', heat('업권', sectors, cols, function (r, c) { return D.breach.by_sector[r][c] || 0; })) + '</div>';
     },
     change: function () {
       if (!D.changes.length) return '<p class="empty">변경된 사고가 없습니다.</p>';
@@ -283,7 +274,7 @@
   function detail(id) {
     var i = INC[id]; if (!i) return;
     var dts = i.dates, row = function (k, v) { return v ? '<dt>' + k + '</dt><dd>' + v + '</dd>' : ''; };
-    var dateRow = function (k, v) { return '<dt>' + k + '</dt><dd>' + (v ? esc(v) : '<span class="na">미공개</span>') + '</dd>'; };
+    var dateRow = function (k, v) { return v ? '<dt>' + k + '</dt><dd>' + esc(v) + '</dd>' : ''; };
     var hist = function (key, unit) {
       var v = i.damage[key]; if (!v || !v.history || !v.history.length) return '';
       return '<div class="d-sec"><h3>' + { people: '유출 인원 변경 이력', records: '유출 건수 변경 이력', money_krw: '금전 피해 변경 이력', downtime_hours: '서비스 중단' }[key] + '</h3><ul class="hist">' +
@@ -293,9 +284,9 @@
     var gap = function (a, b) { return a != null ? a + '일' : null; };
     $('#dBody').innerHTML = '<p class="d-id">' + esc(i.id) + ' · ' + esc(i.sector) + (i.group ? ' · ' + esc(i.group) : '') + '</p><h2 class="d-co" id="dTitle">' + esc(i.company) + '</h2><p class="d-title">' + esc(i.title) + '</p>' +
       '<p class="d-sum">' + esc(i.summary) + '</p>' +
-      '<dl class="dl2">' + row('유출 인원', val(i, 'people', '명')) + row('유출 건수', val(i, 'records', '건')) + row('금전 피해', val(i, 'money_krw')) +
+      '<dl class="dl2">' + (cur(i, 'people') != null || i.no_leak ? row('유출 인원', val(i, 'people', '명')) : '') + (cur(i, 'records') != null ? row('유출 건수', val(i, 'records', '건')) : '') + (cur(i, 'money_krw') != null ? row('금전 피해', val(i, 'money_krw')) : '') +
       (cur(i, 'downtime_hours') != null ? row('서비스 중단', '약 ' + num(cur(i, 'downtime_hours')) + '시간') : '') +
-      row('공격 유형', esc(i.attack_type || '미확인')) + row('공격 경로', esc(i.attack_path || '미공개')) + row('공격 주체', i.attacker ? esc(i.attacker) : '<span class="na">공식 확인 없음</span>') +
+      row('뚫린 곳', bp(i) ? esc(bp(i)) : '') + row('침해 경로', i.attack_path && ['외부 서비스', '내부 시스템', '위탁업체'].indexOf(i.attack_path) < 0 ? esc(i.attack_path) : '') + row('공격 유형', i.attack_type && i.attack_type !== '미확인' ? esc(i.attack_type) : '') + row('공격 주체', i.attacker ? esc(i.attacker) : '') +
       row('상태', esc(i.status)) + row('확인 수준', '<span class="badge ' + VER[i.verification] + '">' + esc(i.verification) + '</span> · ' + esc(i.last_checked) + ' 확인') + '</dl>' +
       '<div class="d-sec"><h3>날짜</h3><dl class="dl2">' + dateRow('사고 발생', dts.occurred) + dateRow('최초 침입 추정', dts.intrusion_est) + dateRow('사고 인지', dts.detected) + dateRow('당국 신고', dts.reported) + dateRow('대외 공개', dts.disclosed) +
       row('발견까지', gap(i.delay_detect)) + row('공개까지', gap(i.delay_disclose)) + '</dl></div>' +

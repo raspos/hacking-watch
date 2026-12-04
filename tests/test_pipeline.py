@@ -63,6 +63,11 @@ class Database(unittest.TestCase):
         for i in DB["incidents"]:
             self.assertTrue(i["sources"] and all(s["url"].startswith("http") for s in i["sources"]), i["id"])
 
+    def test_breach_point_set(self):
+        from common import BREACH_POINTS
+        for i in DB["incidents"]:
+            self.assertIn(i.get("breach_point"), BREACH_POINTS, i["id"])
+
     def test_history_current_matches(self):
         for i in DB["incidents"]:
             for k, v in i["damage"].items():

@@ -17,7 +17,7 @@ import sys
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import ATTACK_TYPES, DATA, SECTORS, SITE, now_kst, read_json, write_json  # noqa: E402
+from common import ATTACK_TYPES, BREACH_POINTS, DATA, SECTORS, SITE, now_kst, read_json, write_json  # noqa: E402
 
 BASE = "https://hacking.databrew.co.kr/"
 PUBLIC_STATUSES = {"공식 확인", "복수 출처 확인", "단일 출처 보도", "확인 중"}
@@ -51,7 +51,7 @@ def disclosed(inc):
 def public_incident(inc):
     out = {k: inc.get(k) for k in ("id", "company", "sector", "group", "title", "summary", "dates", "damage", "data_types",
                                    "attack_type", "attack_path", "attacker", "response", "authority", "status",
-                                   "verification", "sources", "last_checked", "related", "notes")}
+                                   "verification", "sources", "last_checked", "related", "notes", "breach_point", "no_leak")}
     out["delay_detect"] = days(inc["dates"].get("occurred"), inc["dates"].get("detected"))
     out["delay_report"] = days(inc["dates"].get("detected"), inc["dates"].get("reported"))
     out["delay_disclose"] = days(inc["dates"].get("detected"), inc["dates"].get("disclosed"))
@@ -117,6 +117,16 @@ def rankings(incs):
         "company_count": [{"company": c, "sector": next(i["sector"] for i in incs if i["company"] == c), "value": v}
                           for c, v in cnt.most_common(15) if v >= 1],
     }
+
+
+def breach_mix(incs):
+    """뚫린 곳(공개된 침해 지점)별 사고 수. '공개 안 됨'은 따로 센다."""
+    total = Counter(i.get("breach_point") or "공개 안 됨" for i in incs)
+    by_sector = defaultdict(Counter)
+    for i in incs:
+        by_sector[i["sector"]][i.get("breach_point") or "공개 안 됨"] += 1
+    return {"points": BREACH_POINTS, "total": [{"point": t, "n": total.get(t, 0)} for t in BREACH_POINTS],
+            "by_sector": {s: dict(c) for s, c in by_sector.items()}}
 
 
 def attack_mix(incs):
@@ -188,7 +198,7 @@ def news_view(news, incs, limit=300):
 
 CSV_FIELDS = ["id", "company", "sector", "group", "title", "occurred", "intrusion_est", "detected", "reported", "disclosed",
               "people_first", "people_current", "records_current", "money_krw_current", "downtime_hours", "data_types",
-              "attack_type", "attack_path", "attacker", "status", "verification", "last_checked", "sources"]
+              "breach_point", "no_leak", "attack_type", "attack_path", "attacker", "status", "verification", "last_checked", "sources"]
 
 
 def to_csv(incs):
@@ -202,7 +212,8 @@ def to_csv(incs):
                     first(i, "people") if first(i, "people") is not None else "", cur(i, "people") if cur(i, "people") is not None else "",
                     cur(i, "records") if cur(i, "records") is not None else "", cur(i, "money_krw") if cur(i, "money_krw") is not None else "",
                     cur(i, "downtime_hours") if cur(i, "downtime_hours") is not None else "",
-                    "|".join(i.get("data_types") or []), i.get("attack_type") or "미확인", i.get("attack_path") or "",
+                    "|".join(i.get("data_types") or []), i.get("breach_point") or "공개 안 됨", "Y" if i.get("no_leak") else "",
+                    i.get("attack_type") or "미확인", i.get("attack_path") or "",
                     i.get("attacker") or "", i["status"], i["verification"], i.get("last_checked") or "",
                     " ".join(s["url"] for s in i.get("sources", []))])
     return "﻿" + buf.getvalue()
@@ -246,6 +257,8 @@ def validate(db):
                 errs.append(f"{i['id']}: {key} current 와 이력 마지막 값 불일치")
         if i.get("attack_type") and i["attack_type"] not in ATTACK_TYPES:
             errs.append(f"{i['id']}: 공격 유형 값 오류 {i['attack_type']}")
+        if i.get("breach_point") and i["breach_point"] not in BREACH_POINTS:
+            errs.append(f"{i['id']}: 뚫린 곳 값 오류 {i['breach_point']}")
     return errs
 
 
@@ -268,6 +281,7 @@ def main():
         "sectors": [{"sector": s, "n": sum(1 for i in incs if i["sector"] == s)} for s in SECTORS if any(i["sector"] == s for i in incs)],
         "rankings": rankings(incs),
         "attack": attack_mix(incs),
+        "breach": breach_mix(incs),
         "delays": delays(incs),
         "changes": changes(incs),
         "investment": db.get("investment"),
