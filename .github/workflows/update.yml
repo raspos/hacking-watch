@@ -1,7 +1,7 @@
 # Hacking워치 자동 갱신 + GitHub Pages 배포
 # 정기 수집: 한국시간 08·12·18·23시 (UTC 23·03·09·14시). 수동 실행(workflow_dispatch)도 가능.
 # 푸시(사고 DB·화면 수정)는 수집 없이 빌드·배포만 한다.
-# 사전 조건: 저장소 Settings → Pages → Source = GitHub Actions.
+# 사전 조건: 저장소 Settings → Pages → Source = GitHub Actions (2026-12-04 설정 완료).
 # 선택 시크릿: NAVER_CLIENT_ID / NAVER_CLIENT_SECRET (있으면 네이버 뉴스 검색 API로 원문 링크 보강).
 name: hacking-watch-update
 on:
