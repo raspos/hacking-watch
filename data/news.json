@@ -173,6 +173,34 @@
    "cluster_id": "C0dc44977"
   },
   {
+   "id": "88c107fb8e85",
+   "title": "NH투자증권, 고객 2859명 계좌번호 등 정보 추가 유출…총 피해 규모 7901명",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DX1U5SUVqeHQxUVlwN0xPR0YwMVZLMUlOZG9tWWJZNUpndzYzajFOSGNLN0FZdUt1bXlZOHpXZDktTTUtNFZUV3JUaFBVUUNtbU9BR1poaDZpR2k0SUJLZU5fRXRiaU93d0dzV3dab2E?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-04T17:33+09:00",
+   "companies": [
+    "NH투자증권"
+   ],
+   "type": "추가 피해 발생",
+   "figures": [
+    {
+     "value": 2859,
+     "unit": "명",
+     "text": "2859명"
+    },
+    {
+     "value": 7901,
+     "unit": "명",
+     "text": "7901명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-043",
+   "dup_of": "e5b9dec95f5f",
+   "cluster_id": "C13aeaf57"
+  },
+  {
    "id": "dbc4c58a9672",
    "title": "NH증권, 고객 2천800여명 계좌번호 등 추가 유출 확인",
    "outlet": "연합뉴스",
@@ -185,6 +213,33 @@
    "feed": "publisher_rss",
    "incident_id": null,
    "cluster_id": "Cd2e418c3"
+  },
+  {
+   "id": "40456277e86f",
+   "title": "삼성증권, 개인정보 유출 고객 1만 3895명 전원에 인당 3만 원 지급",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyaUtmNW5zdWpWdUdmLUV6dVpVWVpjd01jaTdseXpBU2xtQnV5UVFHWjNvQ3M0ZkFreWlqbXVTMVQyd2pYOEZ4c2lBYmlmSzh3Tk56N0JfUlNHenpjY1NNMkZ0TjR4U1Bxd1FHdHp3cGc?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-04T16:11+09:00",
+   "companies": [
+    "삼성증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 3895,
+     "unit": "명",
+     "text": "3895명"
+    },
+    {
+     "value": 30000,
+     "unit": "원",
+     "text": "3만 원"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-035",
+   "cluster_id": "C5f1a30b3"
   },
   {
    "id": "5761b34d05e2",
@@ -259,6 +314,42 @@
    "feed": "google_news",
    "incident_id": "HW-2026-010",
    "cluster_id": "C6ad1bd85"
+  },
+  {
+   "id": "2a40bc46b602",
+   "title": "프로야구 NC 홈페이지 '회원 개인정보' 유출",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41Ymw4UU4xUGJtcTN0S0VKZVRGb0xwN2JWY0NQa05xZWt4UGpxcWw4M0poYlFCT2dFV0M2SmdrMENQNC1WMmF2aGsyUDNxNFRtSDFmZGRnQTBlTEVOSTlzONIBYEFVX3lxTE41Ymw4UU4xUGJtcTN0S0VKZVRGb0xwN2JWY0NQa05xZWt4UGpxcWw4M0poYlFCT2dFV0M2SmdrMENQNC1WMmF2aGsyUDNxNFRtSDFmZGRnQTBlTEVOSTlzOA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-03T23:25+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C607cdcf0"
+  },
+  {
+   "id": "cf0f5de87658",
+   "title": "삼성화재, 위탁업체 해킹에 고객 18명 개인정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tR0hpaGZpUklSdjZWWDhZWVFwQWpHTmI0ODNYSkpsM0p0R2ZGcG94c01YT1hpY3hDRlFSdldqZ0VZS3FPZnhDdkR5cWNKTGFsT29hV1l5R0xyM1ZWVENOVQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-03T14:00+09:00",
+   "companies": [
+    "삼성화재"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 18,
+     "unit": "명",
+     "text": "18명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-044",
+   "cluster_id": "C4b89b3cb"
   },
   {
    "id": "7d48be0ae943",
@@ -397,6 +488,29 @@
    "cluster_id": "Cb343a975"
   },
   {
+   "id": "aa9e5b292660",
+   "title": "한화생명도 해킹에 뚫렸다…고객·설계사 288명 개인정보 유출",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zMTcxZ1BTbmRZR3NvR3JaN0RNYkVUczM5b1BRV0VIbFJMQzktbVFTY3M1Z2tiRHBxZDFieFVsLTN5TmM2SmlzbHdpZ2RPU0IzYTh5WGRrb3RpZmF5Rk56QWYwTlhVTkR1R3lsMmpDbE0?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-01T17:07+09:00",
+   "companies": [
+    "한화생명"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 288,
+     "unit": "명",
+     "text": "288명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-042",
+   "dup_of": "327dfb87ad55",
+   "cluster_id": "Cc2538281"
+  },
+  {
    "id": "422fe17d928e",
    "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
    "outlet": "연합뉴스",
@@ -492,6 +606,33 @@
    "cluster_id": "Cf1a81b5d"
   },
   {
+   "id": "ba387faf7345",
+   "title": "NH투자증권도 해킹 피해…고객 60명·임직원 5042명 정보유출(종합)",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NNERKM3ZwdS1xM2ZlVDBkS0lKMXpRUjkwUnF2UW1zOGQtYThPbkloRUxEVFl3a0RQbVY5aG5landLUlBXVUVkOXllYlhoanM5ZkVTbkZ4TkE1ZVFaRWdwU9IBeEFVX3lxTE5rOUhVR1h3Tjg2UUVjUWF3dlhHRjZ6QV95NFNib25MNWhjejdsQ2pieXJQTXFqOXJzVWtub0E4VVVhb3BnZFJjMDdOSG9VRVA1ZW1zc0RHRFBZNG84V0dxc2VBS1l6VkFhNlpsdmlMQWdRY0t3LURkWg?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-01T15:35+09:00",
+   "companies": [
+    "NH투자증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 60,
+     "unit": "명",
+     "text": "60명"
+    },
+    {
+     "value": 5042,
+     "unit": "명",
+     "text": "5042명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-043",
+   "cluster_id": "Cf1a81b5d"
+  },
+  {
    "id": "d8790fa83ba2",
    "title": "NH투자증권 해킹 사고로 5000여명 개인정보 유출",
    "outlet": "뉴시스",
@@ -537,6 +678,28 @@
    "incident_id": null,
    "cluster_id": "C6287fc77",
    "dup_of": "184692cf1e4e"
+  },
+  {
+   "id": "7a2f56cc5753",
+   "title": "NH투자증권, 외부 해킹으로 고객·임직원 등 5102명 정보 유출",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VdFAtUTlqb1pBLS1zVTl4cjZ5UlFJVUFrUzdsQi1vNElHM2NQOWY3TDRYdFJGZUNpNEFvVEhqUFdFTXVIQjRGRDh1Ty11cHFyT3dCSm0tcktIOGRGY3JhUmxUTHNFNS1UY29JTWpkNEE?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-01T13:54+09:00",
+   "companies": [
+    "NH투자증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 5102,
+     "unit": "명",
+     "text": "5102명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-043",
+   "cluster_id": "Cf1a81b5d"
   },
   {
    "id": "184692cf1e4e",
@@ -797,6 +960,23 @@
    "cluster_id": "Cd8e411f2"
   },
   {
+   "id": "5aebc4797bac",
+   "title": "거래소·금투협에 에프앤가이드도…증권 유관기관·기업 잇단 해킹(종합2보)",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9feVZoeDN1N0hFQ2Yxa1JUVE1QWEFlX2ZxSXdCUlAza0VCNkZDWFk4SXFPSVRGT3FOSVJiODV6MjBXNHY1OWN3LXRSZERIZms0M3BnV2t5d3oxbUnSAWBBVV95cUxNN1VTSXVuZmRKZzBnTUVoYXFlc3RkQ3ExQWlyS185NWVjc085eml6cElJcUtrZDVXSWlUaER6X3BSNmZ1M3pRRHFBZUxJWDM2NzBqUVkyZjdnN2ZyZHh2TFQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-11-30T17:25+09:00",
+   "companies": [
+    "에프앤가이드",
+    "금융투자협회"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-040",
+   "cluster_id": "Cd8e411f2"
+  },
+  {
    "id": "a32afdd8e352",
    "title": "신한은행 베트남 법인서 해킹 시도…인터넷·모바일뱅킹 한때 먹통",
    "outlet": "뉴시스",
@@ -910,6 +1090,45 @@
    "feed": "google_news",
    "incident_id": "HW-2026-039",
    "cluster_id": "C10147740"
+  },
+  {
+   "id": "6c70ba051413",
+   "title": "138명 이름·회사 전화번호 해킹 피해 당한 한국거래소",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Wb0ktQXVheDJ1LVJvOThHM2tkVGVEMGJaRHJJSzhOUW84a0lUUWtEQkd0TFF2V0ZhS2Q2dzc0aVd1dUlUZk54dU1fQQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-11-30T12:00+09:00",
+   "companies": [
+    "한국거래소"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 138,
+     "unit": "명",
+     "text": "138명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-039",
+   "cluster_id": "C10147740"
+  },
+  {
+   "id": "6e42d52eb028",
+   "title": "한국거래소도 해킹 피해…개인정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE05X2VIa0FoOWI5cVM2Z0FXd01xcWFQblNTa0N3VUJhMl9sbXRtMktDTE1RTmM2NXNvTmo1SU1JQ2V5RUswZmozbFBUOA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-11-30T11:55+09:00",
+   "companies": [
+    "한국거래소"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-039",
+   "dup_of": "00a4fa475e7f",
+   "cluster_id": "C7d258534"
   },
   {
    "id": "5117107cbef8",
@@ -1070,6 +1289,29 @@
    ],
    "feed": "google_news",
    "incident_id": "HW-2026-039",
+   "cluster_id": "C10147740"
+  },
+  {
+   "id": "bbec5f247769",
+   "title": "한국거래소 상장공시시스템(KIND) 해킹…상장사 공시담당자 138명 개인정보 유출",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yc1Q1OW1wUWlwYkRhUVVzMV8zVGRKbmVqcUtuY0xXN1lUaHZWZHFXMEc0VlVlekZxWE8wM3ROOFVYV0hZQWFsUV80dXVrbVM3VzhKRkVBSXlBRlhob2dFX0VLaDU1bzAxMUFLeG5UTU0?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-11-30T10:39+09:00",
+   "companies": [
+    "한국거래소"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 138,
+     "unit": "명",
+     "text": "138명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-039",
+   "dup_of": "c184c4adb4c3",
    "cluster_id": "C10147740"
   },
   {
@@ -9910,7 +10152,7 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-04T19:34:05+09:00",
+ "updated": "2026-12-05T06:48:24+09:00",
  "clusters": [
   {
    "id": "C0dc44977",
@@ -9930,6 +10172,7 @@
    "type": "신규 해킹 사고",
    "members": [
     "5761b34d05e2",
+    "40456277e86f",
     "0eb1856a2056"
    ],
    "first": "2026-12-04T15:43+09:00",
@@ -10009,6 +10252,28 @@
    "last": "2026-12-04T09:36+09:00"
   },
   {
+   "id": "C607cdcf0",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "2a40bc46b602"
+   ],
+   "first": "2026-12-03T23:25+09:00",
+   "last": "2026-12-03T23:25+09:00",
+   "head_title": "프로야구 NC 홈페이지 '회원 개인정보' 유출"
+  },
+  {
+   "id": "C4b89b3cb",
+   "incident_id": "HW-2026-044",
+   "type": "신규 해킹 사고",
+   "members": [
+    "04faf330ddd0",
+    "cf0f5de87658"
+   ],
+   "first": "2026-12-02T15:41+09:00",
+   "last": "2026-12-03T14:00+09:00"
+  },
+  {
    "id": "C081cedd0",
    "incident_id": null,
    "type": "보안 정책",
@@ -10040,16 +10305,6 @@
    "first": "2026-12-02T16:56+09:00",
    "last": "2026-12-02T16:56+09:00",
    "head_title": "보험사 정보 유출 확산…외부 수탁업체가 '보안 취약고리'"
-  },
-  {
-   "id": "C4b89b3cb",
-   "incident_id": "HW-2026-044",
-   "type": "신규 해킹 사고",
-   "members": [
-    "04faf330ddd0"
-   ],
-   "first": "2026-12-02T15:41+09:00",
-   "last": "2026-12-02T15:41+09:00"
   },
   {
    "id": "Caaf0c3a0",
@@ -10105,9 +10360,11 @@
     "046df8e374f0",
     "9531088d1d06",
     "5b89e8352083",
+    "7a2f56cc5753",
     "d8790fa83ba2",
     "402341d7f0b2",
-    "3df6972dab15"
+    "3df6972dab15",
+    "ba387faf7345"
    ],
    "first": "2026-12-01T11:36+09:00",
    "last": "2026-12-01T15:35+09:00"
@@ -10169,6 +10426,7 @@
     "8dbfaaf9da92",
     "4ce73fee6930",
     "26811b47c046",
+    "6c70ba051413",
     "edcd501327c2",
     "04c443c178d1"
    ],
@@ -10181,6 +10439,7 @@
    "type": "신규 해킹 사고",
    "members": [
     "15c8399ae418",
+    "5aebc4797bac",
     "94872c784676"
    ],
    "first": "2026-11-30T15:44+09:00",
