@@ -21,6 +21,7 @@
   function cur(inc, k) { var v = inc.damage[k]; return v ? v.current : null; }
   function approx(inc, k) { var v = inc.damage[k]; if (!v || !v.history || !v.history.length) return false; return !!v.history[v.history.length - 1].approx; }
   function won(n) {
+    if (n < 0) return '-' + won(-n);
     if (n >= 1e8) { var e = n / 1e8; return (e >= 100 ? Math.round(e).toLocaleString('ko-KR') : (Math.round(e * 10) / 10)) + '억원'; }
     if (n >= 1e4) return Math.round(n / 1e4).toLocaleString('ko-KR') + '만원';
     return num(n) + '원';
@@ -251,7 +252,7 @@
         var steps = c.history.map(function (h, n) { return (n ? '<span class="arr">→</span>' : '') + '<span class="s1" data-tip="' + esc(h.date + ' · ' + h.kind + (h.note ? '<br>' + h.note : '')) + '" tabindex="0">' + (h.approx ? '약 ' : '') + fmt(h.value) + '</span>'; }).join('');
         var last = c.history[c.history.length - 1];
         return '<div class="chg"><div class="top2"><button class="linkish" type="button" data-inc="' + c.id + '"><b>' + esc(c.company) + '</b></button><span class="ratio">' + (c.ratio ? '×' + c.ratio : '') + '</span></div>' +
-          '<div class="steps">' + steps + '</div><div class="steps"><span class="why">최초 ' + dShort(c.first_date) + ' · 변경 ' + dShort(last.date) + ' · ' + esc(last.kind) + ' · 증가 ' + (c.diff >= 0 ? '+' : '') + fmt(c.diff) + '</span></div></div>';
+          '<div class="steps">' + steps + '</div><div class="steps"><span class="why">최초 ' + dShort(c.first_date) + ' · 변경 ' + dShort(last.date) + ' · ' + esc(last.kind) + ' · ' + (c.diff >= 0 ? '증가 +' + fmt(c.diff) : '감소 ' + fmt(-c.diff)) + '</span></div></div>';
       }).join('') + '</div>';
     }
   };
