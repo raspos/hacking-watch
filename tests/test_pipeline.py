@@ -35,7 +35,27 @@ class Companies(unittest.TestCase):
         self.assertEqual(extract_figures("우리은행 1만7551건")[0]["unit"], "건")
 
 
+def fx_inc(iid, company, disclosed, people=None, money=None, verification="공식 확인", hist=None):
+    dmg = {"people": None, "records": None, "money_krw": None, "downtime_hours": None}
+    if people is not None:
+        dmg["people"] = {"current": people, "history": hist or [{"date": disclosed, "value": people, "kind": "최초 발표"}]}
+    if money is not None:
+        dmg["money_krw"] = {"current": money, "history": [{"date": disclosed, "value": money, "kind": "최초 발표"}]}
+    return {"id": iid, "company": company, "sector": "은행", "title": "t", "dates": {"disclosed": disclosed}, "damage": dmg,
+            "status": "조사 중", "verification": verification, "sources": [{"url": "https://x"}], "attack_type": "미확인"}
+
+
+FIX = [
+    fx_inc("A", "KB국민은행", "2026-10-01", people=2210, hist=[{"date": "2026-10-02", "value": 119, "kind": "최초 발표"},
+                                                          {"date": "2026-10-26", "value": 2210, "kind": "재조사 정정"}]),
+    fx_inc("B", "신한은행", "2026-09-30", people=25000),
+    fx_inc("C", "이나인페이", "2026-11-27", money=2500000000, verification="단일 출처 보도"),
+    fx_inc("D", "프라뱅", "2026-10-14", money=100000000, verification="복수 출처 확인"),
+]
+
+
 class Database(unittest.TestCase):
+    """실제 DB 에 대해서는 불변 조건만 검사한다(관리자 수정으로 깨지지 않게)."""
     def test_valid(self):
         self.assertEqual(build.validate(DB), [])
 
@@ -43,37 +63,33 @@ class Database(unittest.TestCase):
         for i in DB["incidents"]:
             self.assertTrue(i["sources"] and all(s["url"].startswith("http") for s in i["sources"]), i["id"])
 
-    def test_history_preserved(self):
-        kb = next(i for i in DB["incidents"] if i["company"] == "KB국민은행")
-        h = kb["damage"]["people"]["history"]
-        self.assertEqual((h[0]["value"], h[-1]["value"]), (119, 2210))
-        self.assertEqual(h[-1]["kind"], "재조사 정정")
+    def test_history_current_matches(self):
+        for i in DB["incidents"]:
+            for k, v in i["damage"].items():
+                if v and v.get("history"):
+                    self.assertEqual(v["current"], v["history"][-1]["value"], i["id"] + k)
+
+
+class Aggregation(unittest.TestCase):
+    def test_changes_keep_first_value(self):
+        ch = build.changes(FIX)
+        self.assertEqual((ch[0]["first"], ch[0]["current"]), (119, 2210))
 
     def test_people_and_records_not_summed(self):
-        out = build.monthly(DB["incidents"])
-        tot_people = sum(m["people"] for m in out)
-        expected = sum((i["damage"].get("people") or {}).get("current") or 0 for i in DB["incidents"])
-        self.assertEqual(tot_people, expected)  # 건수가 섞이지 않음
-
-    def test_attacker_only_when_confirmed(self):
-        for i in DB["incidents"]:
-            self.assertIsNone(i["attacker"], i["id"])  # 공식 확정 주체가 아직 없음
+        self.assertEqual(sum(m["people"] for m in build.monthly(FIX)), 2210 + 25000)
 
     def test_kpi_excludes_single_source(self):
-        k = build.kpis(DB["incidents"], DB["official_tallies"], build.d("2026-12-04"))
-        single_money = sum((i["damage"].get("money_krw") or {}).get("current") or 0 for i in DB["incidents"]
-                           if i["verification"] == "단일 출처 보도" and (i["dates"]["disclosed"] or "").startswith("2026"))
-        self.assertGreater(single_money, 0)
-        all_money = sum((i["damage"].get("money_krw") or {}).get("current") or 0 for i in DB["incidents"] if (i["dates"]["disclosed"] or "").startswith("2026"))
-        self.assertEqual(k["money_year"], all_money - single_money)
+        k = build.kpis(FIX, [], build.d("2026-12-04"))
+        self.assertEqual(k["money_year"], 100000000)
+        self.assertEqual(k["people_year"], 27210)
 
 
 class Linking(unittest.TestCase):
     def test_incident_for_picks_latest_prior(self):
         art = {"published": "2026-10-26T10:00+09:00", "companies": ["KB국민은행"]}
-        self.assertEqual(incident_for(art, DB["incidents"])["id"], "HW-2026-011")
+        self.assertEqual(incident_for(art, FIX)["id"], "A")
         old = {"published": "2025-01-01T10:00+09:00", "companies": ["KB국민은행"]}
-        self.assertIsNone(incident_for(old, DB["incidents"]))
+        self.assertIsNone(incident_for(old, FIX))
 
     def test_wire_dup(self):
         a = {"id": "a", "outlet": "연합뉴스", "title": "한국거래소 상장공시시스템 해킹…138명 개인정보 유출", "published": "2026-11-30T10:00+09:00"}

@@ -44,7 +44,8 @@ def first(inc, key):
 
 
 def disclosed(inc):
-    return inc["dates"].get("disclosed") or inc["dates"].get("reported") or inc["dates"].get("detected")
+    d = inc["dates"]
+    return d.get("disclosed") or d.get("reported") or d.get("detected") or d.get("occurred")
 
 
 def public_incident(inc):

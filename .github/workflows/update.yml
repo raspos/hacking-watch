@@ -47,8 +47,8 @@ jobs:
         run: |
           git config user.name "hacking-watch-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/news.json data/candidates.json data/runlog.json site/data site/downloads site/rss.xml site/sitemap.xml
-          if git diff --cached --quiet; then echo "변경 없음"; else git commit -q -m "data: 자동 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')" && git push -q; fi
+          git add data/news.json data/candidates.json data/runlog.json
+          if git diff --cached --quiet; then echo "변경 없음"; else git commit -q -m "data: 자동 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')" && (git push -q || (git pull -q --rebase && git push -q)); fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }

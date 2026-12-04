@@ -15,7 +15,7 @@
     "intrusion_est": null,
     "detected": null,
     "reported": null,
-    "disclosed": "2025-10-22"
+    "disclosed": null
    },
    "damage": {
     "people": null,
@@ -62,7 +62,7 @@
     "intrusion_est": null,
     "detected": null,
     "reported": null,
-    "disclosed": "2025-10-22"
+    "disclosed": null
    },
    "damage": {
     "people": null,
@@ -115,7 +115,7 @@
     "intrusion_est": null,
     "detected": null,
     "reported": null,
-    "disclosed": "2025-10-22"
+    "disclosed": null
    },
    "damage": {
     "people": null,
@@ -162,7 +162,7 @@
     "intrusion_est": null,
     "detected": null,
     "reported": null,
-    "disclosed": "2025-10-22"
+    "disclosed": null
    },
    "damage": {
     "people": null,
@@ -209,7 +209,7 @@
     "intrusion_est": null,
     "detected": null,
     "reported": null,
-    "disclosed": "2025-10-22"
+    "disclosed": null
    },
    "damage": {
     "people": null,
@@ -298,6 +298,18 @@
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20250901_0003311504",
      "date": "2025-09-01"
+    },
+    {
+     "title": "랜섬웨어에 '이틀째 먹통'…SGI서울보증, 5% 급락[핫종목]",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RZFdzTVdoR214UTI5YUFXRk12SE5QUFROLWVNZWctcElnYUxPSzdCMm1SaUZ1RjhDRVlqRXJxNXpxT3BVczdJdE1QTFhaZFBwbUpDMTJKQW1NUjdsY2xz?oc=5",
+     "date": "2025-07-15"
+    },
+    {
+     "title": "'랜섬웨어'에 무너진 SGI서울보증, 상장때 약속한 '보안인증'도 안 받았다",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90Q3FYM2lEWWRmTzRCOE9Pb00xcEN2TVBNYnkwcEhadm9MR0x1MzU4b1RSd0tEQ3diUkRVRkRQSEp5blJYclV5SVBXN1dKWmNlVktEMV9fekR3YTg1ZXZhcA?oc=5",
+     "date": "2025-07-16"
     }
    ],
    "last_checked": "2026-12-04",
@@ -317,7 +329,7 @@
     "intrusion_est": null,
     "detected": null,
     "reported": null,
-    "disclosed": "2025-10-22"
+    "disclosed": null
    },
    "damage": {
     "people": null,
@@ -382,6 +394,12 @@
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/financial-policy/5886601",
      "date": "2025-08-19"
+    },
+    {
+     "title": "예스24·SGI 이어 웰컴금융그룹도 해킹 공격…내부정보 일부 유출 확인",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uU3QxeXU2OWZSOURkSk9zOHZyMXdFTy05VGVZQkZmWGZOaDRWR3djSjNJWGs5MmxuaVJUZDBBa19ZR0dsZG1QRFhBc19Ca1F5czVSWHVB?oc=5",
+     "date": "2025-08-18"
     }
    ],
    "last_checked": "2026-12-04",
@@ -495,6 +513,24 @@
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/insurance-card/6245752",
      "date": "2026-07-31"
+    },
+    {
+     "title": "롯데카드 \"해킹 사고로 297만명 고객정보 유출…200GB 분량\"",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02Wlo1cTM2eU5xbm5WcTNqOTEwRW5pNWFCcTVNUnk2UC11TFhMNFJwdWpVbEJwekpUYjF6cm9kLTlHZ2UtRFZfVEdyTlgwZ2RSaTdWSTVmVmxlTUFWMm1BLWg4eVI?oc=5",
+     "date": "2025-09-18"
+    },
+    {
+     "title": "조좌진 롯데카드 대표 \"해킹 유출 297만명…피해액 전액 보상\"",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JZWJwT2pfQndwc2l2aVlBWmlPRzhaVW5nUTlramFiV2JrWXlSaHBvMjVvN0JGUGx0TTA5NDZrQXZxNU1yZjRmRHYzazRpWlE0clBoemdGWEJtZlVBcWFoYdIBeEFVX3lxTFBtdnBxUGJvT21rMlJMOFV1X0F0Y1h1YmNTcFJsaXlRRTI2U3hrTS1DeU5pb0pxcGxIcDRzQlh4ZjhhUmllWkVSMWhONUdNa25tSmEzMW5kTy1FSUhXMmhNdV9jNFNtTFZsMDhnZVN0VkV6cTJnME84Qg?oc=5",
+     "date": "2025-09-18"
+    },
+    {
+     "title": "[오늘의 그래픽] 고객정보 유출 100배로…롯데카드 해킹 피해 눈덩이",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MVEF0dmc5c0paYl9VMjl2emZGdF92cmFFS1l2dGdZaVdQc3d5VThQcWZUWElEMW5pTmtOckR6VEx5ZzlMaVc1ajF6SQ?oc=5",
+     "date": "2025-09-18"
     }
    ],
    "last_checked": "2026-12-04",
@@ -574,6 +610,24 @@
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20251128_0003421653",
      "date": "2025-11-28"
+    },
+    {
+     "title": "[북한 해킹] 6년만에 또 뚫린 업비트…전문가가 본 북한소행 근거",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ucmpVUkJsN0s0NmlmNjVGaHIycEs2MW53QWF1WW5NUW1HeHl5R0RYZ2FVelhhcUx3RnFFdHFjQTdTUVQ5bmRfdUo5angzQUNNSnFDMnp5MlNxb2vSAWBBVV95cUxNdHAwVWlsQnhTbEZmQzJ1U0VsZ01OVkZFNGtiX3FZODRmZ1h0cWw4bUlvY0dlVXYzcWZOVzluSHhiY1QwdVN1Q0RxYmd2eDFLdm9zM1E3ZTdKRlF4S3Z6U0w?oc=5",
+     "date": "2025-11-28"
+    },
+    {
+     "title": "업비트 54분만에 코인 1천억개 털렸는데…해킹 제재 피하나(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYbzE4Y0ktQWJjTlJpeFNtTGFPQ3JGdnZWSlNwUnlOZE03OGRQN3pUUmhXaEU4NVVLenZpMld6eEZpNU5PeFJiN29WR0lZak5nelhfNUdwLXg2Znc?oc=5",
+     "date": "2025-12-07"
+    },
+    {
+     "title": "업비트, 445억 해킹사고 “회사가 전액 충당”…금감원 “현장점검”",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52UVotN0I0d0RQLURlcWZDQldMcTFncm95Q0dPXzRHQjdzT0RNTTR2UVZMNzgwWHVGb3pQMC1BZlpZZG1Qc1B3YzVaeXJzWjFZNFlIaDRB?oc=5",
+     "date": "2025-11-27"
     }
    ],
    "last_checked": "2026-12-04",
@@ -636,6 +690,24 @@
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20251226_0003455914",
      "date": "2025-12-26"
+    },
+    {
+     "title": "신한카드 \"가맹점 대표 휴대전화 번호 등 19만건 유출\"",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QMEdtRms5a2F4Mk5ic2NxbjVMaFNRVjVDUXJ4R2gya3F6ajFpeG96dGxSQkUxRzdmWlBJMGVlNEFLYmZWZEFaRHhXQjAycDFQbHNNbk9rRkRRLW_SAWBBVV95cUxNcHRFaTB2UUJkSzgweUtBY3draUREQnZQX28yMHdpZUtlTC16YjZYcEQybmwzNm1aX2tLOElxdkRvYzk3X1pWN2FfYXN0ejBidmZibjNjTjU0Nm9SYVNuWkQ?oc=5",
+     "date": "2025-12-23"
+    },
+    {
+     "title": "신한카드 가맹점주 개인정보 19만건 유출…\"내부 직원 소행\"",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44NEMtWFo4OExwYlNpTmxHVFhXMU1JcG92U1VUOHJicFk5OTduTWxGckgtTU9iTU91aU9kXzVpUXlTdDg5WTdBNEh6M194ZzB4SnQySEln?oc=5",
+     "date": "2025-12-22"
+    },
+    {
+     "title": "금감원 '정보유출' 신한카드 현장검사 착수…업권 유사 사례도 점검",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ieU54SHplbFB5ZnViTVNldnFwX0l5WndMUkM0LXRqWVluSURGWmoxa0xHeVFxOFprbGtrRnhwc3Vxdklmc3ZDdFNJTWphOUFWdEJ1UlJR?oc=5",
+     "date": "2025-12-24"
     }
    ],
    "last_checked": "2026-12-04",
@@ -704,6 +776,18 @@
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/politics/president/6218806",
      "date": "2026-07"
+    },
+    {
+     "title": "우리은행 고객 연계정보 1만7천여건 유출…\"악용 사례 없어\"",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54UG1VTEc3aTFhRmVhRzB1UDBqNmxnckFaWlQzaWdlYXpJbEdzNW8yVEQ1Z0xjYU0yWU1Pb1RYM0l6bXRxa0g1LW5vZUQ5RjhJMTVuaVoyRUk2UUnSAWBBVV95cUxNUTdhWWM1dVBUdmdSeHR3UTVvVGdHU3M2LVhEYl96bmlSMVc3dU10R0gyVTQ4NndOMU5idzFKb0pvVjNNZmVRRDFQTGhYa1BKOWwtOVh3YXpha3NvR0llN3g?oc=5",
+     "date": "2026-07-03"
+    },
+    {
+     "title": "우리은행, 고객 개인정보 1만7551건 유출…\"피해 발생시 신속 보상\"(종합)",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uMENQczNwSmhKQVRlUmg4dW8yMXpwZDR2dkpJMEtqeDlVcXVxM2UxSFVURUVMN2dOdmRqc0NCOXNOdWkxMHFWcV9JZi1oWkJqSTNadDZhRGwtOWFfN084MNIBeEFVX3lxTE92SDJEVXB3dzh5eUMxdE5lWFYwbnpsSGw2RXRoWGFrZjV6bWZlcVd4Ti1yM1NnSG5NREdLdnlZRFA4b1JHWmE0RzJtTTJ3dXpSTVhQRUlpNUZwVE1mVUlXZHI5SGZjMUdHZ1k5bm1SdjZZdERFSHVVdQ?oc=5",
+     "date": "2026-07-03"
     }
    ],
    "last_checked": "2026-12-04",
@@ -790,6 +874,24 @@
      "outlet": "서울경제TV",
      "url": "https://www.sentv.co.kr/article/view/sentv202610300063",
      "date": "2026-10-30"
+    },
+    {
+     "title": "신한은행서 2만5천명 고객정보 유출…금융당국 긴급 현장조사(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DLWRkTExCRDdIWEFva2tROW5ocERIdXZMc2lhRC1KSTloaTN3SW5rUGxjUjVzck9vTUtJWmwxeGJtTWcwVHMyNEZxM2JEQUdwRjExRFp4TFRWclnSAWBBVV95cUxNejFnODg3VjZxeDBZZnZpdGw4NlFCVkRuanV1ZnF6MnhYWDZEajQtWlRLZVpuOWtIZ0RCY1FJNXhpdmw2ejlMNjlrWVlXT0ZnLTlaZjNiMlJKYlJDbmxfLUg?oc=5",
+     "date": "2026-10-01"
+    },
+    {
+     "title": "신한은행, '주민번호·연소득' 등 2.5만명 고객정보 유출…\"피해 전액 보상\"",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zZlE4UGpWSG95VE50QjJSR18zb3ZDMGE2aGxTbUxkSWVhdS1aSlU1RHh4bDlzOU5UbndJMTlDdWE0ZGdCTkNVTlYxQjc5NDhCWHlwdDZXUENMZnoxZnBra9IBeEFVX3lxTE1PaS1iLTdBWUYxWG5SRFp2U0hNY0JiUTU3c082cHU5cHNNZmNadmdYQzJIQi13Sm9FUE1sTGhlLTZkSFdZMDRNeXRFYWU3dHpUT28ybnhNU0MtaFNhN2FPQ21VTlh2VVppU0tQQlpaQmt0YmtUcHRYSA?oc=5",
+     "date": "2026-10-01"
+    },
+    {
+     "title": "신한은행서 2.5만명 고객정보 유출…금감원 긴급 현장조사(종합)",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zdzhzcjl3c2gxWG1nMm9UZWdBMlFycTZybko2ME9tcTl3TEVHaFB6OGRqVWptazJoT2hUMzNSNVNrTHFPaDQzamhTWmF6ZTFjMDBNcjNWTkVyd0FYcHdhNFhR?oc=5",
+     "date": "2026-10-01"
     }
    ],
    "last_checked": "2026-12-04",
@@ -870,6 +972,24 @@
      "outlet": "서울경제TV",
      "url": "https://www.sentv.co.kr/article/view/sentv202610300063",
      "date": "2026-10-30"
+    },
+    {
+     "title": "신한 이어 KB국민은행도 해킹당해…119명 고객정보 유출(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuY0pITldiMWFrQ2hQdXpaUFVpWlJMOTMtSUY4QjRuN2xIbGdqelNFRWhkSWFGZk44M3FHci1aRW83SEhyN2NsMHhBVEN0OWtEVzl2SEkxSXU5NlXSAWBBVV95cUxQcDctNEpxblFpeDdiMnhOTXk2eUxpRlM1elYyWFItQkJic3hEak1yd0NPNnVfZ1F4Q0l6RTZQbnJldmRFT3FYYkJMNU9KQUFoQ0t0cjN0d2VLX3RkUWFVNm4?oc=5",
+     "date": "2026-10-02"
+    },
+    {
+     "title": "[속보] 국민은행, 정보유출 119명에 통보…피해 발생시 보상",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sS2hWN3FjWG9IUVRGcFJQX0pRTUNqUHFTT183VHU2VlVSZjRPQ1BnN0FJeUY2cUxkbFFuOHYxTzd1anRwaHVhMDlwTWtWM1ZyMmhXR2lRNXpuZUXSAWBBVV95cUxNUmtURVN5dFdXbDBJRFJlTEJPZ1hvTm1HcVdITUpjeXRmQnVkZzVfOGFkbVlfM1gtNV9GSkI1QUhRVzU3V2QzUHBaQ2ZfSjZULUZRMlhZMFJ2WGJDbzdoZE0?oc=5",
+     "date": "2026-10-02"
+    },
+    {
+     "title": "KB국민은행, 직원용 시스템서 고객정보 119명 유출…\"피해 발생시 전액보상\"(종합2보)",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OcFVFZjVUbWpqSDE3LWZ6Qm9kQXd5TC1IQmcyeG0wenpyUWJ3NDBpYklCNTZJbGhJdW5rQ3l1TE1XMjYtcEtGQkpsNC1CZlBNbzNQaFZGMlVodE43Sy0zbtIBeEFVX3lxTE1VMGFmODJaRVA0bkp3ZTZCRDBVdVZnWkMydkN3WF95LWM1RVFJQUx2cnFJXzFnbElYOG9uaVUzRmVvTmRYMUZiU1Y1V1Z3VnJ6WGl3dUNtalh6QndPWFhQQXhGa2IyUXJwX3hUcnp6WmZmU3RNYUxURA?oc=5",
+     "date": "2026-10-02"
     }
    ],
    "last_checked": "2026-12-04",
@@ -926,6 +1046,18 @@
      "title": "신한·KB 이어 하나은행도 뚫렸다…AI 해킹으로 89명 정보유출",
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20261002_0003813142",
+     "date": "2026-10-02"
+    },
+    {
+     "title": "하나은행도 AI 해킹 뚫렸다…89명 개인정보 유출(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tNVE0QjdxeVUwSzRHdlNRZzdVbzIxRkJvUzh4UDhUU3J2WVl6S3BrOEZndHRHX1d2T1VyZ1NmVEwyWDRzZnpIVlZMbHY4VE90ZGxLem91V2hyZG_SAWBBVV95cUxNRXFpelJ3elBHclQxc0lrM0R1Tk5EZldoSDRURXZwbjRpUVFlZWtKcjFla3lsTmpPZG9GR19FWnl5RmkxZ1RYSzU5aW1semlQWVZ6UGo2QV9jMkJialV1R0o?oc=5",
+     "date": "2026-10-02"
+    },
+    {
+     "title": "[속보]하나은행서도 AI해킹…89명 규모 정보유출",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LRjFnZ3B4a1lyT1ZPWHMyYTR5c3ZmUjd6WHVxTzFvUG81VGlzRTJxV0VkSlNMUFhoUWJ3SXVsR3Z4OEdQNjNOQ1RBRGRldjY3cmpfbkg2Z005bGNTWXJUeNIBeEFVX3lxTFBCWUp2emRQWWNvaUpERG53aWxncFFmdUVrSTRXVHo1cGQ0M1dCRF95TFFydG9HdmlVYV9CNjh0YnpFSkF4M19zQ05qRFBxM1EtSXpUX056eE5BU09iTHJDQXRrSzJsUTFVVlBCRWlIb3ExenU2UmVfMA?oc=5",
      "date": "2026-10-02"
     }
    ],
@@ -984,6 +1116,12 @@
      "outlet": "서울경제TV",
      "url": "https://www.sentv.co.kr/article/view/sentv202610300063",
      "date": "2026-10-30"
+    },
+    {
+     "title": "국민·하나·부산은행도 당했다…금융권 해킹 피해 확산(종합2보)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SMDVINmlJV2hJUmkwT01rWEhuZVR5bzFUWEVWeE8tcUJ6ZzRPX2hrLVlFN29pSFdSeEFOc2xQbnJIWjNXb0xmMmNrM3dOUDhPLV9nczkzWl9mb03SAWBBVV95cUxNMGM3NUhXcV93SnZlQ21hUEJ3c3kzamdZejVtUTZ1U3BuQzhISUpnTFE0Z2UtaUdNcGVlLXBOTzV3MExjRnNKWUUwcmZmY05QLURJdmhEWnhPSjlvYW1hR0w?oc=5",
+     "date": "2026-10-02"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1043,6 +1181,24 @@
      "outlet": "서울경제TV",
      "url": "https://www.sentv.co.kr/article/view/sentv202610300063",
      "date": "2026-10-30"
+    },
+    {
+     "title": "웰컴저축은행·현대캐피탈, 해킹 사고 닷새 만에 뒤늦게 인지",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84eExkX01lSTUyRFZjZnlJM2JBdmtOYTdFTHZRbHVzVktUUzBvOS1JVV8wTFdtRWVCRUNQQi1ONDcyWE1RcWp6WFA4cEVweTlEbEpmcHhXMVN0SU3SAWBBVV95cUxNWkY3THYwQU9QVS1Db0JhdURENUpWUjhLLVN5MUhhbl9MbFg0OVJVS2NyRm9XT2NSY1hQMGd2WWtLTGs3SWpObkZuc2l2TERQTTR6UzdnRGNabGVydlRydHM?oc=5",
+     "date": "2026-10-06"
+    },
+    {
+     "title": "해킹 당하고도 닷새간 몰라…웰컴저축은행·현대캐피탈, 뒤늦게 사고 인지",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XV1UwX3hNU1gzSVZ5ZFJ1QVJ2ZHBvU3VsZ3BCN29PWlVaUThveGxmMW9FYXlEamZCOWJnck16TXlMbkJRemFJcmxxRVFDMVBvb2wxR2Q3RjRGdlNkWTJrYtIBeEFVX3lxTE1uTm5lNHRqYzZFYVRtdXZfRnZGbE5XMFZ4ajhqZ2VGdFNzY1VpeVlsdGxBM3dMbGZEZllZUVhfVElSZ3FYV3FrTVVZUGZjRUhUZE1nVWcyUW5GRlFpQVhId2I3Q2pYTnBIN0h6OFN3OElpa3ZOV09LMg?oc=5",
+     "date": "2026-10-07"
+    },
+    {
+     "title": "개인정보 해킹됐는데…닷새 뒤 인지한 웰컴저축銀·현대캐피탈",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53OXMyQ29hUnBsaTg1YzdRZUVzQU5ISUxRcnczY3VJQ3lPVUpSZllFdEFFQ0xiY2R6MEtoS1F3d29fd09VQUkyOUNsWTFXbW5POEpoVXR3?oc=5",
+     "date": "2026-10-06"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1122,6 +1278,24 @@
      "outlet": "서울경제TV",
      "url": "https://www.sentv.co.kr/article/view/sentv202610300063",
      "date": "2026-10-30"
+    },
+    {
+     "title": "예가람저축은행, 고객 개인정보 5만건 유출…4분의 1 털렸다",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56ZEZlWXRlRTJnblhTcmlJTnFFNmZWS1Z3WGUwc0pfbldodWZZWTBlNV9xWlhiLUxMeGlqUDBwRkFpcDRlR2ZiZmYtVTRpZ2tVRmY5M1VUbU1Pd0pEaGY4btIBeEFVX3lxTE5mRDJVMmU1YUpWa3NMUGtaRm5qdnRYNUNJOEpZeG1EYlAydW1xWUdHMzA1eFBzcWtBeFhrczdNSGhNZk9CQ3NrdXo0b1F6TGlqWm8zT2RGRmpyRU5LdmgxYXN3OGluemtXR3ZvMlJXZjQ5S2tuREc0WQ?oc=5",
+     "date": "2026-10-09"
+    },
+    {
+     "title": "금융감독원, '해킹 유출' 예가람저축은행 오늘부터 현장점검",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RUURGeDczcXlTNDlPMWZtenR0VFpoc0pUYXgzWmxTSlhiMXRDcnlucWg5MjJSS2FXZEpxcjE3NzdYUDhGSlY2cjJVVFZfWU1JakwxWG9UQWctOUHSAWBBVV95cUxNaGFudmN5SGw4UnF1eFRMYkg0QWwxU0RRRTNEN2NXX25SSnpFc2RVdzlWQ1ptaTR2U1hWMVBjWHN2dVhJbGVycGNWWElLdTRvWFFsX1ZxV2RPLUt5czVWekI?oc=5",
+     "date": "2026-10-13"
+    },
+    {
+     "title": "금융감독원, '해킹 유출' 예가람·웰컴저축은행 현장점검(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPQ1lYRUNPWGQ5QlZ6cE9Hc1FFVjlDX2ttTzRDQTl3bHFOazFJYkxjN01iTXM0UmtCTkN0SUJRaUFGcjNvSTMzb0puXzdrNmNiV1VvNERaZTJ2VGvSAWBBVV95cUxQTEZLV2FJZGZXc2RLMEFMRVdRaXN2bmtYa1JvbjhnUXJxNV9mRnF2UkhwNkZMYlBqRmt1NF9GU1oyZGRmOWFtczdVdFFlVGozUlBVam1XT1ZqM0FWR1UtYWY?oc=5",
+     "date": "2026-10-13"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1185,6 +1359,24 @@
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20261004_0003813970",
      "date": "2026-10-04"
+    },
+    {
+     "title": "웰컴저축은행, 법인고객 정보 2200건 유출…온투업도 해킹 당해(종합)",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96eG9tMXpkT2pES3RnWWNFOE5CbGJqYVB0SFNkWWhDVENNVExWTnJLNm0tTnlFcjRSNE5WYnhvcnkzUVMxRWZRbDJ2anE5LUtaSzlzcTlTeUd3cFZXVnFYUtIBeEFVX3lxTFBnRkd5VGVIb3BOaEI2VndXTVkxUHB2b1MzSUJtek1SOWh3Q3lUMFQzYmp6VktQbXpkaEtVd09sZm5tVEpiQTBjN2FzbUVHRzVTUl9BYkt5MGhscVBTRUttbU1wVFJkQ2RjSmhDT01SeHcwcVNmRUh6NQ?oc=5",
+     "date": "2026-10-04"
+    },
+    {
+     "title": "웰컴저축은행·현대캐피탈, 해킹 사고 닷새 만에 뒤늦게 인지",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84eExkX01lSTUyRFZjZnlJM2JBdmtOYTdFTHZRbHVzVktUUzBvOS1JVV8wTFdtRWVCRUNQQi1ONDcyWE1RcWp6WFA4cEVweTlEbEpmcHhXMVN0SU3SAWBBVV95cUxNWkY3THYwQU9QVS1Db0JhdURENUpWUjhLLVN5MUhhbl9MbFg0OVJVS2NyRm9XT2NSY1hQMGd2WWtLTGs3SWpObkZuc2l2TERQTTR6UzdnRGNabGVydlRydHM?oc=5",
+     "date": "2026-10-06"
+    },
+    {
+     "title": "해킹 당하고도 닷새간 몰라…웰컴저축은행·현대캐피탈, 뒤늦게 사고 인지",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XV1UwX3hNU1gzSVZ5ZFJ1QVJ2ZHBvU3VsZ3BCN29PWlVaUThveGxmMW9FYXlEamZCOWJnck16TXlMbkJRemFJcmxxRVFDMVBvb2wxR2Q3RjRGdlNkWTJrYtIBeEFVX3lxTE1uTm5lNHRqYzZFYVRtdXZfRnZGbE5XMFZ4ajhqZ2VGdFNzY1VpeVlsdGxBM3dMbGZEZllZUVhfVElSZ3FYV3FrTVVZUGZjRUhUZE1nVWcyUW5GRlFpQVhId2I3Q2pYTnBIN0h6OFN3OElpa3ZOV09LMg?oc=5",
+     "date": "2026-10-07"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1225,6 +1417,12 @@
      "title": "iM뱅크·바로저축은행도 악성코드 감염…금융 침해사고 속출",
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20261004_0003813921",
+     "date": "2026-10-04"
+    },
+    {
+     "title": "iM뱅크·바로저축銀 올해 악성코드 감염…고객정보는 유출 안돼",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lX0ducFc4RWF2bUM3M3Y0dWE5S2hacEtLeFQweDBFMFl5UlFOV283OWhHZmhMLWVpcVFoLWQ1X3A2eC1WbU1tazd0bFp2OThsX3AyWWVPbUQtUVnSAWBBVV95cUxQYWM2WDNmVlA3R214YUd5TkNvVm5aTWtYUnotZWRHWlBScXRuTjNzWUFIRXZ6VUtaZXZ6WFBVVDVuNFJoaVJ0ZEtfbG5QbkVjX1h0QS1WWk5PT1hmX0kwc0c?oc=5",
      "date": "2026-10-04"
     }
    ],
@@ -1324,6 +1522,24 @@
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/general-finance/6319117",
      "date": "2026-10-14"
+    },
+    {
+     "title": "새마을금고, 400명대 고객정보 유출…\"피해발생시 전액보상\"(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOE9EcndadVhyQW9IWEExb3RFODdjSjlSMURWWDJ3eklwbnQzemZCMnM1Q1hLc3V2YWNma0RKM3I4Z3lxbkRmd3hjNjhIZ0lCTFdkaG5Kb1Fxak3SAWBBVV95cUxPSjBROFJ4VjRZX2NsRzUtbDlsbjE1MUYwTTkzaDhxT21BeUNpajZpbEJCcmR0cDlTRmxUNWdtTnh1SG5NbllrT1ItNWVJb0o2RnhhcjhFYW9TZ2dhTkJhNTU?oc=5",
+     "date": "2026-10-13"
+    },
+    {
+     "title": "새마을금고도 뚫렸다…'계좌번호·잔액' 등 400여명 고객정보 유출",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aV0tiblZXSmJBREVmZnFIYWx2OWxhamZGVFRjRmh1LTduZzl4YmNnRlhJVF9hWmFsVG5jVjFKOWVoVnhEZ3hTc2hTamNKVWlhOFo4WUItOF9VbHppZ2g1dtIBeEFVX3lxTE81VFVSTVNOSEQ0bFhTeXQ3WWhqbTJzNzk3aGJrbmF5MXJoZ2pBalEyOE9VY1lqbnRkNjN2VDNIczY2WTNGRUlTRG1ZX2VDSlAta05ybnVEb3RUOVZCRmN5NFFDTFZTMlBHOV9CV21NWTlxaFJraklQXw?oc=5",
+     "date": "2026-10-13"
+    },
+    {
+     "title": "[속보] 새마을금고, 400명대 정보유출 확인돼 당국 신고",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XV1QtVE5HM2ZOZU9SbEdGVkQyS1AzdjgxUHMzYU1ocU9UcENYQkZnUk9iMVVXZzIzVlh1dEtvS0JORkpJUUk3T1BPb196ZWxJaEVyQ3hR?oc=5",
+     "date": "2026-10-13"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1381,6 +1597,24 @@
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/general-finance/6323532",
      "date": "2026-10-18"
+    },
+    {
+     "title": "OK저축은행, 대출 고객 250명 개인정보 유출 확인",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kZ19RRUgybHZ3VEdWREV2eEdkUVAtX1dJQnVJSnVXdkRRRjRMNV9teEl6WlZ5X2Z4MnhaZnRLakFCSTdyU1hqMWFvN0RJMllhazJHXzdyX3M2QWY2UUJHQdIBeEFVX3lxTE5xbDNCSXU0Zm1aNTlhSzBGTVVUY2VFMmtYX0tMUGpEbmFqS1hVa1AwejcxSFhYZjFMX3drWVdrMGc5MUt2aW1xZkpLY0Nzc19aYU5NMWpUNU1DamhqSWlDSk5oN2YtV0h4aFk5bE5uTjVOZDFqTko1cg?oc=5",
+     "date": "2026-10-15"
+    },
+    {
+     "title": "금융위, 오늘 해킹 대응 점검회의…새마을금고·OK저축은행 사고도 논의",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsWWt0Qkl2cllRUHdwdEYwWE1YOUI3ei1QSEZfNTFaNEtLeEdzSjdXeFVEUWgxYkEtRWYwbkdPblYzbk5pY3FOdVhxQmppOUpleDUyRDdudjItczYzSTQwM2VR?oc=5",
+     "date": "2026-10-14"
+    },
+    {
+     "title": "[Biz & Now] 새마을금고·OK저축은행도 해킹에 고객정보 유출",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDTzdDRmhTS0tSNjJRQ0F1cmZyTEkybVdVNVR2MHBBeVZyVU9hU2daRG1oR0xLa3ZLeFNrVnBQR3YxX0t3UmpPa3A5ZWhIdE55TFhiSGpn?oc=5",
+     "date": "2026-10-13"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1432,6 +1666,12 @@
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20261015_0003826982",
      "date": "2026-10-15"
+    },
+    {
+     "title": "'금융사 해킹' 산은캐피탈·DB저축은행 등 16곳으로 확대…10만건 유출(종합)",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zRDJQQXV5dnNrR1JEcExrUzZPLUFtZ0V3c1ExRlNUczBjRXRLM09KY2ZIZ214bHhwSlUxQUFodVBBSkdiblpsRVRzQnpnSGlLN0pObWlGaTB0dUZvWmxjctIBeEFVX3lxTE9JdXdtZktXeW5iVFZ3ZUZiZl9PVkE0c1ZOYmZLS29lTnZSLTJtQWRtOHlEdUJUOGlGd0laVVdheWZ0WlRZZEUzNGVKTG90eHB2TEFXM0stN2RvLWxCN0pyd2FoZ2tOcTdEZFlwVDBtam1wWmxaQXR6RQ?oc=5",
+     "date": "2026-10-14"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1486,6 +1726,12 @@
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/general-finance/6322233",
      "date": "2026-10-16"
+    },
+    {
+     "title": "'금융사 해킹' 산은캐피탈·DB저축은행 등 16곳으로 확대…10만건 유출(종합)",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zRDJQQXV5dnNrR1JEcExrUzZPLUFtZ0V3c1ExRlNUczBjRXRLM09KY2ZIZ214bHhwSlUxQUFodVBBSkdiblpsRVRzQnpnSGlLN0pObWlGaTB0dUZvWmxjctIBeEFVX3lxTE9JdXdtZktXeW5iVFZ3ZUZiZl9PVkE0c1ZOYmZLS29lTnZSLTJtQWRtOHlEdUJUOGlGd0laVVdheWZ0WlRZZEUzNGVKTG90eHB2TEFXM0stN2RvLWxCN0pyd2FoZ2tOcTdEZFlwVDBtam1wWmxaQXR6RQ?oc=5",
+     "date": "2026-10-14"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1549,6 +1795,24 @@
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/blockchain-fintech/6357686",
      "date": "2026-11-18"
+    },
+    {
+     "title": "금융권 해킹, 가상자산 거래소까지 번졌다…고팍스·프라뱅 침해 확인",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UVy1EU1VKaUpTSjZTX09VMUxCVm5QRkVBME51X2ZpemNXRFVFbmVxNjJsT1prSTNXNzdkSHQxNTJFTjNGR2pBRFJyT2FqMEtRdWN6cGdzQWsxRWxtX1VVT1oxUElfdw?oc=5",
+     "date": "2026-10-14"
+    },
+    {
+     "title": "고팍스·프라뱅도 금융권 침해사고…가상자산거래소 '약한고리' 노렸나",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wMjZ3VG1FWERtLVQ5WjVUemRyU1l1ZVhENkhPeGdwbXIwS256RjJJQk1kYmwyRXFTRkkzYnFob1RwdW1oc3F4OFNxNTZicU5BNHhwTzZzOGI0UnUtcXhPekNNdExUZw?oc=5",
+     "date": "2026-10-14"
+    },
+    {
+     "title": "고팍스·빗썸·프라뱅 이어 플라이빗도 고객정보 유출…코인업계 덮친 '해킹'",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40ODBieTg5bWRUd1d0Yzc3ajZfMW1GbkhLZmtneUplajNzM2lJY1FwM0NELXFSa2RZckhvMF95eEpFT0wyeGd5UUxRSTdhdjdwaWozSXQtS2NTMUJad0p5MFpULTNkdw?oc=5",
+     "date": "2026-11-13"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1626,6 +1890,24 @@
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/blockchain-fintech/6336143",
      "date": "2026-10-29"
+    },
+    {
+     "title": "금감원, '해킹으로 1억원 피해' 프라뱅 현장 검사 착수",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAteU9kRWEyWC00dFNwcFpxR0Rfd3ctSzA2dkhpRS1NVU5WMEdVblRfWjBjZXhYSnR4YjFFUXkxSlVWM25WRVdTcXdFeHNxMWwycGZZdkNfUVVGTknSAWBBVV95cUxPRGg1Qnc1ZE9VQy1xMENlSWhuVXMxSE16ZTBHOHlLbE9iaXJNc3hHaXVlZkp5bDMtdURueHRaSkNfcDdaYWFLZ0s1MmMtNzN1clRyMjRYNmhaY3cyU1pyVVE?oc=5",
+     "date": "2026-10-29"
+    },
+    {
+     "title": "코인거래소 프라뱅 해킹에 1억원 털렸다…서비스 전면 중단",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RZjJ4UmZIa3ZWWjJSYjltaVNDd0J5VHhZZjFxNk5oS29YOTNja1hfY2stYzE5XzBGanZxV21sNWxNZzNMclZNTjBNN0s4MzhkZGdCcmNn?oc=5",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "자산 유출로 번진 ‘금융권 해킹’…프라뱅서 돌연 1억 빠져나갔다",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtNklLdUdxUEwybGNBWkN5S0ZNb1J6NEJrZXQ1c0NwckUyZHRyZEo4Zml2QWF2REFGa081TVV3SGk2Nk5oOHMxNVNHdzlxcmpRdU1tNFh3?oc=5",
+     "date": "2026-10-29"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1639,7 +1921,7 @@
    "group": "미래에셋",
    "aliases": [],
    "title": "청약시스템·홈페이지 침해로 1만여명 유출",
-   "summary": "청약시스템과 홈페이지 일부가 침해돼 주민등록번호·계좌번호, 퇴직연금 거래정보와 임직원 정보까지 유출됐다. 처음 약 6800명에서 금감원 점검으로 1만418명이 확인됐다.",
+   "summary": "청약시스템과 홈페이지 일부가 침해돼 주민등록번호·계좌번호, 퇴직연금 거래정보와 임직원 정보까지 유출됐다. 금감원 점검에서 1만418명의 개인신용정보 유출이 확인됐다.",
    "dates": {
     "occurred": null,
     "intrusion_est": null,
@@ -1652,17 +1934,10 @@
      "current": 10418,
      "history": [
       {
-       "date": "2026-11-02",
-       "value": 6800,
-       "kind": "최초 발표",
-       "note": "당초 집계(보도)",
-       "approx": true
-      },
-      {
        "date": "2026-11-18",
        "value": 10418,
-       "kind": "재조사 정정",
-       "note": "금감원 현장점검에서 개인신용정보 유출 1만418명 확인"
+       "kind": "최초 발표",
+       "note": "금감원 현장점검에서 개인신용정보 유출 1만418명 확인(뉴스1). 당초 약 6800명으로 집계됐다는 보도도 있음"
       }
      ]
     },
@@ -1730,6 +2005,24 @@
      "outlet": "파이낸셜뉴스",
      "url": "https://www.fnnews.com/news/202610271429271846",
      "date": "2026-10-27"
+    },
+    {
+     "title": "금융사 해킹 의심 IP 한 달 새 700개 넘어…미래에셋생명 공격 또 다르다",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZS1RxRVFPMkx1dUJtelllcjZLRE9sT2QyaTVnbUIxT2tFM2pzMGxTd0RVdms1LU9OVUxjZzRNRHVhd1BzRjMwLUI1OUpYUEZFNUk5LTJ0dFZJSlJ3R0NRZg?oc=5",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "해킹 10분 만에 대응한 미래에셋생명…홈페이지 사흘째 폐쇄",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UVnU2LWN4OFpVT2Y2M0lIZUNPM293M2VXZDctcGdneWd6X1B6WmRBWjlzQzYydHkzWmY4T1lPU3FuczBiUGlBaVM5MDJvS1NaZkU2X2tzeFhTUHc4TWxNUA?oc=5",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "미래에셋생명 해킹에 고객 1만명 정보 유출…현대해상·AIG도 공격",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBocXR5Z18waWxDQVh4ZU5PVlJSeFJ3TXBVeGU5UFlicTBDdHUxVlZrNE9YTXp1aUVjaklkSlBtcnZ5d0ZnUGlLNF9YeU04OGZtWVptd2FKSGJKZ2NKTUd1Wg?oc=5",
+     "date": "2026-11-18"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1817,6 +2110,24 @@
      "outlet": "톱스타뉴스",
      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290590",
      "date": "2026-12-01"
+    },
+    {
+     "title": "대신증권서 고객정보 3만8000건 유출…이찬진 \"사이버 공격 전방위 확산\"(종합)",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sWEVqQklVSTVJZmt2a2ZpdHh3eVVuWTZmQlJwNlRlU3ppOVJTODZDenVBZFZoVzk2Q0N6dmNuS1BaMlZDODV6aTJmVXpWYmN2NUttN18tNnFOWmw5ODRIY9IBeEFVX3lxTE5qcmxlaUt0Wmt2R0FZRkYwbDRfSWpPcS1vX0ZWRzZvN3YzUHBYYS1KTHZlcWkwbS1iLVgtY2g4SENVeFlqRFdnRFFSUGh3WS0tb1ZtV2hIdUpsMTZ4VnltUjJLVWM0TEZxZlFvbUtpZ3ViSHczNzJ6SQ?oc=5",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "금감원, '3.8만명 정보유출' 대신증권 현장점검 착수(종합)",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XVmRubnE4Rlo1UFFheGs0WUx1RHZ4d01VWFp6bzgyd0NTZ2RjLUtJRnkxT3RkWFVWaktyNDlaYlR2WmlROU8zbF83RWZwWk84VW80ZzJwYVE2NGZDRlNocdIBeEFVX3lxTE9lSFV0RjBpbldHVk9La2QwbWtuc1NUaGpWZEo3c3VIb1RNLTZZZnp6UEE1ckd2RHh3VnZVZUxpRUMtZ0NRbzNJa2tkMjZaZlJobFYtV3hkbFo2T2pmUUsweWhBVTNGOWszcy0wbDY2VXZWZVRCaGdSOA?oc=5",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "대신증권, 고객정보 3만8000명 유출…IP 즉시 차단 등 조치",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nRUJTZnFmVGtkaXNpaHFMdDdRcHNpM1o2d3RqZHlXSE13c3ZUWWdEZ3VrdWhPcXlXY3ZzVmM5U0hUOVpTeEZ1S1hpUUJaTFdvbEQ5Y0VjSXUwN25MV1l6a9IBeEFVX3lxTE90RmRJNjNpemhfcEFOZnpiT1IxWjhSMlJzOGlNaVN0U01FY2lGbHJTeWNCeU95cXZ5Vi1Ia3kzZ0cxRmFHdkRsWFZ1ZnlNTjV2Vk5uZnloNGlLQmJ0dHpkYnNQaDh6aXM3WUFzcG9rcUJva0x5Z0FfeA?oc=5",
+     "date": "2026-10-28"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1880,6 +2191,24 @@
      "outlet": "비즈워치",
      "url": "https://news.bizwatch.co.kr/article/market/2026/11/10/0029",
      "date": "2026-11-10"
+    },
+    {
+     "title": "靑 안보실, 빗썸·미래에셋·대신증권 해킹 긴급점검…\"2차 피해 차단 만전\"(종합)",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84ZzI0VWVWMjVwUTBSU0dIWXB5UmpoeENNQjlkR21wRzdoaGFzR1hqdFhTTWE1NThTRENwZVZpeXZ5aVRuaFJ1ZFZrcXZ5MExONnlPWTZxN2lYaXhtdjF2T9IBeEFVX3lxTE5IeTdkdUdsU0FXX0gtbktzMDVoOHlxenRvM2RhR3Fad1BnZ3RHV0tzVUhmMjZVWGtRb2lMa0dlb0hOUW53R2RWb0hEUHV2R29pMUJwNzVmbkdiTFhmcW1PWkI3d1V6VW5SaWdoSnJGVFRRTXRESG1UZw?oc=5",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "빗썸, 개인정보 700건 유출 확인…고객정보 수백건도(종합)",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TMlY1QkZFTEVxVmRreUJ5dGltbUFUUWpPbGk4OTBvY0szX1JYZkdaMmk4cWY3NU5Zekk0Zk53V1g1YnZaSkJ3bHd0VU1TODdmNHZLc0pGRVdvSDRvVlcxatIBeEFVX3lxTFBnNVp0eFo4NzVJV2ktWHhycEhxVXlVS2cxNnI0SFdQMUxFeEg1M1NDNUNSZFh5b0w5TmlFZkFEQk5WUGQ3X0xmY1BUUzNOR2VZMjFPMzB2dW1STWpvdHhsS2dfSUhWX3FvcDZhN25kajFlQVhPT2Zlbw?oc=5",
+     "date": "2026-10-29"
+    },
+    {
+     "title": "임직원 넘어 고객정보까지…빗썸 해킹에 844명 개인정보 노출(종합)",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uSXRVT2tiWjlnd2s5M0ViWVVPeUVodVZhTDhTUzhXUTU2b1hqSk9DQW1BZDNoWUQwNXpEQS14N3E0YTdGZE9nU0hMZXVDaTZJLWNta1VfRC1ralgwcG91VHFYckpQUQ?oc=5",
+     "date": "2026-10-29"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1932,6 +2261,24 @@
      "title": "금투업계로 번진 금융권 해킹…대신증권·미래운용 뚫렸다",
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/general-stock/6334746",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "빗썸·미래에셋운용·대신증권까지 해킹 사고…전 금융권 확산(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4Nl9Jel9TVWpleVFfUlNST2llcE11M0RveWlGQ2dvNk5HMHFLalpnSFViZ3NJNEc3bW40WHpDQkRna1paSjBDcDl2NF8teVdKSDRqYjVUSjhIc0HSAWBBVV95cUxOT2xvMnFnODRlVkpEMm9ZVVFFaVRUNURucHJBQ3h0Mlg2eTRRY1BQa1BpdVpjYWRzbURuOTF4ZXBPOHR2c3JIN3o3Y1VKaVdaS1kyYXR5QjBMYlc2Wm1wcFo?oc=5",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "빗썸·미래에셋운용·대신증권도 해킹침해 확인…당국 현황 파악",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1Zi1VNWRSN3JrNXZLVnNaWF9KbVdtMjNyQWFfSzlLWXR2T2JTam5RVzg3TDZpUFc1dEI4WFVwei1DdTJCU1pmbVlmdVI2VmN1aGljaFNicXdRSE3SAWBBVV95cUxPWnhaTUVaNGxmbWhUNmlBbUpFUmUxTjI1WmhYVUNTM1Z0Z2ZiY1lFUHR0aWNOalp1anJXWVB0WUhEcFlqc25kZ3BHT29nZXZZdmgxMUVQVFpBd1FDSzFsLXo?oc=5",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "경찰, 미래에셋운용·대신증권·빗썸 해킹 입건 전 조사 착수",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTcWkwNC1mWXdZbUJrZVB1SmN2TVhzeS1sSWNta0s4T195M2hXM25fSVdGUmpoYlZjdzgtU2ZqSDJKQ3V3eTdnRmRPNHAzZmlGdkFyYzBOcXZ4QmlVUUhnbdIBeEFVX3lxTE1VWHhYelZMa2Vyc0VBNmVTTE11dHI3WlE2TmlTUm9xRi0tTkdQazVkd1VYSVZkWlFnNVNnUU5tbjAwODhRSVhBbnVsN0w1ZDVXVDc5QVF2dXFQLXJOUU5hMXdEZ0haamdCajM1Q2JyN2FsZDkyUUdhZQ?oc=5",
      "date": "2026-10-28"
     }
    ],
@@ -2064,6 +2411,24 @@
      "outlet": "톱스타뉴스",
      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290590",
      "date": "2026-12-01"
+    },
+    {
+     "title": "한양증권, 해킹 사고 발생…고객정보 등 일부 유출",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXTVhsRjlzNHYzWVFXQjlIWTI5ZVNMVjYwMTBDUDYyNk9lWHotdmpwc1NLZ1ZhR2xGRGdJSHQzN3gzN3ZhYmhvWkEyM0xhSDk3VnVXWklfR1lPWERoS0xzONIBeEFVX3lxTE1oMnFNSnoxRl84aHVPcFFWY0d0a2xuV3FNZDVtem5lVFMyS0tnTnR5Q1JBOGlNTUU1VDJXblU3V0ZHN283ZWdZUXdUbnh2MUs0NmN2NWQ1WUFaWWVyRWU4bXhLSUVkTC1uMjhxR3dndUpUWmRsUjdJTA?oc=5",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "한양증권 고객정보 유출 '보안주 급등'…한싹·파수AI 상한가[핫종목]",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BTE4xcVI5THNzNmpBRmd6dDhDLWdrUjVHZ1QzLXJJQW1lOGIwNVZoV3dHUWhuTUp4Z2NjOUxQOGNBTUxJY2YwWHhiWC1fcUtzSXlJaWF1NGgtTGM?oc=5",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "[속보] 한양증권에서도 해킹…고객정보 등 일부 정보 유출",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwRUw2RUo5YzkwQ3NsSjdmZlZmVi1FNXFNNDE1V0duQ1czc0dwTzNtWVE5cUd5bVNDUF83SV9DR01ndHFIYlVlaDhwVGhEMElaTkdiWDNB?oc=5",
+     "date": "2026-11-02"
     }
    ],
    "last_checked": "2026-12-04",
@@ -2138,6 +2503,24 @@
      "outlet": "톱스타뉴스",
      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290590",
      "date": "2026-12-01"
+    },
+    {
+     "title": "미래에셋증권도 3만9천여명 정보유출…당국에 전날 밤 신고(종합2보)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLdHd0c0h3MzBJVlVOUlNaR1NCRmhqZ0lKd3VuTUFCbjVTRkZGY2tvLUpvOTBVZDZJcXBwRUtQSHlCbXlOWEtJRjNpM3NONWJ5aVhieDE0LUExVTTSAWBBVV95cUxOZWZZVnYtT3VqSXhILTBlaGJXTDRYUWZfVFhSTldOeHdxQWhEOFBTVDZWTzlJbF9feVhHODZhLUlkZ0x0RG0wV3BLM0Y1aEV3QVBZZGlxLXlKclZRb2FQQTU?oc=5",
+     "date": "2026-11-07"
+    },
+    {
+     "title": "해킹 대책 문제없나…미래에셋증권도 3만9천여명 정보유출(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoa0NCdUVKTnlDTFZOV1N4T1A1Y0lNYXMtc3N1RDRIeU13V2xwZEZUSkFDZURzMjdWcjdHSVdxdlY1RERPTVRDUlpLNnp5Z3poaGxBSkhpWGl0SWPSAWBBVV95cUxONGluVHRCandGeG1qekpHQmRkN1ByR3ZyajBmQ3dROHpFWTNoZXE0YlM2dFV1MnVZUHh4cmZiaW5WZWFDTDJKcFkxa0Ryb3lmVzdla05JTUlETC1RNXAxekM?oc=5",
+     "date": "2026-11-07"
+    },
+    {
+     "title": "미래에셋증권도 해킹…고객 3천800여명·임직원 3만5천여명 정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nU1lIUmVWLUMwQ0loQUNhQWlyRFFpa1l6LWY4RVc0Q3UxV0UzdVo0QzU5X2Y2NXUtaTdrbHVhWVIxRnVVbFVXUXI2UTJVNURObENMZVBsYm02LWvSAWBBVV95cUxQSTFfb3o2VGdwRjNjVmxZMGkzblV0elFqaEt1OFBVT1Z3TV9mRUNvUTdjNXB6S0MzOVNjYnpBVVBOWTNmeE84WUhiTUdjQ1pLTlRHdXA0Zk1INzNwOE15LS0?oc=5",
+     "date": "2026-11-07"
     }
    ],
    "last_checked": "2026-12-04",
@@ -2202,7 +2585,7 @@
     }
    ],
    "status": "조사 중",
-   "verification": "공식 확인",
+   "verification": "복수 출처 확인",
    "sources": [
     {
      "title": "'보안 파수꾼' 금융보안원도 뚫렸다…금융사 직원 정보 수백건 유출(종합)",
@@ -2221,6 +2604,24 @@
      "outlet": "한국경제",
      "url": "https://www.hankyung.com/article/2026111086421",
      "date": "2026-11-11"
+    },
+    {
+     "title": "금융보안원, 금융사 직원 개인정보 300여건 유출",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CTy03RFhQVG1MUnJnNWo2dXJSc0NnSjBncG1kYjNjVzNYTk1wZnh5ZVVveVNrODRMSVJSRzNkbWFUNk1JeGZLeHh2cm1IdVR3QlhNQUxLNlNtNnNfVDYzctIBYEFVX3lxTE5CTy03RFhQVG1MUnJnNWo2dXJSc0NnSjBncG1kYjNjVzNYTk1wZnh5ZVVveVNrODRMSVJSRzNkbWFUNk1JeGZLeHh2cm1IdVR3QlhNQUxLNlNtNnNfVDYzcg?oc=5",
+     "date": "2026-11-11"
+    },
+    {
+     "title": "안랩 11% 급등…금융보안원마저 해킹, 보안주 '들썩'[핫종목]",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zcm5LQ2lSV2lTZGpYbFRVcGtLY0ZQWjU4blY4V25QQlJEWEtSbk8weUhEallBZ21OQ1BYQ1hmdzdHUy1QOHdyQi11STdpNmN5ay1YbERscFY0a2RLbHZR?oc=5",
+     "date": "2026-11-11"
+    },
+    {
+     "title": "금융보안원 해킹에 금융사 제출 자료 유출…당국 \"엄중 인식, 전면 재점검 지시\"(종합)",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oaEtqSlIxOVNxOWhXVUZ5MllsdzdPX3lXdlhiN3FDX0JucFVKb1FyUmVneXV5Y3dKM1hoYVRvWXI0TmptZkNnZ2dMRkowRW5pa0xWdzVnZm1naUtwZlZJetIBeEFVX3lxTE5FNm5reUxUbU01cTJkcFpvYjVNbjZZV2Z4a1lUZS1UM19oUGhyR0dsdDNKaG9wN1NhVTBvQ0ZEZW9rUUJSNkRLTHRwWW1PUy1peW96NkVaWGNHYUFmN2x3T2JmRjJzd3dvQ21ralJ1R3BqaVBoMlVCZQ?oc=5",
+     "date": "2026-11-10"
     }
    ],
    "last_checked": "2026-12-04",
@@ -2271,6 +2672,12 @@
      "title": "피해 잇따르는데 보안 투자는 못해…해킹에 더 취약한 '코인마켓 거래소'",
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/blockchain-fintech/6353232",
+     "date": "2026-11-13"
+    },
+    {
+     "title": "고팍스·빗썸·프라뱅 이어 플라이빗도 고객정보 유출…코인업계 덮친 '해킹'",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40ODBieTg5bWRUd1d0Yzc3ajZfMW1GbkhLZmtneUplajNzM2lJY1FwM0NELXFSa2RZckhvMF95eEpFT0wyeGd5UUxRSTdhdjdwaWozSXQtS2NTMUJad0p5MFpULTNkdw?oc=5",
      "date": "2026-11-13"
     }
    ],
@@ -2407,6 +2814,18 @@
      "outlet": "톱스타뉴스",
      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290590",
      "date": "2026-12-01"
+    },
+    {
+     "title": "삼성증권, 정보유출 고객에 인당 3만원·보상보험 지원",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261204121900008",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "삼성증권, 정보유출 고객에 3만원 지원금·1개월 수수료 면제",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261204_0003896390",
+     "date": "2026-12-04"
     }
    ],
    "last_checked": "2026-12-04",
@@ -2472,6 +2891,12 @@
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20261125_0003883496",
      "date": "2026-11-25"
+    },
+    {
+     "title": "금감원, '8.6만 명 정보 유출' 한국투자저축은행 현장점검 착수",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lNERYUFNJTG1IbEVtTGVUSm9oSUpBTmRXa3NJc3FuOEJuZGRURGtsZVhpLVV1eEJfYXQzRm1nSjFmSU9VMUVPYmJ3U2p2OFh4aWJzTEM1Sk85WFNRaVRiejdB?oc=5",
+     "date": "2026-11-26"
     }
    ],
    "last_checked": "2026-12-04",
@@ -2528,6 +2953,18 @@
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/general-finance/6368152",
      "date": "2026-11-27"
+    },
+    {
+     "title": "Sh수협은행, 해킹으로 고객 54명 개인정보 유출…\"침해사고 경로 파악 중\"",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzOXRWaGpjN21xM2NONC1YM2dpWUVVVG5ncUExRFhVTTg3WVVWVk9ReTdPTXQ5SlA0Z0g4bkZtSEl3MmJyb3N0NHA2bkg5c3R0YUl1WUs1dWxPcjJRbjJINtIBeEFVX3lxTE5OblN3eXprV2lLd01zRXViU0pTWnVERWFESlB5ajhMVXhzM25hZ2xBZDZpRXhvWl93V2xwOHJtRnAwd2FDeERjcU9XYS1YVG5TMFJ5WmQtVlVGQW5HaW9CemFFQVJqN2pkMC0yVUVaT3VuenFGV3JUdQ?oc=5",
+     "date": "2026-11-27"
+    },
+    {
+     "title": "Sh수협은행, 오늘 5차 행추위…행장 인선에 해킹사고 변수되나",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vU3o5SHZhWWNaekRIQ2puNnRCRmlULVJTZlJTYVNnVW4tdGx5Y3RIZ0F0MlRxbTdXRUMtNDEwY1YtVEUzaGcxSUp1Zkk4ems1SWp5anFvTi1xbUgxMTg0edIBeEFVX3lxTE5HWnRBNmtzazdSUEVqRHlrMC1mbUNWWDJ2M1RMUDZhRTB5ZTBQZ1U4NHdSUUZXUk1fMW4yX3ZnTmdycVZGb0Y0Nk43ME81M3FKdzZ0ZWxVSEFFYy1CY0dDY2FqcnloTHQwLWJMRTh0M3JYeGdqZXpNYQ?oc=5",
+     "date": "2026-12-01"
     }
    ],
    "last_checked": "2026-12-04",
@@ -2552,18 +2989,7 @@
    "damage": {
     "people": null,
     "records": null,
-    "money_krw": {
-     "current": 2500000000,
-     "history": [
-      {
-       "date": "2026-11-27",
-       "value": 2500000000,
-       "kind": "최초 발표",
-       "note": "뉴스1 보도치. 금감원·회사 미확인",
-       "approx": true
-      }
-     ]
-    },
+    "money_krw": null,
     "downtime_hours": null
    },
    "data_types": [],
@@ -2579,7 +3005,7 @@
     }
    ],
    "status": "조사 중",
-   "verification": "단일 출처 보도",
+   "verification": "확인 중",
    "sources": [
     {
      "title": "이나인페이, 해킹에 25억 원 털려…금융권 해킹 피해 '최대'",
@@ -2592,10 +3018,16 @@
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20261127_0003886337",
      "date": "2026-11-27"
+    },
+    {
+     "title": "국내 송금업체 이나인페이 해킹으로 25억원 피해…금감원 현장점검",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KRFB5NFJjb2V4TW85UkxkM0lfeTdoZ0kzbG82MGotdW5HeWxMS0dzaUFWcVFPblNMSGV5N2RHTWVOTXlZTFVxTldQV2t1YUFsS0wwRVl3?oc=5",
+     "date": "2026-11-27"
     }
    ],
    "last_checked": "2026-12-04",
-   "notes": "피해액이 기관별로 충돌 → 관리자 검토 대상.",
+   "notes": "뉴스1은 약 25억원 탈취로 보도했으나 금감원은 피해액을 확인하지 않았고 회사는 고객 자금·정보 유출이 없다고 밝혀 금액은 미공개로 둔다. 관리자 검토 대상.",
    "legal_note": null
   },
   {
@@ -2662,6 +3094,24 @@
      "outlet": "MTN",
      "url": "https://news.mtn.co.kr/article/2026113010063290984",
      "date": "2026-11-30"
+    },
+    {
+     "title": "[속보]한국거래소 공시시스템도 해킹…138명 개인 정보 유출",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKUDk2cVN6bmxnd25vTEp5ZkowZTFEeTZva3VaREJ5MUZHbHh1V1NMZmtLSzlqZGdTcnhyQ0t3NmN3VmVOc2JHMTJsZHhiVVpNZ3Fld1IxNW52MFJEemVaMXh3?oc=5",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "한국거래소 상장공시시스템 해킹…138명 이름·회사 전화번호 유출",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PdTFqcWJhbGpWZEF6N1laSnhNNjFuRGZpa01TVGdqUWlhMlJVVXl2YzRJUXE3MXkwOGE1aFF6azc5bWtFbXo0d3ZCbDFQR01CZlJibS1mMElBeC1RTFh2bNIBeEFVX3lxTE1iZGRMc0VYVFk4czhHQ1VfTTVaZWh0ZUtMY3hBWlU3b3hycG42YWhFeEo2THc4Z3ZpOFhKeWFkT2RQalNJYnRhMmpNVHhCYm1obXVyUVJYRVhZUmdZTFJFcmxjX3B2RVctM3pJMEV0RVRXV0lia2c3Qw?oc=5",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBubzRrdndCZ2JlMUZlVXNsWmNmSjhwOERXWFIxdmh5cG5qQWNLZnYxVFhqanY1enNYdEI3SmcxemVzVTBEcW9VUkRUbWprZ0dId2sybFQzTzltZnPSAWBBVV95cUxNZHREMUJKUXJ3bUdKdW5TUFR0QTJIc1V6RFVDUjdaUDZtX2xMeE93TVF0aG81SVRVOThZR2NEeGxzbGtTU0lqR0dfaDNJRVZNV3E1elhrS2dCSnFXZ3BCcUg?oc=5",
+     "date": "2026-11-30"
     }
    ],
    "last_checked": "2026-12-04",
@@ -2723,6 +3173,24 @@
      "title": "한국거래소 이어 금투협·에프앤가이드까지…금투업계 연쇄 해킹(종합2보)",
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20261130_0003889530",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "거래소 이어 금투협도 해킹 피해…'AI활용' 16명 개인정보 유출(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNekJ3dDNINzNjV09naVB4T0tnR0t4eUtuUlVlNGFUVTlBX29xWU1NMXZOaW9tOVpuYnlJcHozS0EzaHZmM0dCQWlDeDJHUm0tNlo4eUViWGlDaDTSAWBBVV95cUxNdnkycXZDbGM3VHhVUHJKakNseGpYa2VGeXV1WGRNYXprNU1pcnFDVEhEcUI0cE5JallBcFJqV2p4RENZRGJTWEFfa1duZEQ2eXRKaVFTV0lETmlUOUtLVDY?oc=5",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "[속보]거래소 이어 금융투자협회도 해킹…16명 개인정보 유출",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZMERhYWMxbDROcFlQY3hwdDRfSDFSZHNBWDdlSWVxdExPRnBydHZJNzNOdlNhdzJ6ZDYtNW9oSEs3VzlwbEZKNXVNUXVhUmhvamVFa0JzNV9zZW9fdTlaMNIBeEFVX3lxTFBKZ0lyWnlhLVVBUE5aYXQ4bXA2czVpWGdJZGFHQ3U5U19mS3Y5QmJIY0lWZXJNc3JrSDFVN0Frc3JlU3h3c2JlS0pqMFBpejZYMFBFRTd4OWJuMGN2Ri11NllYLWlSeWM3RkVGU1pjM1pxTy1ENWVKOA?oc=5",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "거래소·금투협 잇단 해킹…각각 240여명·16명 정보 유출(종합 2보)",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFN3hZQTllUlVsajBUNUY2d1ZXU01sNWlEQVJUS0RjaWx2VWk2YUZMa3JLVnBsbG5nbHB0TmlNbXJTUnFwcTJmOFVDYnJ5N3R5LTRrMFpaNVhDbVRaaGxz?oc=5",
      "date": "2026-11-30"
     }
    ],
@@ -2833,6 +3301,24 @@
      "outlet": "MTN",
      "url": "https://news.mtn.co.kr/article/2026120117390674784",
      "date": "2026-12-01"
+    },
+    {
+     "title": "한화생명도 '해킹'…고객·설계사 288명 개인정보 유출",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01T19MS3FuVmhjNk8wZnhTemFCOGVBOV9DbWxGWXJ4MUV5MzR4R2hucTNSNmx4aVpNYXlSRmRmcGdzYS1kTnRSX2ZJSTEzTkl1LXhiWmdfb1pwcnNoRVB2bQ?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "한화생명도 해킹 피해…고객·설계사 288명 개인정보 유출",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QUGc4eE53emhXV0dPMFpIZU42b0ZwM25iQ2pxS1VuaEwtUk5IbUlvNUhvYmhMSUZvUGlHTzNsM3RMM1NNYnkzSnJsQzlhZ1ROeUZVZFFTNGNHWTNkOUVJbNIBeEFVX3lxTFBQdlJwOEFySldKVWtRNmpmcDllbEJGSG9xM0ZidmR4ZnJUVW15QmZ6SnF4ZEhYQjd6UU5nRVQ1RVo2c0pMNkdJcXZYdVhUNDVzT3BZMmgwMkZTTkotTXc5RVBIelpjSU93UERsTkFCZUNQMWR0S0s3dg?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "한화생명도 해킹당했다…고객·설계사 288명 개인정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sSzI5Tlk3Y0JBQjVGQllWaXJuaXpETURNQUlmRmpaTmU5TU1qM1RnV0RaTTBETGIzeHEtb25LbnVpOUEzNTM4Y25mT090M2pUWmhCaHFrdmRVenPSAWBBVV95cUxQcU16MUQ5MzNXcE1zeDJMMHppTG9ZM0lfb3JNcFdYbGRGVHkzQ1JrV1B3dkdISUFocHdmcmhkTWVJMTIxdmk1Zzc5Z09TOFVHZ1ZmX19OMDhWdFNhNWxrcE4?oc=5",
+     "date": "2026-12-01"
     }
    ],
    "last_checked": "2026-12-04",
@@ -2867,8 +3353,8 @@
       {
        "date": "2026-12-04",
        "value": 7961,
-       "kind": "재조사 정정",
-       "note": "고객 2859명 계좌번호 등 추가 유출 확인(추가 공격인지 재조사인지 미공개)"
+       "kind": "구분 미공개",
+       "note": "고객 2859명 계좌번호 등 추가 유출 확인. 새 공격인지 재조사 결과인지는 공개되지 않음"
       }
      ]
     },
@@ -2911,6 +3397,24 @@
      "title": "NH투자증권도 해킹 피해(비즈워치)",
      "outlet": "비즈워치",
      "url": "https://news.bizwatch.co.kr/article/market/2026/12/01/0015",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "[속보] NH투자증권도 해킹 피해…5천102명 정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DOEJNS3BuMld6TmZpMERsQVpWX3N5Rm1UV09SVHl1b0FDR3M4NzI4UkZUQ3NNdkZjR1RZcDNYdjhQOUsyc2hVWC1HOTMwWDlsSFFDTW1UV2o1SkHSAWBBVV95cUxQMnBZVXJuNmtCVTB0dlRaa1N0Zmczcnh3c3RJNTBieHNQNHpZa0E3U3BJdzhoT3BUeXBfVFA0YmhyWlJhbENCdW1OOHVRTzkwcXVickpWRTNyT3JiY1FhTVA?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "NH투자증권 해킹에 고객·임직원 등 5천102명 정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aV2hfQXBnUHlaVjV2MkZpRmNKeWFTVGRheER3YUtyLWo1Mi1rTUw2bWtWbXZVM2Y0bHYyU2VkVTgweTBMU01sTHpVa0JtVDhFRmo5NnFaaWoyeW_SAWBBVV95cUxPd0FaUnZmQndGU250WklHRHJ3QUg4MUdrVHlWa09kM1N1T05rTktVR21kUmxVbjdYcnpiVVhkNmVxaW9fNENSalo1NzJmc0E5dlctbVhyLW91YVRJTTVjQXc?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "[속보] NH투자증권도 해킹 피해…5102명 개인정보 유출",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Nb2UyVGVqd0YwZF9saEs0WUwtM1ZDNWR3RTVJODV5amxrc1VEWjBIYzNGZDlNaUNPRndlYk1Fd2dSdEIyUlg2Qm9wNVpCU3VXeUdtYmFNQnJWRXhTOHk0?oc=5",
      "date": "2026-12-01"
     }
    ],
@@ -2965,6 +3469,24 @@
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/insurance-card/6373851",
      "date": "2026-12-02"
+    },
+    {
+     "title": "삼성화재 고객정보 18건 유출…위탁업체 메타엠 해킹 여파",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KQ19SUDBjS0lETHBjX2RBd1pVZjBsX0J2Q0tNY0NaNjB4a3FtTG9mREhMUEctcW1FZkZGdDZZdG5COGhvRWtVamZlM3JGTjYzdUw1TVlIbG5HWkFEV3pUY9IBeEFVX3lxTE9VOHlqZ2dHOWZiMEtlcmhCQW5hTU52c19Za1ZIOUVJUk5fbFBGc05TMVhpY3YxaEJ6LVJyYTF6R2hPQWlsNnlOUlkwaml0QkRONTd3V1VnMnFFZGFLdXE4ZTBmcHFfdkpuWV9iaC1OdWtlU2NoYXBqVQ?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "삼성화재, 위탁업체 해킹사고로 고객 휴대전화번호 18건 유출",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrNFhWTlpJc05yczA3OW1jcXBNZUctbjRzQ3B6R3Q3MTJZOXE2RVNYdUk0aXphY08zdUlBWkwza2Y2VjladzdieUxtTDBmWFlVX1BTSXBrOXQyOEHSAWBBVV95cUxPTW1JNFlnUlBoSlRxSDctUElhRWU2N1JzSm9TMlR2WGRSWS1EcXAwSkdVdUtzRTFpa0pJOFJKMlBOVmN1XzR2WlQyOHcwaWZWVEpsajNBM0MySS1SY01tdHo?oc=5",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "삼성화재 고객 18명 개인정보 유출…위탁업체 해킹 여파",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tR0hpaGZpUklSdjZWWDhZWVFwQWpHTmI0ODNYSkpsM0p0R2ZGcG94c01YT1hpY3hDRlFSdldqZ0VZS3FPZnhDdkR5cWNKTGFsT29hV1l5R0xyM1ZWVENOVQ?oc=5",
+     "date": "2026-12-02"
     }
    ],
    "last_checked": "2026-12-04",
@@ -3013,6 +3535,24 @@
      "title": "산업은행 '해킹'에 퇴직연금 가입정보 유출…\"정확한 규모 파악 중\"",
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/general-finance/6376871",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "산업은행 '해킹'에 퇴직연금 등 정보 유출 정황…금융당국, 5일 현장점검(종합)",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261204_0003896725",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261204156900002",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "[속보] 산업은행, 퇴직연금·뱅킹 시스템 해킹 정황",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261204_0003896682",
      "date": "2026-12-04"
     }
    ],
@@ -3092,16 +3632,16 @@
     "상호금융": 1
    },
    "source": {
-    "title": "금융권 37개사 '해킹'에 정보 47만 건 유출…CEO 보안관리 책임 도마",
-    "outlet": "비즈중앙",
-    "url": "https://www.bizjoongang.co.kr/news/articleView.html?idxno=55231",
+    "title": "금융권 한달 새 해킹 정보유출 47.3만건…자금 탈취 10억원 신고",
+    "outlet": "헤럴드경제",
+    "url": "https://biz.heraldcorp.com/article/10926424",
     "date": "2026-11-05"
    },
    "sources": [
     {
-     "title": "금융권 한달 새 해킹 정보유출 47.3만건…자금 탈취 10억원 신고",
-     "outlet": "헤럴드경제",
-     "url": "https://biz.heraldcorp.com/article/10926424",
+     "title": "금융권 37개사 '해킹'에 정보 47만 건 유출…CEO 보안관리 책임 도마",
+     "outlet": "비즈중앙",
+     "url": "https://www.bizjoongang.co.kr/news/articleView.html?idxno=55231",
      "date": "2026-11-05"
     },
     {

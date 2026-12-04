@@ -27,10 +27,11 @@ def incident_for(article, incidents):
         names = {inc["company"], *inc.get("aliases", [])}
         if not names & set(article.get("companies", [])):
             continue
-        disc = _date(inc["dates"].get("disclosed") or inc["dates"].get("reported"))
+        disc = _date(inc["dates"].get("disclosed") or inc["dates"].get("reported") or inc["dates"].get("occurred"))
         if d and disc and d < disc - dt.timedelta(days=3):
             continue
-        if best is None or (disc and _date(best["dates"].get("disclosed") or best["dates"].get("reported")) < disc):
+        bd = _date(best["dates"].get("disclosed") or best["dates"].get("reported") or best["dates"].get("occurred")) if best else None
+        if best is None or (disc and (bd is None or bd < disc)):
             best = inc
     return best
 
