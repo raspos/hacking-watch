@@ -1,6 +1,38 @@
 {
  "articles": [
   {
+   "id": "7f09a0f87ce1",
+   "title": "산업은행 해킹 정황에 금융당국 현장점검",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80OEp2NkloTXFkYllxT3RQZEJPTGdEU29hZWxVNWdxTU94YjExYi02eDFxY0NqWDhqSHdQTC1xQVZHQk5tSWw3YjFlZVctSTZMay1nODJsOXdBMWZtRDQ4dlZ5RjdLdw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-05T12:02+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "금융당국 조사",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C0dc44977"
+  },
+  {
+   "id": "d855b6147963",
+   "title": "산업은행, 퇴직연금 등 정보 유출 정황",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JX3djUXBiaExNTkZxOGV0ZVRyeWZJRTgtek9VVDFqNS1haFB2U3N6WFpmR0Ezak42RVNYTzNNWDF6aktmQnBSVHg3UHZHdTRxcFl5LXNJR09yNU1NUEttX1RB?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-05T12:02+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C8d2443a9"
+  },
+  {
    "id": "fa70a7f24541",
    "title": "산업은행 '해킹'에 퇴직연금 등 정보 유출 정황…금융당국, 5일 현장점검(종합)",
    "outlet": "뉴시스",
@@ -10152,7 +10184,7 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-05T13:03:17+09:00",
+ "updated": "2026-12-06T02:42:43+09:00",
  "clusters": [
   {
    "id": "C0dc44977",
@@ -10161,10 +10193,21 @@
    "members": [
     "bd6461da41be",
     "3c2e4729f422",
-    "fa70a7f24541"
+    "fa70a7f24541",
+    "7f09a0f87ce1"
    ],
    "first": "2026-12-04T17:47+09:00",
-   "last": "2026-12-04T18:27+09:00"
+   "last": "2026-12-05T12:02+09:00"
+  },
+  {
+   "id": "C8d2443a9",
+   "incident_id": "HW-2026-045",
+   "type": "신규 해킹 사고",
+   "members": [
+    "d855b6147963"
+   ],
+   "first": "2026-12-05T12:02+09:00",
+   "last": "2026-12-05T12:02+09:00"
   },
   {
    "id": "C5f1a30b3",
