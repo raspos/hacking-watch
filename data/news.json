@@ -197,8 +197,8 @@
    ],
    "feed": "google_news",
    "incident_id": "HW-2026-043",
-   "dup_of": "e5b9dec95f5f",
-   "cluster_id": "C13aeaf57"
+   "cluster_id": "C13aeaf57",
+   "dup_of": "e5b9dec95f5f"
   },
   {
    "id": "dbc4c58a9672",
@@ -507,8 +507,8 @@
    ],
    "feed": "google_news",
    "incident_id": "HW-2026-042",
-   "dup_of": "327dfb87ad55",
-   "cluster_id": "Cc2538281"
+   "cluster_id": "Cc2538281",
+   "dup_of": "327dfb87ad55"
   },
   {
    "id": "422fe17d928e",
@@ -1127,8 +1127,8 @@
    "figures": [],
    "feed": "google_news",
    "incident_id": "HW-2026-039",
-   "dup_of": "00a4fa475e7f",
-   "cluster_id": "C7d258534"
+   "cluster_id": "C7d258534",
+   "dup_of": "00a4fa475e7f"
   },
   {
    "id": "5117107cbef8",
@@ -1311,8 +1311,8 @@
    ],
    "feed": "google_news",
    "incident_id": "HW-2026-039",
-   "dup_of": "c184c4adb4c3",
-   "cluster_id": "C10147740"
+   "cluster_id": "C10147740",
+   "dup_of": "c184c4adb4c3"
   },
   {
    "id": "504e853fcbb5",
@@ -10152,7 +10152,7 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-05T06:48:24+09:00",
+ "updated": "2026-12-05T13:03:17+09:00",
  "clusters": [
   {
    "id": "C0dc44977",

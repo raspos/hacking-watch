@@ -1,6 +1,26 @@
 {
  "runs": [
   {
+   "started": "2026-12-05T13:01:46+09:00",
+   "finished": "2026-12-05T13:03:17+09:00",
+   "mode": "regular",
+   "queries": 63,
+   "fetched": 138,
+   "added": 0,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:해킹 site:newsis.com when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:금융보안 site:news1.kr when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-05T06:46:57+09:00",
    "finished": "2026-12-05T06:48:24+09:00",
    "mode": "regular",
