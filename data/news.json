@@ -1,6 +1,22 @@
 {
  "articles": [
   {
+   "id": "b6c0cabcad52",
+   "title": "산업은행도 퇴직연금·뱅킹시스템 해킹 정황",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ENDlZSnlsNWYyTWhObi1CbkxkV2Y2anpWb01QT2hlVm5NSU4tT1VIeWdpb3pfVm1lckNBRjEwRHhvNTBVM3lxV3BNZw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-06T14:20+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C8d2443a9"
+  },
+  {
    "id": "6c35e783d551",
    "title": "대부중개사이트서 등록증 위조·개인정보 불법거래 적발",
    "outlet": "연합뉴스",
@@ -10212,8 +10228,19 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-06T12:41:24+09:00",
+ "updated": "2026-12-07T01:06:05+09:00",
  "clusters": [
+  {
+   "id": "C8d2443a9",
+   "incident_id": "HW-2026-045",
+   "type": "신규 해킹 사고",
+   "members": [
+    "d855b6147963",
+    "b6c0cabcad52"
+   ],
+   "first": "2026-12-05T12:02+09:00",
+   "last": "2026-12-06T14:20+09:00"
+  },
   {
    "id": "Cc414e792",
    "incident_id": null,
@@ -10247,16 +10274,6 @@
     "7f09a0f87ce1"
    ],
    "first": "2026-12-04T17:47+09:00",
-   "last": "2026-12-05T12:02+09:00"
-  },
-  {
-   "id": "C8d2443a9",
-   "incident_id": "HW-2026-045",
-   "type": "신규 해킹 사고",
-   "members": [
-    "d855b6147963"
-   ],
-   "first": "2026-12-05T12:02+09:00",
    "last": "2026-12-05T12:02+09:00"
   },
   {
