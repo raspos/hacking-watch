@@ -9,8 +9,16 @@ databrew WATCH 시리즈 — 대한민국 해킹·정보유출 사고 현황판.
 - `site/` — 정적 화면(GitHub Pages). `admin/` — 로컬 관리자 도구. `tools/seed_incidents.py` — 2026-12-04 초기 소급 조사 기록.
 
 ## 자동 갱신
-`.github/workflows/update.yml` — 한국시간 08·12·18·23시 수집 → 연결 → 빌드 → 수집 자료 커밋 → Pages 배포. 화면용 산출물(site/data, site/downloads, rss.xml, sitemap.xml)은 저장소에 두지 않고 매번 Actions에서 만든다. 푸시는 빌드·배포만.
+`.github/workflows/update.yml` — 한국시간 08:17·12:17·18:17·23:17 수집 → 연결 → 빌드 → 수집 자료 커밋 → Pages 배포. 화면용 산출물(site/data, site/downloads, rss.xml, sitemap.xml)은 저장소에 두지 않고 매번 Actions에서 만든다. 푸시는 빌드·배포만.
 사고 DB(incidents.json)는 자동으로 고치지 않는다. 새 사고·피해 규모 변화로 보이는 기사는 검토 대기에 올라간다.
+
+GitHub Actions는 예약 실행이 지연되거나 누락될 수 있어 정각을 피해서 예약한다([공식 안내](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)). 예약 시각은 실행 보장 시각이 아니다.
+갱신이 멈추면 아래 목록에서 진행·대기 중인 실행이 없는지 먼저 확인한 뒤, 필요할 때 수동 수집을 한 번 실행한다.
+```
+gh run list --repo raspos/hacking-watch --workflow update.yml --limit 10
+gh workflow run update.yml --repo raspos/hacking-watch --ref main -f collect=true
+```
+완료 후 원격 `data/runlog.json`의 최신 `finished`·`added`·`errors`, Actions의 Pages 배포 단계, 공개 `/data/dashboard.json`·`/data/news.json`의 `generated`를 확인한다. Actions 성공 여부와 수집 로그의 외부 요청 오류는 별도로 확인한다.
 
 ## 관리자
 ```
