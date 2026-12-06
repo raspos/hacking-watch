@@ -1,6 +1,15 @@
 {
  "runs": [
   {
+   "started": "2026-12-06T12:39:56+09:00",
+   "finished": "2026-12-06T12:41:24+09:00",
+   "mode": "regular",
+   "queries": 63,
+   "fetched": 144,
+   "added": 2,
+   "errors": []
+  },
+  {
    "started": "2026-12-06T02:41:07+09:00",
    "finished": "2026-12-06T02:42:43+09:00",
    "mode": "regular",
