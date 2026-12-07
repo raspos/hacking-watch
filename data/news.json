@@ -1,10 +1,90 @@
 {
  "articles": [
   {
+   "id": "a97bf0932c85",
+   "title": "산업은행 해킹으로 고객 주민번호·계좌번호·퇴직연금계약번호 등 털렸다",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261207_0003898299",
+   "url_kind": "original",
+   "published": "2026-12-07T10:44+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C8d2443a9"
+  },
+  {
+   "id": "866d5eeff252",
+   "title": "산업은행 해킹에 주민번호·계좌번호까지 털렸다…고객 개별 통지",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjR25ncnBPTW9hX3RxV2VsNGJnQVBYOEp5V1Z0ZDZrbmF0bGoxc2lPb2ZCSWVXTHM3eWdRcFhqWjAzLXg5dWtLbEJXb3Y3ZHBfR0pV?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-07T10:02+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C8d2443a9"
+  },
+  {
+   "id": "2ec02ef112bf",
+   "title": "해킹 협박에 한 달째 '개점휴업'…고팍스, 완전자본잠식에 '이중고'",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9faXo1NWFUNzJDVGtvYXIydnZJcGZacHhxQVZ0bGotR21RUXFDelVKejlaTm5Gdk1tMUdFMWJaOURRei0wNU1BQk45RmNJaXZhc0RUeHJEUFd4NUN1NDU0NkhDT05KUQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-07T06:40+09:00",
+   "companies": [
+    "고팍스"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-023",
+   "cluster_id": "C15b1ca9f"
+  },
+  {
    "id": "b6c0cabcad52",
    "title": "산업은행도 퇴직연금·뱅킹시스템 해킹 정황",
    "outlet": "뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ENDlZSnlsNWYyTWhObi1CbkxkV2Y2anpWb01QT2hlVm5NSU4tT1VIeWdpb3pfVm1lckNBRjEwRHhvNTBVM3lxV3BNZw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-06T14:20+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C8d2443a9"
+  },
+  {
+   "id": "b9b14bf1c42e",
+   "title": "국책은행 산업은행도 뚫렸다…퇴직연금 등 정보 유출 가능성",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qXzYzSVFXdkc4OWlsMkxUNXEzWDNZUnMzTjVwVXFlbnpFLTBoOU5UMktyNGdqeHpVUWx2cjk5blNxMjRtblBKTTRRTQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-06T14:20+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C8d2443a9"
+  },
+  {
+   "id": "4ab235f25a61",
+   "title": "산업은행에 해킹 정황… 퇴직연금 가입정보 유출 가능성",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ieWZSTHU2RFpzTy1GTmE2RU40bkhHZ0xTV0wzaW9GM1F4S1pEc0EyOW5JWjZYdTRqLUxLbFdzNVVhM3gycnNDRXdGQQ?oc=5",
    "url_kind": "google_redirect",
    "published": "2026-12-06T14:20+09:00",
    "companies": [
@@ -946,6 +1026,28 @@
   {
    "id": "b26a0e5b9335",
    "title": "[속보] NH투자증권도 해킹 피해…5천102명 정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DOEJNS3BuMld6TmZpMERsQVpWX3N5Rm1UV09SVHl1b0FDR3M4NzI4UkZUQ3NNdkZjR1RZcDNYdjhQOUsyc2hVWC1HOTMwWDlsSFFDTW1UV2o1SkHSAWBBVV95cUxQMnBZVXJuNmtCVTB0dlRaa1N0Zmczcnh3c3RJNTBieHNQNHpZa0E3U3BJdzhoT3BUeXBfVFA0YmhyWlJhbENCdW1OOHVRTzkwcXVickpWRTNyT3JiY1FhTVA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-01T11:36+09:00",
+   "companies": [
+    "NH투자증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 102,
+     "unit": "명",
+     "text": "102명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-043",
+   "cluster_id": "Cf1a81b5d"
+  },
+  {
+   "id": "ca6306016669",
+   "title": "[속보] NH투자증권도 해킹 피해…고객·임직원 등 5천102명 정보 유출",
    "outlet": "연합뉴스",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DOEJNS3BuMld6TmZpMERsQVpWX3N5Rm1UV09SVHl1b0FDR3M4NzI4UkZUQ3NNdkZjR1RZcDNYdjhQOUsyc2hVWC1HOTMwWDlsSFFDTW1UV2o1SkHSAWBBVV95cUxQMnBZVXJuNmtCVTB0dlRaa1N0Zmczcnh3c3RJNTBieHNQNHpZa0E3U3BJdzhoT3BUeXBfVFA0YmhyWlJhbENCdW1OOHVRTzkwcXVickpWRTNyT3JiY1FhTVA?oc=5",
    "url_kind": "google_redirect",
@@ -10228,7 +10330,7 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-07T01:06:05+09:00",
+ "updated": "2026-12-07T13:19:52+09:00",
  "clusters": [
   {
    "id": "C8d2443a9",
@@ -10236,10 +10338,24 @@
    "type": "신규 해킹 사고",
    "members": [
     "d855b6147963",
-    "b6c0cabcad52"
+    "b6c0cabcad52",
+    "b9b14bf1c42e",
+    "4ab235f25a61",
+    "866d5eeff252",
+    "a97bf0932c85"
    ],
    "first": "2026-12-05T12:02+09:00",
-   "last": "2026-12-06T14:20+09:00"
+   "last": "2026-12-07T10:44+09:00"
+  },
+  {
+   "id": "C15b1ca9f",
+   "incident_id": "HW-2026-023",
+   "type": "신규 해킹 사고",
+   "members": [
+    "2ec02ef112bf"
+   ],
+   "first": "2026-12-07T06:40+09:00",
+   "last": "2026-12-07T06:40+09:00"
   },
   {
    "id": "Cc414e792",
@@ -10465,6 +10581,7 @@
    "type": "신규 해킹 사고",
    "members": [
     "b26a0e5b9335",
+    "ca6306016669",
     "ec4b8b460724",
     "ccd98b7f3a70",
     "046df8e374f0",
