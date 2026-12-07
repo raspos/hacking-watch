@@ -1,6 +1,42 @@
 {
  "articles": [
   {
+   "id": "c27b0cb4e33b",
+   "title": "금융지주 해킹 과징금 50억→최대 2.4조…전금법 개정안, 국회 넘을까",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85N3dFRURXOGdudGlkZnpQRk5fQmwxNkJCSWhQNzRqN1lRVVFqbDlfZ1NpZ0hEVFBrWUVtSi1UZUlGaFFmalVuRE1XTlNPdDZWakR3RFJZOWx4MFRxSk9EOVpn?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T05:10+09:00",
+   "companies": [],
+   "type": "과징금 및 제재",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C011910eb"
+  },
+  {
+   "id": "536df083c1c6",
+   "title": "산업은행 해킹에 216명 정보 유출…주민번호·계좌번호 포함",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261207138200002",
+   "url_kind": "original",
+   "published": "2026-12-07T16:47+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 216,
+     "unit": "명",
+     "text": "216명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C8d2443a9"
+  },
+  {
    "id": "a97bf0932c85",
    "title": "산업은행 해킹으로 고객 주민번호·계좌번호·퇴직연금계약번호 등 털렸다",
    "outlet": "뉴시스",
@@ -155,6 +191,22 @@
    "feed": "google_news",
    "incident_id": "HW-2026-045",
    "cluster_id": "C8d2443a9"
+  },
+  {
+   "id": "b68f0c56846c",
+   "title": "산업은행 정보 유출 정황, 금융당국 현장점검",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ldGo2RTF0RFljWVlhd1dsR3lsTUo5SHhiUG9Rb01yN2xzZnhMUzlzc0RydnlXb1pNVWpJRTV0SjNwRFVUbFVXcU8tOGl5Tk9nWFd5NHJYUGFmZW1uQjRqQw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-05T12:02+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "금융당국 조사",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C0dc44977"
   },
   {
    "id": "fa70a7f24541",
@@ -888,6 +940,33 @@
   {
    "id": "5b89e8352083",
    "title": "NH투자증권, 해킹으로 5102명 정보 유출…고객은 60명 피해",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hVE1jYWZLWUt3LW1KVllENDcwclhER21uZUtTc3ByWFFPeFJqNGs0TVhEb3lTQVM5VTBxSjBVR3BReXhYUUVPWUJGYmI0bnh6TXI3TTlqODEzNElLRFQw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-01T12:38+09:00",
+   "companies": [
+    "NH투자증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 5102,
+     "unit": "명",
+     "text": "5102명"
+    },
+    {
+     "value": 60,
+     "unit": "명",
+     "text": "60명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-043",
+   "cluster_id": "Cf1a81b5d"
+  },
+  {
+   "id": "11469fc9e963",
+   "title": "NH투자증권, 해킹으로 5102명 정보 유출…고객 60명 피해",
    "outlet": "뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hVE1jYWZLWUt3LW1KVllENDcwclhER21uZUtTc3ByWFFPeFJqNGs0TVhEb3lTQVM5VTBxSjBVR3BReXhYUUVPWUJGYmI0bnh6TXI3TTlqODEzNElLRFQw?oc=5",
    "url_kind": "google_redirect",
@@ -10330,8 +10409,19 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-07T13:19:52+09:00",
+ "updated": "2026-12-08T07:57:21+09:00",
  "clusters": [
+  {
+   "id": "C011910eb",
+   "incident_id": null,
+   "type": "과징금 및 제재",
+   "members": [
+    "c27b0cb4e33b"
+   ],
+   "first": "2026-12-08T05:10+09:00",
+   "last": "2026-12-08T05:10+09:00",
+   "head_title": "금융지주 해킹 과징금 50억→최대 2.4조…전금법 개정안, 국회 넘을까"
+  },
   {
    "id": "C8d2443a9",
    "incident_id": "HW-2026-045",
@@ -10342,10 +10432,11 @@
     "b9b14bf1c42e",
     "4ab235f25a61",
     "866d5eeff252",
-    "a97bf0932c85"
+    "a97bf0932c85",
+    "536df083c1c6"
    ],
    "first": "2026-12-05T12:02+09:00",
-   "last": "2026-12-07T10:44+09:00"
+   "last": "2026-12-07T16:47+09:00"
   },
   {
    "id": "C15b1ca9f",
@@ -10387,7 +10478,8 @@
     "bd6461da41be",
     "3c2e4729f422",
     "fa70a7f24541",
-    "7f09a0f87ce1"
+    "7f09a0f87ce1",
+    "b68f0c56846c"
    ],
    "first": "2026-12-04T17:47+09:00",
    "last": "2026-12-05T12:02+09:00"
@@ -10587,6 +10679,7 @@
     "046df8e374f0",
     "9531088d1d06",
     "5b89e8352083",
+    "11469fc9e963",
     "7a2f56cc5753",
     "d8790fa83ba2",
     "402341d7f0b2",
