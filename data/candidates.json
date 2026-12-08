@@ -1,6 +1,138 @@
 {
  "items": [
   {
+   "key": "new|유안타증권|2026-50",
+   "kind": "신규 사고 후보",
+   "company": "유안타증권",
+   "status": "pending",
+   "created": "2026-12-08T17:17+09:00",
+   "articles": [
+    {
+     "id": "f7598b6d5a90",
+     "title": "유안타증권 \"LG엔솔, 3번째 보안 침해…주가 변동성 클 것\"",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01RjE1cHpDZ0Q3TFpaWG0yZjNTZUMtRXF4VHhEXzVlMXlZZVhtVlU4eU9NdnFVM0IybjRPU3prTkZFU0hfLTBqRWNnYVFIdVJtQTNhX09ZdHJTY0hJYUpVWdIBYEFVX3lxTE01RjE1cHpDZ0Q3TFpaWG0yZjNTZUMtRXF4VHhEXzVlMXlZZVhtVlU4eU9NdnFVM0IybjRPU3prTkZFU0hfLTBqRWNnYVFIdVJtQTNhX09ZdHJTY0hJYUpVWQ?oc=5",
+     "published": "2026-12-08T08:44+09:00"
+    }
+   ]
+  },
+  {
+   "key": "new|NHN페이코|2026-50",
+   "kind": "신규 사고 후보",
+   "company": "NHN페이코",
+   "status": "pending",
+   "created": "2026-12-08T17:17+09:00",
+   "articles": [
+    {
+     "id": "ff4cde9721ae",
+     "title": "페이코 회원 정보 유출…NHN클라우드 해킹 여파",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qLXl5eFlsS0I1M2lMT0VnVWFfaElEc3NDd3RnQmV0anQ5N2FKRjY1SHdsN1I2RG9MMUY0WmhabzUxTE1tYVlPcktJQQ?oc=5",
+     "published": "2026-12-08T15:47+09:00"
+    },
+    {
+     "id": "21a6a61a5293",
+     "title": "페이코 해킹에 AI 도구 '아르텍스' 사용 정황…IP서 관측",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261208132500017",
+     "published": "2026-12-08T15:31+09:00"
+    },
+    {
+     "id": "1d1103af86fd",
+     "title": "금감원, '606만 명 개인정보 유출' NHN페이코 현장점검 착수",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YU1p5Qm1kNDRFTXhON0VrenFjb3Mzc3RGRWJjcnFjMEhqX0xvbHd1NWUxSUlvM09sRVJpd3RNdkIwUnFMaFYzTEI4d2x5U01KV3pGSnBlc2VTb01mMHB1LVV3?oc=5",
+     "published": "2026-12-08T15:16+09:00"
+    },
+    {
+     "id": "d94d37328a26",
+     "title": "'NHN클라우드 해킹' 도미노…페이코 606만 회원정보 유출(종합)",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZaXFfNEVOVG9SanBSNlhDOTZwVmZUeE14TkhMODF0dHRraFBoeVlpVlNITXc2NHA3NldxbzdLdHpzLXBVbXpfWGttZkIzZ1pqcVRWZy1tV2NWcHdxd19CempNdDdMVm9a?oc=5",
+     "published": "2026-12-08T14:57+09:00"
+    },
+    {
+     "id": "ec70db05bd36",
+     "title": "NHN페이코 해킹에 개인정보 570만건 유출…\"결제정보는 미포함\"(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261208112051017",
+     "published": "2026-12-08T14:41+09:00"
+    },
+    {
+     "id": "dbc21d6251d9",
+     "title": "NHN페이코도 해킹으로 개인정보 유출…개인·가맹점 606만명 피해",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900344",
+     "published": "2026-12-08T14:27+09:00"
+    },
+    {
+     "id": "2b3658ee9c65",
+     "title": "NHN페이코, 606만명 주민번호·계좌번호 등 유출…\"결제정보는 제외\"",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yVUxSTDh6X2M4ODhndWFGSXhrWWQybG5DS1ctZk5mbnNNQXpYeC1QX21mTzR2UjlpYmcwUVFWMW0yMkRPZE5DVVRxRk9QS3BDY0N3dDM4dll2MDFOc2p5TkhWbGFiLTdh?oc=5",
+     "published": "2026-12-08T14:04+09:00"
+    },
+    {
+     "id": "6466303470f2",
+     "title": "[속보]NHN페이코, 해킹으로 개인회원 570만명·가맹점회원 36만명 정보 유출",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900279",
+     "published": "2026-12-08T13:57+09:00"
+    },
+    {
+     "id": "a48fe81e65e3",
+     "title": "[속보] NHN페이코, 해킹에 개인정보 570만건 유출…결제정보 제외",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xXzBoVlJOckJLYXBFTTV3UUxvbklBeHMxUHR1c1g5ZTFTX3hxTmVyYTZ5WWFGRXN3Y1NHbXpZSHhFSnUwNlJNdjRETjNUT3dIVzVQRldYTTBJZ1FjV0NDODFRZkxmdHM?oc=5",
+     "published": "2026-12-08T13:54+09:00"
+    },
+    {
+     "id": "4af2b165bfb5",
+     "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261208106300017",
+     "published": "2026-12-08T13:50+09:00"
+    },
+    {
+     "id": "ea0732195291",
+     "title": "[속보] NHN페이코 해킹으로 개인정보 570만건 유출…\"결제정보 미포함\"",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261208106500017",
+     "published": "2026-12-08T13:41+09:00"
+    }
+   ]
+  },
+  {
+   "key": "new|한국예탁결제원|2026-50",
+   "kind": "신규 사고 후보",
+   "company": "한국예탁결제원",
+   "status": "pending",
+   "created": "2026-12-08T17:17+09:00",
+   "articles": [
+    {
+     "id": "1c47c8b10cb7",
+     "title": "한국예탁결제원도 해킹 피해…일부 주주 개인정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261208158100008",
+     "published": "2026-12-08T17:06+09:00"
+    },
+    {
+     "id": "c83941cdfee1",
+     "title": "'증권가 연쇄 해킹' 예탁결제원도 뚫렸다…개인 주주 정보 유출 정황",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zMHRkSWlpUG00NHA5aU9keXB6ZnlrUjRsTjl0VnlpRnQ3T0hVUlEwWkZheXNDd2FROEx2eXFqdWNfT0xKRmhfR1M5aWxMY1VQUUg1aHVkanJONmM?oc=5",
+     "published": "2026-12-08T17:00+09:00"
+    },
+    {
+     "id": "6606578ee911",
+     "title": "한국예탁결제원도 해킹 공격 받았다…\"정보 유출 여부 파악 중\"",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900709",
+     "published": "2026-12-08T16:28+09:00"
+    }
+   ]
+  },
+  {
    "key": "new|토스뱅크|2026-41",
    "kind": "신규 사고 후보",
    "company": "토스뱅크",

@@ -1,6 +1,26 @@
 {
  "runs": [
   {
+   "started": "2026-12-08T17:15:47+09:00",
+   "finished": "2026-12-08T17:17:16+09:00",
+   "mode": "regular",
+   "queries": 63,
+   "fetched": 144,
+   "added": 22,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:KB라이프 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:롯데카드 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-08T07:55:54+09:00",
    "finished": "2026-12-08T07:57:21+09:00",
    "mode": "regular",
