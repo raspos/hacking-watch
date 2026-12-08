@@ -1,6 +1,357 @@
 {
  "articles": [
   {
+   "id": "280b59fd2827",
+   "title": "증권가 잇단 개인정보 유출…경찰, NH투자·삼성증권 내사 착수",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yZWl5Z1YtQ3dGd0NoaHloRUpBU0pBQnU3Q1V5NVVfQ05XZ0U2UVpiT1BOaEREOE8tN2VpTWtNeTNYNGxhWDlyV2pxV2U2WGROTFBZd0huSEE1YU9tdFRMa3pPbm8?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T21:13+09:00",
+   "companies": [
+    "삼성증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-035",
+   "dup_of": "2ff304cf5bc0",
+   "cluster_id": "Ce0639216"
+  },
+  {
+   "id": "a63b82efdfc0",
+   "title": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261208185400002",
+   "url_kind": "original",
+   "published": "2026-12-08T20:59+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C0cd0c9eb"
+  },
+  {
+   "id": "6e92b56832c2",
+   "title": "경찰, NHN페이코·현대카드 개인정보 유출 사건 수사 착수",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oR0wzYkRIcUQxd2VpMUlvbWlIdFhfVXVRMGNkdkJ5YVpIS0ZCYkd6SGtaT0JJMlBGM21SelNsb3NwMksyTXRuTUN0NVpxRXBUeUx0ZXNGU0dkZEVwYjZBLURablc?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T20:44+09:00",
+   "companies": [
+    "NHN페이코",
+    "현대카드"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C79a4f233"
+  },
+  {
+   "id": "fb3da9b7a30c",
+   "title": "'606만명 개인정보 유출' NHN페이코 해킹 사건, 서울청이 수사(종합2보)",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261208_0003900976",
+   "url_kind": "original",
+   "published": "2026-12-08T20:16+09:00",
+   "companies": [
+    "NHN페이코"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 6060000,
+     "unit": "명",
+     "text": "606만명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C79a4f233"
+  },
+  {
+   "id": "a22003fcaeff",
+   "title": "'개인정보 570만건 유출' NHN페이코 해킹, 서울경찰청이 수사",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4dUloMzVmYV9LbmxFcVU3ZmJQaTJybTVQSEx2Z3JaeDU0ZExKWERnLWhxcjJxcjViUXcwTGJwZWx2NVVtdE1ubkMwSkFNNmZtd3JGbTFsemFZclHSAWBBVV95cUxQUWhaUmNqVGkyLXNVUkUtMDZNdmhKbDNFeklGS0xZRk1vQXN6OXl6bDg1R3RxeHdqWmpVakJTNVNzXy1fWHE4TzRON0lQNmRsbEEtbUpya0V4OWVLYm80RjU?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T20:12+09:00",
+   "companies": [
+    "NHN페이코"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 5700000,
+     "unit": "건",
+     "text": "570만건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Ce5b678b9"
+  },
+  {
+   "id": "c36c1ca8d5b2",
+   "title": "잇따르는 개인정보 유출…현대카드도 해킹 피해",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yZUFPd2RlOWlZSFNJa0VkakQ2WW1iekhXVkhibEdvOVFsd0h6dUo5VDdZOFlIUk1DRlNmUExXRmZMS3B2T3JoZm8yMHI4QkstVnVPY0tBbndmLWdQUkp3Q2R3R1pMZw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T20:08+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C8f620509"
+  },
+  {
+   "id": "cefcec1bd64f",
+   "title": "현대카드 덮친 해킹…가맹점주 개인정보 유출",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wcENubjN0Rl90ZTk1Q2wtd2EyeW5VRGRMQ2xhZ3FlYW94bi1zWUM1WjFkQzRNaDY0VHRMbXdnbF9OTFNIalduSC1MWHVIUmlNOGRucmh3THBOcC1rQXlXeUNCSGJUQQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T20:08+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C8f620509"
+  },
+  {
+   "id": "51e64e22b1fa",
+   "title": "현대카드 해킹…가맹점주 정보 80만건 유출",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03YnJjZm8teFN3R3lhSGctY0FsOEs0dlJUdENhajdkNTc0Nl9wS280UHkzajlPa1FIaHZ6eEJCY1oyNVNKRXpaRDZLbEJDcl8yanlpeUFKTVNTdWdMSi1OekNqdWYyUQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T20:08+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 800000,
+     "unit": "건",
+     "text": "80만건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cd96ad60f"
+  },
+  {
+   "id": "8ba740a21d04",
+   "title": "현대카드도 뚫렸다…가맹점주 개인정보 유출",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnRHZsWHJISDA5WnF1M3hRT0liRFdUUnBQWVYxZkdUWDk3dEU5MFozQlRjZlA3ZjRjNUhDcWpZYlUtMG1aWTBXT1lyX18wUHdZcDgxa2xTNXhGQWlYN3hKYmdHa216Sk5zUTdpS1hNQ0FfaGNWUl85N9IBeEFVX3lxTFBnRHZsWHJISDA5WnF1M3hRT0liRFdUUnBQWVYxZkdUWDk3dEU5MFozQlRjZlA3ZjRjNUhDcWpZYlUtMG1aWTBXT1lyX18wUHdZcDgxa2xTNXhGQWlYN3hKYmdHa216Sk5zUTdpS1hNQ0FfaGNWUl85Nw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T20:08+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C261ef822"
+  },
+  {
+   "id": "9711972f441f",
+   "title": "현대카드 개인정보 유출…금융권 보안 비상",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1dW0tSU52N1JwMmJHWGx3WTlONzQxbzdaSTFoUkdaZmtnd3dwcE1SZVZIcmZqRktqSTVMeHpZYi1GdG1QS3VBR1JxNVJFOWVIREo1a0JqUmczRW5ITi12R255ajAxZw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T20:08+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cc7da42c1"
+  },
+  {
+   "id": "a2db32643135",
+   "title": "로그인 없는 페이지서 뚫렸다…현대카드 가맹점주 정보 유출(종합)",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvTlNKc2ZrZkk4UzBPakpFWXhYelZyWEY3LVViRkpZR18wTmJTZ3FXWDYwX1NwY0NqdjAyUktJNVd3bUpuNkpDTmRlWkZBSUJ5Qm5VbHdtSkxkRjVYWGZPYw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T19:15+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cd96ad60f"
+  },
+  {
+   "id": "df2dd6a7c4f5",
+   "title": "현대카드서도 해킹…가맹점주 80여만명 개인정보 유출",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261208_0003900944",
+   "url_kind": "original",
+   "published": "2026-12-08T18:51+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C8f620509"
+  },
+  {
+   "id": "8c7d97509af1",
+   "title": "현대카드, 해킹으로 가맹점주 개인정보 80여만건 유출",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261208178900002",
+   "url_kind": "original",
+   "published": "2026-12-08T18:41+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cd96ad60f"
+  },
+  {
+   "id": "15dedec9e72e",
+   "title": "[속보] 현대카드도 해킹…가맹점주 80만명 정보 유출",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxTTNrVzdjMUJzVklNQ194MlJYSVBHdDVudGc2Um9KckJWdHF4dnRWekg0X0ZwX3VfWWZiSjdJUjRMd1FscDItWnYtNDI0LVlqNmRBNTln?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T18:37+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 800000,
+     "unit": "명",
+     "text": "80만명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Caae1e742"
+  },
+  {
+   "id": "df97ef688c48",
+   "title": "[속보] 현대카드 해킹으로 가맹점주 80만명 정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jbGVRR3M2ZVB2LUJKNGlPbS1RcmJfNmtPU3VBV3JWMWdvREFNc3dYemFhbmd2RHJPajZlbHBSbXA2Y2prbS1Rakpqc3FoY1Jtd05zd0luMFF4RlXSAWBBVV95cUxNWVpLdUVZOWNlSFVERkM3OXQya3NZcldTVzZkWl9XNDFMYkdzaGJDdy1VOVVOaGNVclJuTlBoSXZCMnR4ZHNPSkYxY0V3Y2J3a3ZGTnpKQW94MlJoMUlJUzE?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T18:34+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 800000,
+     "unit": "명",
+     "text": "80만명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "dup_of": "dc5f3f80f291",
+   "cluster_id": "Cd96ad60f"
+  },
+  {
+   "id": "dc5f3f80f291",
+   "title": "카드업계도 뚫렸다…현대카드, 해킹에 가맹점주 80만명 정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZ1hpWFdiSDNEYmZGai15MS1wa2RzQ19ETTVqaFdYNjhFb2ExakJzQ0ttNTBOVzNJSGViRWMtWXR5dWxKcVNBR2Q0NGVxS0tPUTcxamM4bVdJY0wtdFB3cA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T18:33+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 800000,
+     "unit": "명",
+     "text": "80만명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cd96ad60f"
+  },
+  {
+   "id": "425586213686",
+   "title": "'해킹 과징금 매출 3%' 전금법 개정안 또 보류…금융위 설명 듣고 재논의",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sbjdJRi1EVnZBaWpWS202d3phMk5RNnhSLTFleVdaYTVZbFY3dy1RR1ZXRjUwdGpFZXZVY1c2SHZWdTM1T3RsMWozdVZvQzdjOFQzcHlSNlhxeGx5MWN0SWln?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T18:20+09:00",
+   "companies": [],
+   "type": "과징금 및 제재",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C86226584"
+  },
+  {
+   "id": "4ccbcacd5b9b",
+   "title": "금융사 해킹에 ‘매출 3% 과징금’ 개정안…국회서 또 막혔다",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaM05tRkRYUHBmYnZmbk53UG14SFNuMkNWaFdkeWdMY3pfZ0xpQmZuZTdSRXBVaW0tNUZQMXpIUnVOMDdhRzVoaUdDS2d0ekdFMGJMNmpB?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T18:11+09:00",
+   "companies": [],
+   "type": "과징금 및 제재",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C86226584"
+  },
+  {
+   "id": "058e070af7bb",
+   "title": "[속보] 현대카드, 해킹으로 정보 유출…금감원에 보고",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjWXI4RmRWVVBIdVRtVEFLUm9BWTdhQnpMMkQxb2M0cmswZXdOVTVQQmRuLVAxOVRySm1tVEFDSWpiUG5kdjFHZndLZHdyeEtoQmRyMTV2cGZubVk1VVdmZA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T18:03+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cd96ad60f"
+  },
+  {
+   "id": "1f7ca339b2b1",
+   "title": "[코인프리즘] 거래소 협력사 해킹당하면 누가 배상하나",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261208167400002",
+   "url_kind": "original",
+   "published": "2026-12-08T17:43+09:00",
+   "companies": [],
+   "type": "고객 보상",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C462c8965"
+  },
+  {
    "id": "2ff304cf5bc0",
    "title": "경찰, NH투자·삼성증권 개인정보 유출 내사(종합)",
    "outlet": "뉴시스",
@@ -96,8 +447,8 @@
    ],
    "feed": "publisher_rss",
    "incident_id": null,
-   "dup_of": "1d1103af86fd",
-   "cluster_id": "Ce42f6b97"
+   "cluster_id": "Ce42f6b97",
+   "dup_of": "1d1103af86fd"
   },
   {
    "id": "6606578ee911",
@@ -129,8 +480,8 @@
    "figures": [],
    "feed": "google_news",
    "incident_id": null,
-   "dup_of": "ea0732195291",
-   "cluster_id": "Ce5b678b9"
+   "cluster_id": "Ce5b678b9",
+   "dup_of": "ea0732195291"
   },
   {
    "id": "ff4cde9721ae",
@@ -206,8 +557,8 @@
    ],
    "feed": "google_news",
    "incident_id": null,
-   "dup_of": "a48fe81e65e3",
-   "cluster_id": "Ce5b678b9"
+   "cluster_id": "Ce5b678b9",
+   "dup_of": "a48fe81e65e3"
   },
   {
    "id": "d94d37328a26",
@@ -338,8 +689,8 @@
    ],
    "feed": "google_news",
    "incident_id": null,
-   "dup_of": "ea0732195291",
-   "cluster_id": "Ce5b678b9"
+   "cluster_id": "Ce5b678b9",
+   "dup_of": "ea0732195291"
   },
   {
    "id": "a48fe81e65e3",
@@ -10832,8 +11183,131 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-08T17:17:16+09:00",
+ "updated": "2026-12-09T06:26:43+09:00",
  "clusters": [
+  {
+   "id": "C0cd0c9eb",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "a63b82efdfc0"
+   ],
+   "first": "2026-12-08T20:59+09:00",
+   "last": "2026-12-08T20:59+09:00",
+   "head_title": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'"
+  },
+  {
+   "id": "C79a4f233",
+   "incident_id": null,
+   "type": "피해 규모 확인",
+   "members": [
+    "fb3da9b7a30c",
+    "6e92b56832c2"
+   ],
+   "first": "2026-12-08T20:16+09:00",
+   "last": "2026-12-08T20:44+09:00",
+   "head_title": "'606만명 개인정보 유출' NHN페이코 해킹 사건, 서울청이 수사(종합2보)"
+  },
+  {
+   "id": "Ce5b678b9",
+   "incident_id": null,
+   "type": "피해 규모 확인",
+   "members": [
+    "ea0732195291",
+    "a48fe81e65e3",
+    "ec70db05bd36",
+    "a22003fcaeff"
+   ],
+   "first": "2026-12-08T13:41+09:00",
+   "last": "2026-12-08T20:12+09:00",
+   "head_title": "[속보] NHN페이코 해킹으로 개인정보 570만건 유출…\"결제정보 미포함\""
+  },
+  {
+   "id": "C8f620509",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "1c47c8b10cb7",
+    "df2dd6a7c4f5",
+    "c36c1ca8d5b2",
+    "cefcec1bd64f"
+   ],
+   "first": "2026-12-08T17:06+09:00",
+   "last": "2026-12-08T20:08+09:00",
+   "head_title": "한국예탁결제원도 해킹 피해…일부 주주 개인정보 유출"
+  },
+  {
+   "id": "Cd96ad60f",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "058e070af7bb",
+    "dc5f3f80f291",
+    "8c7d97509af1",
+    "a2db32643135",
+    "51e64e22b1fa"
+   ],
+   "first": "2026-12-08T18:03+09:00",
+   "last": "2026-12-08T20:08+09:00",
+   "head_title": "[속보] 현대카드, 해킹으로 정보 유출…금감원에 보고"
+  },
+  {
+   "id": "C261ef822",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "8ba740a21d04"
+   ],
+   "first": "2026-12-08T20:08+09:00",
+   "last": "2026-12-08T20:08+09:00",
+   "head_title": "현대카드도 뚫렸다…가맹점주 개인정보 유출"
+  },
+  {
+   "id": "Cc7da42c1",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "9711972f441f"
+   ],
+   "first": "2026-12-08T20:08+09:00",
+   "last": "2026-12-08T20:08+09:00",
+   "head_title": "현대카드 개인정보 유출…금융권 보안 비상"
+  },
+  {
+   "id": "Caae1e742",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "c83941cdfee1",
+    "15dedec9e72e"
+   ],
+   "first": "2026-12-08T17:00+09:00",
+   "last": "2026-12-08T18:37+09:00",
+   "head_title": "'증권가 연쇄 해킹' 예탁결제원도 뚫렸다…개인 주주 정보 유출 정황"
+  },
+  {
+   "id": "C86226584",
+   "incident_id": null,
+   "type": "과징금 및 제재",
+   "members": [
+    "4ccbcacd5b9b",
+    "425586213686"
+   ],
+   "first": "2026-12-08T18:11+09:00",
+   "last": "2026-12-08T18:20+09:00",
+   "head_title": "금융사 해킹에 ‘매출 3% 과징금’ 개정안…국회서 또 막혔다"
+  },
+  {
+   "id": "C462c8965",
+   "incident_id": null,
+   "type": "고객 보상",
+   "members": [
+    "1f7ca339b2b1"
+   ],
+   "first": "2026-12-08T17:43+09:00",
+   "last": "2026-12-08T17:43+09:00",
+   "head_title": "[코인프리즘] 거래소 협력사 해킹당하면 누가 배상하나"
+  },
   {
    "id": "Ce0639216",
    "incident_id": "HW-2026-035",
@@ -10843,28 +11317,6 @@
    ],
    "first": "2026-12-08T17:11+09:00",
    "last": "2026-12-08T17:11+09:00"
-  },
-  {
-   "id": "C8f620509",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "1c47c8b10cb7"
-   ],
-   "first": "2026-12-08T17:06+09:00",
-   "last": "2026-12-08T17:06+09:00",
-   "head_title": "한국예탁결제원도 해킹 피해…일부 주주 개인정보 유출"
-  },
-  {
-   "id": "Caae1e742",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "c83941cdfee1"
-   ],
-   "first": "2026-12-08T17:00+09:00",
-   "last": "2026-12-08T17:00+09:00",
-   "head_title": "'증권가 연쇄 해킹' 예탁결제원도 뚫렸다…개인 주주 정보 유출 정황"
   },
   {
    "id": "Cabbb9701",
@@ -10932,19 +11384,6 @@
    "first": "2026-12-08T15:16+09:00",
    "last": "2026-12-08T15:16+09:00",
    "head_title": "금감원, '606만 명 개인정보 유출' NHN페이코 현장점검 착수"
-  },
-  {
-   "id": "Ce5b678b9",
-   "incident_id": null,
-   "type": "피해 규모 확인",
-   "members": [
-    "ea0732195291",
-    "a48fe81e65e3",
-    "ec70db05bd36"
-   ],
-   "first": "2026-12-08T13:41+09:00",
-   "last": "2026-12-08T14:41+09:00",
-   "head_title": "[속보] NHN페이코 해킹으로 개인정보 570만건 유출…\"결제정보 미포함\""
   },
   {
    "id": "C47d1f756",

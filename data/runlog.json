@@ -1,6 +1,21 @@
 {
  "runs": [
   {
+   "started": "2026-12-09T06:25:12+09:00",
+   "finished": "2026-12-09T06:26:43+09:00",
+   "mode": "regular",
+   "queries": 63,
+   "fetched": 239,
+   "added": 20,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:이나인페이 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-08T17:15:47+09:00",
    "finished": "2026-12-08T17:17:16+09:00",
    "mode": "regular",
