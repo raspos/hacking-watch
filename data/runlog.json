@@ -1,6 +1,36 @@
 {
  "runs": [
   {
+   "started": "2026-12-09T16:42:56+09:00",
+   "finished": "2026-12-09T16:44:30+09:00",
+   "mode": "regular",
+   "queries": 63,
+   "fetched": 262,
+   "added": 19,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:랜섬웨어 OR 침해사고 site:yna.co.kr when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:해킹 site:newsis.com when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:업비트(두나무) 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:하나저축은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-09T06:25:12+09:00",
    "finished": "2026-12-09T06:26:43+09:00",
    "mode": "regular",
