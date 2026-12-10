@@ -1,6 +1,21 @@
 {
  "runs": [
   {
+   "started": "2026-12-11T03:21:28+09:00",
+   "finished": "2026-12-11T03:23:03+09:00",
+   "mode": "regular",
+   "queries": 63,
+   "fetched": 320,
+   "added": 14,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:해킹 site:yna.co.kr when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-10T09:08:31+09:00",
    "finished": "2026-12-10T09:10:06+09:00",
    "mode": "regular",

@@ -1,6 +1,234 @@
 {
  "articles": [
   {
+   "id": "1c0a65db9c8f",
+   "title": "금융권 '약한 고리'서 60억 탈취…오픈뱅킹이 피해 키웠다(종합)",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBEbE1KLUxOcEJpNm9sVF8teTQ4WUg1VzFsUkQxVjJnRnE4bF9wb2JpUzg0NldMWDR1WDlOcEZqb1NvX1NVaFduaWpIbVpaTmpRRURXMG5uOVg5MkEycXN3dTN3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-10T17:52+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cc3d965c0"
+  },
+  {
+   "id": "8f49efcbe0b6",
+   "title": "전자금융·온투업 해킹 47건에 60억 탈취…즉시 계좌동결 추진(종합)",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261210120051002",
+   "url_kind": "original",
+   "published": "2026-12-10T17:20+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 47,
+     "unit": "건",
+     "text": "47건"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C9cb2c536"
+  },
+  {
+   "id": "d29b41958825",
+   "title": "한국은행 \"충남 20대 인구 연평균 1천600명 수도권 등으로 유출\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261210142500063",
+   "url_kind": "original",
+   "published": "2026-12-10T17:00+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 600,
+     "unit": "명",
+     "text": "600명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cb3148830"
+  },
+  {
+   "id": "177ad04c4757",
+   "title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지(종합)",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261210140051030",
+   "url_kind": "original",
+   "published": "2026-12-10T15:24+09:00",
+   "companies": [],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 7140000,
+     "unit": "명",
+     "text": "714만명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cd811d2d1"
+  },
+  {
+   "id": "ed044690e8f1",
+   "title": "전자금융·온투업 해킹 47건에 60억 탈취…보안 강화",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261210120000002",
+   "url_kind": "original",
+   "published": "2026-12-10T14:01+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 47,
+     "unit": "건",
+     "text": "47건"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C9cb2c536"
+  },
+  {
+   "id": "5098c10200b2",
+   "title": "한전·NHN클라우드 해킹, 금융정보 유출…非금융사도 금융당국 보고해야",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwdDQxeTJvUnBuNzFrRjZxZkhZX2dpc0JIVkNhUFVibXlJOFJCZjljcW1mVUJyMDZoZFE5TXJGRHhKNWxSRWNKektLUWNzN3lDaExzWE0zcXJ1MVIwSUNfMlVR?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-10T14:01+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C6707db60"
+  },
+  {
+   "id": "997ee8bddedb",
+   "title": "금융권 '약한 고리' 47곳 해킹 피해…60억 탈취에 '킬스위치' 도입",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrWThoQ2tNU1k5SmcxcjN1SEdJQUhsc0NjWjNkYmtTTFV1OEs4QzZ5eHhhQWtVSWliOTJJN1NjU2l0N2FlX185UDZsUkZQaDBqbWtFZzZZa2ZTVFoxZDBGZ2lR?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-10T14:01+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cc3d965c0"
+  },
+  {
+   "id": "351ff4f8ce5b",
+   "title": "'해킹 취약' 중소금융 보안 대수술…의심 계좌 신고 전부터  동결 가능해진다",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261210_0003903179",
+   "url_kind": "original",
+   "published": "2026-12-10T14:00+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cdcd5c011"
+  },
+  {
+   "id": "c23aed732a47",
+   "title": "산업은행 해킹에 고객 216명 주민번호 등 개인정보 유출…17개국 IP 사용",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261210_0003903640",
+   "url_kind": "original",
+   "published": "2026-12-10T13:22+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 216,
+     "unit": "명",
+     "text": "216명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C8d2443a9"
+  },
+  {
+   "id": "3bf621fb0f43",
+   "title": "산업은행 해킹에 17개국 IP 동원…고객 216명 정보 유출(종합)",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkczQ4OHhPN2xGZGh6QXg1Ujhtd1E1M0tWYTROSmx1OVNiQnYtcFFDbFE4NXA2cmNCT3BzLUxNSFVfNkVneHE1eFM1aWYxQVRROVZIYXJpUjh3dXfSAWBBVV95cUxPcEhzNWd4YzYwSlhEUXRpcVA5VUNzWUFOaWRWa0VPbHk0ellxYzd6NTJSYTJoeFk4M3gxM2xUVGptVXczb0pHM29fMWd0ZDJXMWw2R2tVWGhyOHAtendaZWo?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-10T09:36+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 216,
+     "unit": "명",
+     "text": "216명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C8d2443a9"
+  },
+  {
+   "id": "b751dee0f385",
+   "title": "삼성화재, 업무용 시스템 외부 침해 정황 확인…\"개인정보 유출 없어\"",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEWEw2dTBUM2czVkZjdWZmUVIxSWdnUFowV2dCS0ZPYXI2TWtyclc3YjJrVENDZlNvb1haX282VXpfRnZFeVN1NG9NRjJLc1JsYi1TQ3NiRzR0YThyTi1zNg?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-10T09:33+09:00",
+   "companies": [
+    "삼성화재"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-044",
+   "cluster_id": "C639a1cff"
+  },
+  {
+   "id": "85ef808340fb",
+   "title": "삼성화재, 임직원 업무시스템 외부침해 확인…\"정보 유출 없어\"",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44QUZacGtRQ1hhSVhIa3IyajlxSVNyZnUwOHZsckI2bkhkdEFxd1k5UjdJUlZQMF95Zl9ZSjhCa2p5MTN5bXpaNnd2bGtQSzZmN0hlTG1HM0k0QkXSAWBBVV95cUxPamF6YnljSmhkT3NTbWpRdEd6LUl5ZWlLaHRCUWhCTTBhTXFsUGJsNW1CSER2dy1KNnlTMXZibnJ3SHBKT3JJYTZRT1BLaWJycHB4b3FLN1hfdWZ4Q0NwaEc?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-10T09:31+09:00",
+   "companies": [
+    "삼성화재"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-044",
+   "cluster_id": "C639a1cff"
+  },
+  {
+   "id": "e4d1aaadad72",
+   "title": "삼성화재, 업무용 시스템에 외부 비정상 접근…\"개인정보 유출 없어\"",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261210_0003903078",
+   "url_kind": "original",
+   "published": "2026-12-10T09:23+09:00",
+   "companies": [
+    "삼성화재"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-044",
+   "cluster_id": "Cc5990d0c"
+  },
+  {
    "id": "9b0741f2186a",
    "title": "산업은행 해킹에 17개국 IP 동원…전날 당국 합동조사 종료",
    "outlet": "연합뉴스",
@@ -108,8 +336,8 @@
    "figures": [],
    "feed": "google_news",
    "incident_id": null,
-   "dup_of": "4495092c8558",
-   "cluster_id": "Cc7da42c1"
+   "cluster_id": "Cc7da42c1",
+   "dup_of": "4495092c8558"
   },
   {
    "id": "2bb240d309bd",
@@ -958,6 +1186,28 @@
    "feed": "google_news",
    "incident_id": null,
    "cluster_id": "Cd75ce30f"
+  },
+  {
+   "id": "f2ba791f7a3c",
+   "title": "NHN페이코 해킹에 606만명 정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkcTJTUDM1bjBGMWRHaTdqMUs1OXRTbTlHaWtxc3JfR3c2Q25iNGt5V3dPQVRWZG1HR25JZHoyQ3VURjd1R2JQUkRvQQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T15:39+09:00",
+   "companies": [
+    "NHN페이코"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 6060000,
+     "unit": "명",
+     "text": "606만명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cb89c20c9"
   },
   {
    "id": "21a6a61a5293",
@@ -11665,8 +11915,116 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-10T09:10:06+09:00",
+ "updated": "2026-12-11T03:23:03+09:00",
  "clusters": [
+  {
+   "id": "Cc3d965c0",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "997ee8bddedb",
+    "1c0a65db9c8f"
+   ],
+   "first": "2026-12-10T14:01+09:00",
+   "last": "2026-12-10T17:52+09:00",
+   "head_title": "금융권 '약한 고리' 47곳 해킹 피해…60억 탈취에 '킬스위치' 도입"
+  },
+  {
+   "id": "C9cb2c536",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "ed044690e8f1",
+    "8f49efcbe0b6"
+   ],
+   "first": "2026-12-10T14:01+09:00",
+   "last": "2026-12-10T17:20+09:00",
+   "head_title": "전자금융·온투업 해킹 47건에 60억 탈취…보안 강화"
+  },
+  {
+   "id": "Cb3148830",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "d29b41958825"
+   ],
+   "first": "2026-12-10T17:00+09:00",
+   "last": "2026-12-10T17:00+09:00",
+   "head_title": "한국은행 \"충남 20대 인구 연평균 1천600명 수도권 등으로 유출\""
+  },
+  {
+   "id": "Cd811d2d1",
+   "incident_id": null,
+   "type": "피해 규모 확인",
+   "members": [
+    "177ad04c4757"
+   ],
+   "first": "2026-12-10T15:24+09:00",
+   "last": "2026-12-10T15:24+09:00",
+   "head_title": "롯데온, 회원 714만명 개인정보 유출…홈페이지·문자로 공지(종합)"
+  },
+  {
+   "id": "C6707db60",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "5098c10200b2"
+   ],
+   "first": "2026-12-10T14:01+09:00",
+   "last": "2026-12-10T14:01+09:00",
+   "head_title": "한전·NHN클라우드 해킹, 금융정보 유출…非금융사도 금융당국 보고해야"
+  },
+  {
+   "id": "Cdcd5c011",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "351ff4f8ce5b"
+   ],
+   "first": "2026-12-10T14:00+09:00",
+   "last": "2026-12-10T14:00+09:00",
+   "head_title": "'해킹 취약' 중소금융 보안 대수술…의심 계좌 신고 전부터  동결 가능해진다"
+  },
+  {
+   "id": "C8d2443a9",
+   "incident_id": "HW-2026-045",
+   "type": "신규 해킹 사고",
+   "members": [
+    "d855b6147963",
+    "b6c0cabcad52",
+    "b9b14bf1c42e",
+    "4ab235f25a61",
+    "866d5eeff252",
+    "a97bf0932c85",
+    "536df083c1c6",
+    "dce8ce684e55",
+    "3bf621fb0f43",
+    "c23aed732a47"
+   ],
+   "first": "2026-12-05T12:02+09:00",
+   "last": "2026-12-10T13:22+09:00"
+  },
+  {
+   "id": "C639a1cff",
+   "incident_id": "HW-2026-044",
+   "type": "피해 규모 확인",
+   "members": [
+    "85ef808340fb",
+    "b751dee0f385"
+   ],
+   "first": "2026-12-10T09:31+09:00",
+   "last": "2026-12-10T09:33+09:00"
+  },
+  {
+   "id": "Cc5990d0c",
+   "incident_id": "HW-2026-044",
+   "type": "신규 해킹 사고",
+   "members": [
+    "e4d1aaadad72"
+   ],
+   "first": "2026-12-10T09:23+09:00",
+   "last": "2026-12-10T09:23+09:00"
+  },
   {
    "id": "C2eb28ef0",
    "incident_id": "HW-2026-045",
@@ -11832,23 +12190,6 @@
    "first": "2026-12-09T13:53+09:00",
    "last": "2026-12-09T13:53+09:00",
    "head_title": "해킹도 벅찬데 AI 에이전트 결제까지 확산…카드사 보안 대응 과제는"
-  },
-  {
-   "id": "C8d2443a9",
-   "incident_id": "HW-2026-045",
-   "type": "신규 해킹 사고",
-   "members": [
-    "d855b6147963",
-    "b6c0cabcad52",
-    "b9b14bf1c42e",
-    "4ab235f25a61",
-    "866d5eeff252",
-    "a97bf0932c85",
-    "536df083c1c6",
-    "dce8ce684e55"
-   ],
-   "first": "2026-12-05T12:02+09:00",
-   "last": "2026-12-09T11:39+09:00"
   },
   {
    "id": "Cd6196bbf",
@@ -12037,6 +12378,18 @@
    "head_title": "'NHN클라우드 해킹' 도미노…페이코 606만 회원정보 유출(종합)"
   },
   {
+   "id": "Cb89c20c9",
+   "incident_id": null,
+   "type": "피해 규모 확인",
+   "members": [
+    "2b3658ee9c65",
+    "f2ba791f7a3c"
+   ],
+   "first": "2026-12-08T14:04+09:00",
+   "last": "2026-12-08T15:39+09:00",
+   "head_title": "NHN페이코, 606만명 주민번호·계좌번호 등 유출…\"결제정보는 제외\""
+  },
+  {
    "id": "C9216f574",
    "incident_id": null,
    "type": "신규 해킹 사고",
@@ -12069,17 +12422,6 @@
    "first": "2026-12-08T14:27+09:00",
    "last": "2026-12-08T14:27+09:00",
    "head_title": "NHN페이코도 해킹으로 개인정보 유출…개인·가맹점 606만명 피해"
-  },
-  {
-   "id": "Cb89c20c9",
-   "incident_id": null,
-   "type": "피해 규모 확인",
-   "members": [
-    "2b3658ee9c65"
-   ],
-   "first": "2026-12-08T14:04+09:00",
-   "last": "2026-12-08T14:04+09:00",
-   "head_title": "NHN페이코, 606만명 주민번호·계좌번호 등 유출…\"결제정보는 제외\""
   },
   {
    "id": "C92f6d340",
