@@ -1,6 +1,153 @@
 {
  "articles": [
   {
+   "id": "9b0741f2186a",
+   "title": "산업은행 해킹에 17개국 IP 동원…전날 당국 합동조사 종료",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261210036800002",
+   "url_kind": "original",
+   "published": "2026-12-10T08:38+09:00",
+   "companies": [
+    "KDB산업은행"
+   ],
+   "type": "금융당국 조사",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-045",
+   "cluster_id": "C2eb28ef0"
+  },
+  {
+   "id": "a3fc0b03efad",
+   "title": "전남광주시 \"페이코 정보 유출, 시와 무관…오해 확산\"",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9obkQxS00xanlBQjF3dVFsLVI4NzFnbmhXQzBkS090cmZSSjBDWEpFVXBsbGxYbWlreXdVOUtvQVBfcm5VcDNyMmxDd1Q4VUZUaXh1YzNMelNIaGFJWDA4?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-09T19:44+09:00",
+   "companies": [
+    "NHN페이코"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C57b5c750"
+  },
+  {
+   "id": "6dec319916dc",
+   "title": "\"점검 끝냈는데 또 터졌다\"…금융권 해킹 안전지대 '無'",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fakxOaGdkN3VYRWdIU2VRZ3RHRWlpaXpwME5PbEpFSHplT005Nm42ZGJuUHJsTmJfd2VtY2kzcUNpbkxXWldlSjNsUEpndUZqTnlSQ3NKeWoxV2d0VFB1UA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-09T18:38+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cfbd18e8c"
+  },
+  {
+   "id": "1ea236d89abf",
+   "title": "전남광주시 \"NHN페이코 정보 유출, 시 관리 책임 무관\"",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PUEh3MGxvek02OGNacjNCXzk5N012NnN6MGozazVBdklKaG1QZHU5VzFiS2UyUkJBbkJ5bEVfM1I2WkVSZHdESFdTX1E2OGp3aEdFcFMzclBKenBKREVaWtIBeEFVX3lxTE5yOEl6cDhJc0JfYmx5aFpvUTk4TXZ2TUM3QjFwdm5uYkZtY2c1ZGxTb0lSTmdrOFZ2OGRySzJHZW9OR2ZEZnkwNER2LXdaa2hDdVBGLW1FU2JpWTJ2ZU5SLXFndUxCRFhLZDNqN0c1TWEzZjlERGpXOQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-09T18:30+09:00",
+   "companies": [
+    "NHN페이코"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C57b5c750"
+  },
+  {
+   "id": "7f74ee10470a",
+   "title": "전남광주시, 페이코 정보 유출에 \"시 관리 영역 아니다\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261209169700054",
+   "url_kind": "original",
+   "published": "2026-12-09T18:07+09:00",
+   "companies": [
+    "NHN페이코"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C663521b8"
+  },
+  {
+   "id": "5e3845eceb2d",
+   "title": "NHN페이코 탈퇴회원 개인정보도 유출…문자로 통지(종합)",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261209140551017",
+   "url_kind": "original",
+   "published": "2026-12-09T17:29+09:00",
+   "companies": [
+    "NHN페이코"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C54d5163b"
+  },
+  {
+   "id": "a4fbe1e922ab",
+   "title": "80여만건 개인정보 유출 현대카드",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jU1I4YkRPZHc4cUNoVVFQR3psZzVwd1hYNkVGVDRvM2JOZHVwSW54ZXNxbmdZY0wyZlRJMl9rM21vVGJ3WUROcjA1Zw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-09T17:05+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "dup_of": "4495092c8558",
+   "cluster_id": "Cc7da42c1"
+  },
+  {
+   "id": "2bb240d309bd",
+   "title": "현대카드 해킹 공격에 가맹점주 정보 80만 건 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tRHlTb3ctMlhxajVaa0NZS1hlVVlBWmxzbFlRTnM0WXg3bGVsd0c4bVpGSDMyOWNJdWxVaDJjcjJUOHBBU19QUGVKYw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-09T17:02+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 800000,
+     "unit": "건",
+     "text": "80만 건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cd96ad60f"
+  },
+  {
+   "id": "ea42c1d3f335",
+   "title": "대만 생명보험사 2곳 해킹 피해…고객정보 54만여건 유출",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XWloyamVNSFhleU5LSzRNSV9mbi1PZXBIZk5rNmFHZ0dBUjlWdkZsNkVVT1BXdlBPMlFQT0JQSllNX2dlV0dFbEE2bHJWV1dGNWN4NTdENEdXdUnSAWBBVV95cUxOYkpsMC12WU1tenA0eklxdnVGT2g4bmZhUkZrZzFXeW9FV0Z3bDMxNGc1SnNwWWtJVjJwMjJDV3I4TjJXNUd1MTVGc21kZzJHbk5Pa0tHcTF1dnZFUjFRWnY?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-09T16:41+09:00",
+   "companies": [],
+   "type": "해외 주요 해킹",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cf1f1af4f"
+  },
+  {
    "id": "a8664e20cbb8",
    "title": "SOOP, 해킹에 회원 668명 정보 유출…비밀번호·카드번호 미포함(종합)",
    "outlet": "뉴시스",
@@ -40,7 +187,7 @@
    ],
    "feed": "publisher_rss",
    "incident_id": null,
-   "cluster_id": "Caf321204"
+   "cluster_id": "Cd75ce30f"
   },
   {
    "id": "d45abef7451f",
@@ -795,6 +942,22 @@
    "feed": "google_news",
    "incident_id": null,
    "cluster_id": "Cdcc4c40a"
+  },
+  {
+   "id": "61dd7d922764",
+   "title": "간편결제 '페이코' 대규모 개인정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41dktFVlFuU2lwTkxOZmRnOW9IbVVaTTVRbFFSVjc1NnpJZHkyQ3ROeFhzaklzT04wcnlZemFXY3FIcW9INEFyZEtLVQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-08T15:39+09:00",
+   "companies": [
+    "NHN페이코"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cd75ce30f"
   },
   {
    "id": "21a6a61a5293",
@@ -11502,8 +11665,92 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-09T16:44:29+09:00",
+ "updated": "2026-12-10T09:10:06+09:00",
  "clusters": [
+  {
+   "id": "C2eb28ef0",
+   "incident_id": "HW-2026-045",
+   "type": "금융당국 조사",
+   "members": [
+    "9b0741f2186a"
+   ],
+   "first": "2026-12-10T08:38+09:00",
+   "last": "2026-12-10T08:38+09:00"
+  },
+  {
+   "id": "C57b5c750",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "1ea236d89abf",
+    "a3fc0b03efad"
+   ],
+   "first": "2026-12-09T18:30+09:00",
+   "last": "2026-12-09T19:44+09:00",
+   "head_title": "전남광주시 \"NHN페이코 정보 유출, 시 관리 책임 무관\""
+  },
+  {
+   "id": "Cfbd18e8c",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "6dec319916dc"
+   ],
+   "first": "2026-12-09T18:38+09:00",
+   "last": "2026-12-09T18:38+09:00",
+   "head_title": "\"점검 끝냈는데 또 터졌다\"…금융권 해킹 안전지대 '無'"
+  },
+  {
+   "id": "C663521b8",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "7f74ee10470a"
+   ],
+   "first": "2026-12-09T18:07+09:00",
+   "last": "2026-12-09T18:07+09:00",
+   "head_title": "전남광주시, 페이코 정보 유출에 \"시 관리 영역 아니다\""
+  },
+  {
+   "id": "C54d5163b",
+   "incident_id": null,
+   "type": "피해 규모 확인",
+   "members": [
+    "d45abef7451f",
+    "5e3845eceb2d"
+   ],
+   "first": "2026-12-09T16:01+09:00",
+   "last": "2026-12-09T17:29+09:00",
+   "head_title": "NHN페이코 해킹에 탈퇴 회원 개인정보도 유출 확인"
+  },
+  {
+   "id": "Cd96ad60f",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "058e070af7bb",
+    "dc5f3f80f291",
+    "2f486adf7a39",
+    "8c7d97509af1",
+    "a2db32643135",
+    "6ea3f4d4a44c",
+    "2bb240d309bd"
+   ],
+   "first": "2026-12-08T18:03+09:00",
+   "last": "2026-12-09T17:02+09:00",
+   "head_title": "[속보] 현대카드, 해킹으로 정보 유출…금감원에 보고"
+  },
+  {
+   "id": "Cf1f1af4f",
+   "incident_id": null,
+   "type": "해외 주요 해킹",
+   "members": [
+    "ea42c1d3f335"
+   ],
+   "first": "2026-12-09T16:41+09:00",
+   "last": "2026-12-09T16:41+09:00",
+   "head_title": "대만 생명보험사 2곳 해킹 피해…고객정보 54만여건 유출"
+  },
   {
    "id": "C6ef93b63",
    "incident_id": null,
@@ -11516,26 +11763,16 @@
    "head_title": "SOOP, 해킹에 회원 668명 정보 유출…비밀번호·카드번호 미포함(종합)"
   },
   {
-   "id": "Caf321204",
+   "id": "Cd75ce30f",
    "incident_id": null,
    "type": "피해 규모 확인",
    "members": [
+    "61dd7d922764",
     "3a8ee640e3e3"
    ],
-   "first": "2026-12-09T16:05+09:00",
+   "first": "2026-12-08T15:39+09:00",
    "last": "2026-12-09T16:05+09:00",
-   "head_title": "[특징주] NHN, 페이코 570만명 개인정보 유출 사고에 1.54% 하락(종합)"
-  },
-  {
-   "id": "C54d5163b",
-   "incident_id": null,
-   "type": "피해 규모 확인",
-   "members": [
-    "d45abef7451f"
-   ],
-   "first": "2026-12-09T16:01+09:00",
-   "last": "2026-12-09T16:01+09:00",
-   "head_title": "NHN페이코 해킹에 탈퇴 회원 개인정보도 유출 확인"
+   "head_title": "간편결제 '페이코' 대규모 개인정보 유출"
   },
   {
    "id": "C5fc8922b",
@@ -11708,22 +11945,6 @@
    "first": "2026-12-08T20:08+09:00",
    "last": "2026-12-08T20:08+09:00",
    "head_title": "현대카드도 뚫렸다…가맹점주 개인정보 유출"
-  },
-  {
-   "id": "Cd96ad60f",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "058e070af7bb",
-    "dc5f3f80f291",
-    "2f486adf7a39",
-    "8c7d97509af1",
-    "a2db32643135",
-    "6ea3f4d4a44c"
-   ],
-   "first": "2026-12-08T18:03+09:00",
-   "last": "2026-12-08T19:15+09:00",
-   "head_title": "[속보] 현대카드, 해킹으로 정보 유출…금감원에 보고"
   },
   {
    "id": "Caae1e742",

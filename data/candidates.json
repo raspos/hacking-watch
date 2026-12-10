@@ -97,6 +97,13 @@
      "outlet": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZ1hpWFdiSDNEYmZGai15MS1wa2RzQ19ETTVqaFdYNjhFb2ExakJzQ0ttNTBOVzNJSGViRWMtWXR5dWxKcVNBR2Q0NGVxS0tPUTcxamM4bVdJY0wtdFB3cA?oc=5",
      "published": "2026-12-08T18:33+09:00"
+    },
+    {
+     "id": "2bb240d309bd",
+     "title": "현대카드 해킹 공격에 가맹점주 정보 80만 건 유출",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tRHlTb3ctMlhxajVaa0NZS1hlVVlBWmxzbFlRTnM0WXg3bGVsd0c4bVpGSDMyOWNJdWxVaDJjcjJUOHBBU19QUGVKYw?oc=5",
+     "published": "2026-12-09T17:02+09:00"
     }
    ]
   },
@@ -262,6 +269,41 @@
      "outlet": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YU1p5Qm1kNDRFTXhON0VrenFjb3Mzc3RGRWJjcnFjMEhqX0xvbHd1NWUxSUlvM09sRVJpd3RNdkIwUnFMaFYzTEI4d2x5U01KV3pGSnBlc2VTb01mMHB1LVV3?oc=5",
      "published": "2026-12-08T15:16+09:00"
+    },
+    {
+     "id": "a3fc0b03efad",
+     "title": "전남광주시 \"페이코 정보 유출, 시와 무관…오해 확산\"",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9obkQxS00xanlBQjF3dVFsLVI4NzFnbmhXQzBkS090cmZSSjBDWEpFVXBsbGxYbWlreXdVOUtvQVBfcm5VcDNyMmxDd1Q4VUZUaXh1YzNMelNIaGFJWDA4?oc=5",
+     "published": "2026-12-09T19:44+09:00"
+    },
+    {
+     "id": "1ea236d89abf",
+     "title": "전남광주시 \"NHN페이코 정보 유출, 시 관리 책임 무관\"",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PUEh3MGxvek02OGNacjNCXzk5N012NnN6MGozazVBdklKaG1QZHU5VzFiS2UyUkJBbkJ5bEVfM1I2WkVSZHdESFdTX1E2OGp3aEdFcFMzclBKenBKREVaWtIBeEFVX3lxTE5yOEl6cDhJc0JfYmx5aFpvUTk4TXZ2TUM3QjFwdm5uYkZtY2c1ZGxTb0lSTmdrOFZ2OGRySzJHZW9OR2ZEZnkwNER2LXdaa2hDdVBGLW1FU2JpWTJ2ZU5SLXFndUxCRFhLZDNqN0c1TWEzZjlERGpXOQ?oc=5",
+     "published": "2026-12-09T18:30+09:00"
+    },
+    {
+     "id": "7f74ee10470a",
+     "title": "전남광주시, 페이코 정보 유출에 \"시 관리 영역 아니다\"",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261209169700054",
+     "published": "2026-12-09T18:07+09:00"
+    },
+    {
+     "id": "5e3845eceb2d",
+     "title": "NHN페이코 탈퇴회원 개인정보도 유출…문자로 통지(종합)",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261209140551017",
+     "published": "2026-12-09T17:29+09:00"
+    },
+    {
+     "id": "61dd7d922764",
+     "title": "간편결제 '페이코' 대규모 개인정보 유출",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41dktFVlFuU2lwTkxOZmRnOW9IbVVaTTVRbFFSVjc1NnpJZHkyQ3ROeFhzaklzT04wcnlZemFXY3FIcW9INEFyZEtLVQ?oc=5",
+     "published": "2026-12-08T15:39+09:00"
     }
    ]
   },
