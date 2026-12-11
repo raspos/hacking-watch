@@ -1,6 +1,21 @@
 {
  "runs": [
   {
+   "started": "2026-12-11T21:04:20+09:00",
+   "finished": "2026-12-11T21:05:45+09:00",
+   "mode": "regular",
+   "queries": 63,
+   "fetched": 215,
+   "added": 6,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:삼성화재 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-11T03:21:28+09:00",
    "finished": "2026-12-11T03:23:03+09:00",
    "mode": "regular",

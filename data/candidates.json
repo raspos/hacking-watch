@@ -104,6 +104,20 @@
      "outlet": "뉴스1",
      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tRHlTb3ctMlhxajVaa0NZS1hlVVlBWmxzbFlRTnM0WXg3bGVsd0c4bVpGSDMyOWNJdWxVaDJjcjJUOHBBU19QUGVKYw?oc=5",
      "published": "2026-12-09T17:02+09:00"
+    },
+    {
+     "id": "2cda790df37f",
+     "title": "금융당국, 해킹에 뚫린 현대카드·예탁원 현장점검",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261211126700002",
+     "published": "2026-12-11T15:42+09:00"
+    },
+    {
+     "id": "3b6d16799c59",
+     "title": "현대카드도 해킹 피해…가맹점주 정보 80만 건 유출",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rc1VRNFFBT0RFc0lwakNaTlRWeXc2emdCbkpRVlpISGREckhQVXhEdG9sQTZkOVlCcWlWb2ZsQWlTY0RGLVhvZ1gwWQ?oc=5",
+     "published": "2026-12-09T17:01+09:00"
     }
    ]
   },
@@ -341,6 +355,13 @@
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20261208_0003900709",
      "published": "2026-12-08T16:28+09:00"
+    },
+    {
+     "id": "c8333c8d38e5",
+     "title": "예탁결제원 \"해킹으로 주주 63명 정보 유출…이름·주소\"",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261211067600008",
+     "published": "2026-12-11T10:46+09:00"
     }
    ]
   },
