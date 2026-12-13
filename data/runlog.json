@@ -1,6 +1,51 @@
 {
  "runs": [
   {
+   "started": "2026-12-14T02:51:26+09:00",
+   "finished": "2026-12-14T02:52:56+09:00",
+   "mode": "regular",
+   "queries": 63,
+   "fetched": 116,
+   "added": 0,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:해킹 site:news1.kr when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:개인정보 유출 site:news1.kr when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:해킹 site:joongang.co.kr when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:개인정보 유출 site:joongang.co.kr when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:DB저축은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:새마을금고 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:한국투자저축은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-14T01:07:04+09:00",
    "finished": "2026-12-14T01:08:32+09:00",
    "mode": "regular",
