@@ -1,6 +1,26 @@
 {
  "runs": [
   {
+   "started": "2026-12-14T00:35:19+09:00",
+   "finished": "2026-12-14T00:36:45+09:00",
+   "mode": "regular",
+   "queries": 63,
+   "fetched": 122,
+   "added": 2,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:미래에셋증권 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:신한카드 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-13T10:13:43+09:00",
    "finished": "2026-12-13T10:15:12+09:00",
    "mode": "regular",

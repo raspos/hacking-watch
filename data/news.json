@@ -1,6 +1,36 @@
 {
  "articles": [
   {
+   "id": "e2f5ae866480",
+   "title": "[그래픽] 외국인 증권자금 10개월째 순유출…누적 1760억달러",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03SDFlbTA1QjBKNVhneEJQQV9Ed0FfYjAxeDItRUxCVXZRY0hJSVhZemRRTUFibzlpMTBycmNqM0o2ZjBVSmxYQnJ1TE9FbTBQRzBGeWt5QzF6VjVmRjBseUJ3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-13T19:30+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cf8c0392d"
+  },
+  {
+   "id": "782f83d6f601",
+   "title": "페이코·기아샵부터 日 게임·야구단까지…NHN 해킹 후폭풍 확산",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB3TTZRY2dSWmlkYmxpTEdpMlhFMWM2N1Q4M0FTWHpvb1dFTXRrWFZwMUY2ZHhYUWphSUZnZG1aUlJQSGU4WkY0M0RqSXdoLUx2YlVjTzFhWWh1Y3I1UFlzMNIBeEFVX3lxTFAxalh0eWJMN09Wb25uZmxyVDJzYkdjWFN6SmFiZi1HTXlCRWoyRHFBbnctd1g3WTZjQjhWVlFmWUZSNHpvek12eG0zMmk4NFlDTlNPc2hSSXRWdFR4NzBoMzM4dTloMDRrWFVuODdyTnVyY3JVZUpqdw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-13T12:12+09:00",
+   "companies": [
+    "NHN페이코"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C5f64d390"
+  },
+  {
    "id": "3a69e19f701e",
    "title": "[단독] 카페24, 페이코 간편결제 신규 신청 중단…NHN페이코 유출 여파",
    "outlet": "뉴스1",
@@ -12056,8 +12086,31 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-13T10:15:12+09:00",
+ "updated": "2026-12-14T00:36:45+09:00",
  "clusters": [
+  {
+   "id": "Cf8c0392d",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "31cde8ec00e1",
+    "e2f5ae866480"
+   ],
+   "first": "2026-12-11T12:00+09:00",
+   "last": "2026-12-13T19:30+09:00",
+   "head_title": "외국인 증권자금 10개월 연속 순유출…올해 1760억달러 빠져나가"
+  },
+  {
+   "id": "C5f64d390",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "782f83d6f601"
+   ],
+   "first": "2026-12-13T12:12+09:00",
+   "last": "2026-12-13T12:12+09:00",
+   "head_title": "페이코·기아샵부터 日 게임·야구단까지…NHN 해킹 후폭풍 확산"
+  },
   {
    "id": "C6d6a65b0",
    "incident_id": null,
@@ -12104,17 +12157,6 @@
    "first": "2026-12-11T15:42+09:00",
    "last": "2026-12-11T15:42+09:00",
    "head_title": "금융당국, 해킹에 뚫린 현대카드·예탁원 현장점검"
-  },
-  {
-   "id": "Cf8c0392d",
-   "incident_id": null,
-   "type": "보안 정책",
-   "members": [
-    "31cde8ec00e1"
-   ],
-   "first": "2026-12-11T12:00+09:00",
-   "last": "2026-12-11T12:00+09:00",
-   "head_title": "외국인 증권자금 10개월 연속 순유출…올해 1760억달러 빠져나가"
   },
   {
    "id": "C45d1ba97",
