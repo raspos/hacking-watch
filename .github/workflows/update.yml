@@ -28,6 +28,8 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    outputs:
+      receipt: ${{ steps.receipt.outputs.receipt }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,8 +52,83 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add data/news.json data/candidates.json data/runlog.json
           if git diff --cached --quiet; then echo "변경 없음"; else git commit -q -m "data: 자동 갱신 $(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M')" && (git push -q || (git pull -q --rebase && git push -q)); fi
+      - name: 공개 파일 검증 정보 생성
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, pathlib, subprocess
+          root = pathlib.Path('site/data')
+          log = json.loads(pathlib.Path('data/runlog.json').read_text(encoding='utf-8'))['runs'][0]
+          proof = {
+              'deployment_run': int(os.environ['GITHUB_RUN_ID']),
+              'data_commit': subprocess.check_output(['git', 'rev-parse', 'HEAD'], text=True).strip(),
+              'collected_at': log['finished'],
+              'sha256': {name: hashlib.sha256((root/name).read_bytes()).hexdigest()
+                         for name in ('dashboard.json', 'news.json')}
+          }
+          (root/'update-receipt.json').write_text(json.dumps(proof), encoding='utf-8')
+          PY
+          echo "receipt=$(sha256sum site/data/update-receipt.json | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+        id: receipt
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
-      - id: deploy
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 현재 실행의 Pages 산출물 확인
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for delay in 0 4 8 16 32; do
+            sleep "$delay"
+            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts" --jq '[.artifacts[] | select(.name=="github-pages" and .expired==false and .size_in_bytes>0)] | length')
+            if [ "$count" = 1 ]; then exit 0; fi
+            if [ "$count" != 0 ]; then echo "::error::Ambiguous Pages artifacts"; exit 1; fi
+          done
+          echo "::error::Missing Pages artifact for current run"
+          exit 1
+      - id: deployment
         uses: actions/deploy-pages@v4
+      - name: 운영 데이터 반영 검증
+        env:
+          RECEIPT_SHA: ${{ needs.update.outputs.receipt }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, time, urllib.error, urllib.request
+          base = 'https://hacking.databrew.co.kr/data/'
+          def read(name):
+              with urllib.request.urlopen(base+name, timeout=12) as r:
+                  if r.status != 200 or r.url != base+name:
+                      raise ValueError('unexpected public URL')
+                  return r.read()
+          for pause in (0, 5, 15, 30, 45):
+              time.sleep(pause)
+              try:
+                  meta = read('update-receipt.json')
+                  if hashlib.sha256(meta).hexdigest() != os.environ['RECEIPT_SHA']:
+                      continue
+                  proof = json.loads(meta)
+                  if all(hashlib.sha256(read(name)).hexdigest() == proof['sha256'][name]
+                         for name in ('dashboard.json','news.json')):
+                      print('Public data verified for', proof['deployment_run'])
+                      break
+              except urllib.error.HTTPError as e:
+                  if e.code not in (404, 502, 503, 504):
+                      raise
+              except (urllib.error.URLError, TimeoutError):
+                  pass
+          else:
+              raise SystemExit('Public files have not matched this deployment')
+          PY
