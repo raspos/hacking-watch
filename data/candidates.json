@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "key": "new|다올투자증권|2026-51",
+   "kind": "신규 사고 후보",
+   "company": "다올투자증권",
+   "status": "pending",
+   "created": "2026-12-14T19:49+09:00",
+   "articles": [
+    {
+     "id": "95f72cf24a84",
+     "title": "다올투자증권, 해킹 시도로 홈페이지 서비스 중단",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261214_0003907692",
+     "published": "2026-12-14T11:30+09:00"
+    }
+   ]
+  },
+  {
    "key": "new|현대카드|2026-50",
    "kind": "신규 사고 후보",
    "company": "현대카드",

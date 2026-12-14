@@ -1,6 +1,58 @@
 {
  "articles": [
   {
+   "id": "675ede83c50b",
+   "title": "[속보]법무부 홈페이지서 외국인 1만2000명 여행허가 신청 정보 유출",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261214_0003908624",
+   "url_kind": "original",
+   "published": "2026-12-14T19:42+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 2000,
+     "unit": "명",
+     "text": "2000명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C81d872e3"
+  },
+  {
+   "id": "95f72cf24a84",
+   "title": "다올투자증권, 해킹 시도로 홈페이지 서비스 중단",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261214_0003907692",
+   "url_kind": "original",
+   "published": "2026-12-14T11:30+09:00",
+   "companies": [
+    "다올투자증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C0f91f323"
+  },
+  {
+   "id": "98a84531de3b",
+   "title": "가짜 블록체인에 코인 옮기면 탈취…빗썸, 투자자 주의 당부",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YR2gtdE44azhjM0hFWVozNjE4SkxHSW42RzRldnNPY1hOelBKX1k2T0pQTVhOWGFhQkR3NnUtamEtLWhrNUw1bm1lcDB2MG9lVUxSN0JTZ0c0Sk3SAWBBVV95cUxOSGFiMmNjc0dmS2tNM051NWNtQmhtWTJrRVNpbXdYbk1tSVZUc1YzcTQ2VlYtdmtZOUNQTkNvQWQ3c1AtZTNLZk1VS2NwMFVLd0xCUUVTX0RvYldveUFZZFY?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-14T09:37+09:00",
+   "companies": [
+    "빗썸"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-027",
+   "cluster_id": "C12ad2641"
+  },
+  {
    "id": "e2f5ae866480",
    "title": "[그래픽] 외국인 증권자금 10개월째 순유출…누적 1760억달러",
    "outlet": "뉴시스",
@@ -12086,8 +12138,40 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-14T02:52:56+09:00",
+ "updated": "2026-12-14T19:49:01+09:00",
  "clusters": [
+  {
+   "id": "C81d872e3",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "675ede83c50b"
+   ],
+   "first": "2026-12-14T19:42+09:00",
+   "last": "2026-12-14T19:42+09:00",
+   "head_title": "[속보]법무부 홈페이지서 외국인 1만2000명 여행허가 신청 정보 유출"
+  },
+  {
+   "id": "C0f91f323",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "95f72cf24a84"
+   ],
+   "first": "2026-12-14T11:30+09:00",
+   "last": "2026-12-14T11:30+09:00",
+   "head_title": "다올투자증권, 해킹 시도로 홈페이지 서비스 중단"
+  },
+  {
+   "id": "C12ad2641",
+   "incident_id": "HW-2026-027",
+   "type": "신규 해킹 사고",
+   "members": [
+    "98a84531de3b"
+   ],
+   "first": "2026-12-14T09:37+09:00",
+   "last": "2026-12-14T09:37+09:00"
+  },
   {
    "id": "Cf8c0392d",
    "incident_id": null,
