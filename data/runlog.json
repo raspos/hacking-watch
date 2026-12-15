@@ -1,6 +1,71 @@
 {
  "runs": [
   {
+   "started": "2026-12-15T20:30:13+09:00",
+   "finished": "2026-12-15T20:31:45+09:00",
+   "mode": "regular",
+   "queries": 63,
+   "fetched": 79,
+   "added": 5,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:Sh수협은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:금융보안원 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:노무라금융투자 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:롯데카드 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:미래에셋증권 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:바로저축은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:신한은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:예가람저축은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:우리은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:하나은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:한국투자저축은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-14T19:47:12+09:00",
    "finished": "2026-12-14T19:49:01+09:00",
    "mode": "regular",

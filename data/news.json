@@ -1,6 +1,84 @@
 {
  "articles": [
   {
+   "id": "78f0b8af3a10",
+   "title": "금융권 해킹 사고에 금감원 '보안전담국' 신설…포용금융실도 만든다",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12RDFmVTFHenYzMFVVb2x3ZjdCdWl4TzdPRmZpalpKMnU5UWxITEVHZEMyWC1Qd055dERxZ0ZJUlRKaFdCaENuNlNZZlRRUGJwMkNpQndUMzBxZ29XenprVkx3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-15T09:57+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C8ef5a1b2"
+  },
+  {
+   "id": "76d196a48e7a",
+   "title": "홈플·롯데카드 이어 미공개정보 유출…MBK 내부통제 역량 또 논란",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBibjhDZXh0OVBIVkRXX0ZpMGRBWmU5dzh2ckZ2QnAwM2dMUTlBZE12eXFMSUxhdHhQeGVBQ1RGTW9lWVpmVmczTHVubGRpbmxTUE5jS05xZzRDQ2pEeEl1UXRNSks?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-15T08:59+09:00",
+   "companies": [
+    "롯데카드"
+   ],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2025-009",
+   "cluster_id": "C9f5af475"
+  },
+  {
+   "id": "9d856d483c1c",
+   "title": "해킹 피해금도 보이스피싱처럼 돌려받는다?…금융당국, 환급 방안 검토",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LZUJHVUNOVjlKZ0FDX1pmbVRiN3dYVmNjUnpNbHVvejZXdGNabmhKZzA1Qk1wSGEtV1hVQkVoUmFKUVlYcTlqZzd1N0VMSTcxMkdLMVhVM1pwVTA5OHBsVtIBeEFVX3lxTE9kRndSdlI3YVh2ZkUyV2U5ZFJzTWZTblEyeFFvdDlkTE5iU3padVcxRV9kYVMwYWUySmZJZDh1RGltOHNWUU5IWkcySGhfREFzRV9RNUJqU2tHX05MR1hXTWpkWU00Y25KcXo3N25fdHZuTUlRZmZxdw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-15T07:00+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Ca40c6ffe"
+  },
+  {
+   "id": "70c249341c77",
+   "title": "금감원, 잇단 금융권 해킹에 보안 전담국 신설 추진",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1reWVpTFRJUHFYZ0J1Ql9HaDB3Qk5JYmhjdl9XSDZqQl9KckI2bHVKeXJKV2FjS0hKM2dxT2xDcnFhRl8xU2JycnFfdXdpMUZ4cG14VzNmWmNBSknSAWBBVV95cUxOQ0E4aGdKaHc4emJGNno3QXkyYWtZaHkwQUpPc1VmQTZFSkl0TURLNmpUaUhrUmhfNFFKMC13V0JwWF9FRTlUSWMyYmpucVFRc2QxZjVOcnJkakJqNzNzeFg?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-15T06:13+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Caa0ca06c"
+  },
+  {
+   "id": "c93d61a113ee",
+   "title": "법무부 홈페이지서 개인정보 유출…외국인 1만2000명 피해 추정",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TY0FYVE40SWpVZVVzOEN6aDNWbE5IZUY1TkR5dXJsX1NpWWN2NndfamIzYm93WUFLMDYwcW5CVEozMzhyN2toekFzWG00SFBKQzBwc0FiZE5UOHdCWTNiddIBeEFVX3lxTE9ER1NmcDdDek5mYTBFZUFiQWxLUXpMWGduZGVEUEQ2UjZzRVZZdDFDMXhRcW95Y3llRGlING1DNjJub0NVaWtjUFFDRl9SQkNXM0tzd2diLVhmQ3A2c0dnbkFuQVRZSmZZazVjdmdkcXROY2ZnZFVaNg?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-14T19:56+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 2000,
+     "unit": "명",
+     "text": "2000명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C81d872e3"
+  },
+  {
    "id": "675ede83c50b",
    "title": "[속보]법무부 홈페이지서 외국인 1만2000명 여행허가 신청 정보 유출",
    "outlet": "뉴시스",
@@ -12138,17 +12216,61 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-14T19:49:01+09:00",
+ "updated": "2026-12-15T20:31:45+09:00",
  "clusters": [
+  {
+   "id": "C8ef5a1b2",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "78f0b8af3a10"
+   ],
+   "first": "2026-12-15T09:57+09:00",
+   "last": "2026-12-15T09:57+09:00",
+   "head_title": "금융권 해킹 사고에 금감원 '보안전담국' 신설…포용금융실도 만든다"
+  },
+  {
+   "id": "C9f5af475",
+   "incident_id": "HW-2025-009",
+   "type": "보안 정책",
+   "members": [
+    "76d196a48e7a"
+   ],
+   "first": "2026-12-15T08:59+09:00",
+   "last": "2026-12-15T08:59+09:00"
+  },
+  {
+   "id": "Ca40c6ffe",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "9d856d483c1c"
+   ],
+   "first": "2026-12-15T07:00+09:00",
+   "last": "2026-12-15T07:00+09:00",
+   "head_title": "해킹 피해금도 보이스피싱처럼 돌려받는다?…금융당국, 환급 방안 검토"
+  },
+  {
+   "id": "Caa0ca06c",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "70c249341c77"
+   ],
+   "first": "2026-12-15T06:13+09:00",
+   "last": "2026-12-15T06:13+09:00",
+   "head_title": "금감원, 잇단 금융권 해킹에 보안 전담국 신설 추진"
+  },
   {
    "id": "C81d872e3",
    "incident_id": null,
    "type": "보안 정책",
    "members": [
-    "675ede83c50b"
+    "675ede83c50b",
+    "c93d61a113ee"
    ],
    "first": "2026-12-14T19:42+09:00",
-   "last": "2026-12-14T19:42+09:00",
+   "last": "2026-12-14T19:56+09:00",
    "head_title": "[속보]법무부 홈페이지서 외국인 1만2000명 여행허가 신청 정보 유출"
   },
   {
