@@ -1,6 +1,218 @@
 {
  "articles": [
   {
+   "id": "2e9aa4591407",
+   "title": "'온통대전' 해킹…1만2259명 회원 카드정보 유출 가능성[종합]",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261216_0003911729",
+   "url_kind": "original",
+   "published": "2026-12-16T15:43+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 2259,
+     "unit": "명",
+     "text": "2259명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C666dbce9"
+  },
+  {
+   "id": "244b66294524",
+   "title": "금감원 노조 \"금융위, 단체교섭 응하라…노동 3권 침해하는 것\"",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03VmZ3OGtTT1Z1X3V2VXkwa081ZkVlZ1BrZVNTNDFzcWxkQlBORk00MWJsc1Nwdk5PQ1hBWV9FNnlyT2F4T29vSnJJS2RsaUstUDFiVjVMUVhHaGZkZWlyQjJ3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-16T15:01+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C8d177346"
+  },
+  {
+   "id": "56a9433410aa",
+   "title": "AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261216099200002",
+   "url_kind": "original",
+   "published": "2026-12-16T14:03+09:00",
+   "companies": [],
+   "type": "고객 보상",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Ce8e82252"
+  },
+  {
+   "id": "0c1f30dbb2e7",
+   "title": "김제사랑상품권 카드 정보 18건 유출 의심…\"사고 대응·피해 지원\"",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uMmlIUXB3UTFiQUpuREY2YnJkOWRoOE9FbmFNYWFSVWRWQ1pBYnd6dEFrekJFdFozeGJzdnpmVjc3VmpDZTRDRVBuYkN2bC1ueW9hVA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-16T11:49+09:00",
+   "companies": [],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 18,
+     "unit": "건",
+     "text": "18건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C339f0d06"
+  },
+  {
+   "id": "34f7e4b79598",
+   "title": "OK저축은행, 해킹 고객 2차 피해 막는다…최대 1000만원 보상 보험",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261216_0003911263",
+   "url_kind": "original",
+   "published": "2026-12-16T11:38+09:00",
+   "companies": [
+    "OK저축은행"
+   ],
+   "type": "고객 보상",
+   "figures": [
+    {
+     "value": 10000000,
+     "unit": "원",
+     "text": "1000만원"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-020",
+   "cluster_id": "C648f0587"
+  },
+  {
+   "id": "1b1a0d1d7972",
+   "title": "OK저축은행, 정보 유출 고객 전원에 금융 명의 보호 1년 이용권",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UbWtRU0hYRklBX1ZqRmZRNlI3ZFhKd21oMmUza2JNNkNXZ0xsYV9qeENTQlpHTE1GbGczMmRzTU1BSGdrZ0hIQm8tckVhYTlnSVlCVHpPam1MWlFiVXN2eXFn?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-16T11:13+09:00",
+   "companies": [
+    "OK저축은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-020",
+   "cluster_id": "C22614006"
+  },
+  {
+   "id": "def9efafed90",
+   "title": "온통대전 카드정보 유출 가능성…\"금융피해는 확인 안 돼\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261216081100063",
+   "url_kind": "original",
+   "published": "2026-12-16T11:01+09:00",
+   "companies": [],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cffd985e2"
+  },
+  {
+   "id": "912505dcc521",
+   "title": "김제사랑상품권 카드정보 18건 유출 의심…피해 보상 지원",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfU3lySXFEWnpIMmJqU0RVUXVselY3UGZCSWwzRjFiVGhOLTFIV2hvU1NYOFFuZ1g2dTgwZXhQSTY1Tjl1dmJHLVBlZXRVYzNrRGVXdzV6eXp4Q1nSAWBBVV95cUxPbkNiTlhvSllSWWhvUUFRQzVyTDhKWjFRZWl0bDVITWdMYlNhSmNCaWwxY3FKUERQRGFJalNOVDY0V2NwNnMzemwyM2t1Rm5JWFZUNXNDTF9pSVFCeENBSUo?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-16T10:38+09:00",
+   "companies": [],
+   "type": "고객 보상",
+   "figures": [
+    {
+     "value": 18,
+     "unit": "건",
+     "text": "18건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C339f0d06"
+  },
+  {
+   "id": "f7be7c85f80d",
+   "title": "대전시 \"온통대전 카드 정보 유출 가능성…부정 사용 등 피해 없어\"",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90RjlBQjUxMENiNUlzR19kQ0RlUTJ3WGZrbjVpdHdqa29md0RnVnhfaUlWVzZ3elRmUWh2V1JZMnYzeW04SHlyWDA1R3JBUExDdG5nbkVNTU1HMFBubklWWA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-16T10:33+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cffd985e2"
+  },
+  {
+   "id": "fbb460b37777",
+   "title": "OK저축은행, 정보유출고객에 금융명의보호 1년 이용권 제공",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261216064000002",
+   "url_kind": "original",
+   "published": "2026-12-16T10:18+09:00",
+   "companies": [
+    "OK저축은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-020",
+   "cluster_id": "C22614006"
+  },
+  {
+   "id": "5cb5c0046a9f",
+   "title": "신한금융, 화이트해커 손잡고 AI 해킹 막는다",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pc19tQlBPNEVuRkpQM1NIemZyQi1jSWdlMTF3bmtxSDBkaGItVmE0QXFrUWJydFdtczEyb1lmZmdnZjNpbVZPVDBvYkE0ZnZyTGVNUWVJYzk3SkHSAWBBVV95cUxNb2F3bU14VXVCQmZ2THNsVUpoa1YzQUxpUUdNYktETGNkcmxNZ1ZlYVlKNWJpdkZxR00wc0Y4QzNxOXpTcTVOLWNiTFRyajZsSnJ5aW5tRVZfUlJuREV3OE0?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-16T09:50+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Ca82c0450"
+  },
+  {
+   "id": "4522d522bfd3",
+   "title": "다올증권, '해킹 시도'로 중단했던 홈피 서비스 17일 재개",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9icklMOVkwREtsNUl2WjJsRjhsVVlvWW04QkNpVzFjSUF2MHhvLTNjWVlWVGY3OXJVdFo4bFh1bGJfLUZFNnV1QUdnbFBSTkpGMVFGY2xwSTdGV0nSAWBBVV95cUxQRE4zdHViU2pXdXNHV2hvM3FpLVpFYjR5MDVsTG91YkFxSkp5RkZUalRIeVFUcHZ4Z1VVTVptYjhEM2szM25SSXZNekN4anU0Q0wwMnlNbEw5bndhTldTT1U?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-16T09:33+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C83a2ab3e"
+  },
+  {
+   "id": "f02c62158750",
+   "title": "해킹 취약 '중소금융사 보안 지원' 본격화…금보원, 업권 설명회",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pS0h2YzBVMDRCM2RqcTJVQU5zYWFMNW82LW9QVlNDbmlRcGZCRGpCYzFDR2Vnc2ZpNTM3OTRnb3kyLXpwMWRHaGdGYXFwQm11QnFFeXYwRFRtRDRsOTRKM3RR?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-16T09:28+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C71443fa6"
+  },
+  {
    "id": "78f0b8af3a10",
    "title": "금융권 해킹 사고에 금감원 '보안전담국' 신설…포용금융실도 만든다",
    "outlet": "뉴스1",
@@ -12216,8 +12428,119 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-15T20:31:45+09:00",
+ "updated": "2026-12-16T16:00:27+09:00",
  "clusters": [
+  {
+   "id": "C666dbce9",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "2e9aa4591407"
+   ],
+   "first": "2026-12-16T15:43+09:00",
+   "last": "2026-12-16T15:43+09:00",
+   "head_title": "'온통대전' 해킹…1만2259명 회원 카드정보 유출 가능성[종합]"
+  },
+  {
+   "id": "C8d177346",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "244b66294524"
+   ],
+   "first": "2026-12-16T15:01+09:00",
+   "last": "2026-12-16T15:01+09:00",
+   "head_title": "금감원 노조 \"금융위, 단체교섭 응하라…노동 3권 침해하는 것\""
+  },
+  {
+   "id": "Ce8e82252",
+   "incident_id": null,
+   "type": "고객 보상",
+   "members": [
+    "56a9433410aa"
+   ],
+   "first": "2026-12-16T14:03+09:00",
+   "last": "2026-12-16T14:03+09:00",
+   "head_title": "AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제"
+  },
+  {
+   "id": "C339f0d06",
+   "incident_id": null,
+   "type": "고객 보상",
+   "members": [
+    "912505dcc521",
+    "0c1f30dbb2e7"
+   ],
+   "first": "2026-12-16T10:38+09:00",
+   "last": "2026-12-16T11:49+09:00",
+   "head_title": "김제사랑상품권 카드정보 18건 유출 의심…피해 보상 지원"
+  },
+  {
+   "id": "C648f0587",
+   "incident_id": "HW-2026-020",
+   "type": "고객 보상",
+   "members": [
+    "34f7e4b79598"
+   ],
+   "first": "2026-12-16T11:38+09:00",
+   "last": "2026-12-16T11:38+09:00"
+  },
+  {
+   "id": "C22614006",
+   "incident_id": "HW-2026-020",
+   "type": "신규 해킹 사고",
+   "members": [
+    "fbb460b37777",
+    "1b1a0d1d7972"
+   ],
+   "first": "2026-12-16T10:18+09:00",
+   "last": "2026-12-16T11:13+09:00"
+  },
+  {
+   "id": "Cffd985e2",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "f7be7c85f80d",
+    "def9efafed90"
+   ],
+   "first": "2026-12-16T10:33+09:00",
+   "last": "2026-12-16T11:01+09:00",
+   "head_title": "대전시 \"온통대전 카드 정보 유출 가능성…부정 사용 등 피해 없어\""
+  },
+  {
+   "id": "Ca82c0450",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "5cb5c0046a9f"
+   ],
+   "first": "2026-12-16T09:50+09:00",
+   "last": "2026-12-16T09:50+09:00",
+   "head_title": "신한금융, 화이트해커 손잡고 AI 해킹 막는다"
+  },
+  {
+   "id": "C83a2ab3e",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "4522d522bfd3"
+   ],
+   "first": "2026-12-16T09:33+09:00",
+   "last": "2026-12-16T09:33+09:00",
+   "head_title": "다올증권, '해킹 시도'로 중단했던 홈피 서비스 17일 재개"
+  },
+  {
+   "id": "C71443fa6",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "f02c62158750"
+   ],
+   "first": "2026-12-16T09:28+09:00",
+   "last": "2026-12-16T09:28+09:00",
+   "head_title": "해킹 취약 '중소금융사 보안 지원' 본격화…금보원, 업권 설명회"
+  },
   {
    "id": "C8ef5a1b2",
    "incident_id": null,
