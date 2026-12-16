@@ -1,6 +1,40 @@
 {
  "articles": [
   {
+   "id": "1ec6b6a48663",
+   "title": "버넘 英총리 \"AI 해킹에 몇주 내 재앙 올 수도…은행 인출도 못하는\"",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHZmw5YUduZ2x3SldPbloxcHFyOXZiQ1gtSGgyeHk4S05sSGVNLVVVODZBQWtBSFladFdJQ3FYN0cxSGcyNWVIeXhGX3RzQl9ybVBz?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-16T18:46+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C7a4dfd6a"
+  },
+  {
+   "id": "78dd8d7e9be5",
+   "title": "김제사랑상품권 카드정보 18건 유출 의심…정지 등 긴급 대응",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCY2xNVFFpMUlvTHV5MUVzUEdtMkh6WGdUTDBLMWlKbncyWGlORU50eXJXN2NwRkJ2dlBMUVNKaDMxcXVJTXhNcjVlbllIYnphLVphS0hFdEx4Y3lRYjV0b9IBeEFVX3lxTE1oV0doaWlXS0Nwa0xVMEpJWVBhTnNMVm54TVFzZjVMNVZtVTVram5nV3JtMWh3cjRxRmRVcjYzR0l5aDY0a2hVekFrTDBmZmxqdDI3aS1CWUxhVUI0Tk94LUNYYjR0ejZlazVZbUpBUm9XOEJ3SGlFNw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-16T15:59+09:00",
+   "companies": [],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 18,
+     "unit": "건",
+     "text": "18건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C339f0d06"
+  },
+  {
    "id": "2e9aa4591407",
    "title": "'온통대전' 해킹…1만2259명 회원 카드정보 유출 가능성[종합]",
    "outlet": "뉴시스",
@@ -12428,8 +12462,32 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-16T16:00:27+09:00",
+ "updated": "2026-12-17T04:30:19+09:00",
  "clusters": [
+  {
+   "id": "C7a4dfd6a",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "1ec6b6a48663"
+   ],
+   "first": "2026-12-16T18:46+09:00",
+   "last": "2026-12-16T18:46+09:00",
+   "head_title": "버넘 英총리 \"AI 해킹에 몇주 내 재앙 올 수도…은행 인출도 못하는\""
+  },
+  {
+   "id": "C339f0d06",
+   "incident_id": null,
+   "type": "고객 보상",
+   "members": [
+    "912505dcc521",
+    "0c1f30dbb2e7",
+    "78dd8d7e9be5"
+   ],
+   "first": "2026-12-16T10:38+09:00",
+   "last": "2026-12-16T15:59+09:00",
+   "head_title": "김제사랑상품권 카드정보 18건 유출 의심…피해 보상 지원"
+  },
   {
    "id": "C666dbce9",
    "incident_id": null,
@@ -12462,18 +12520,6 @@
    "first": "2026-12-16T14:03+09:00",
    "last": "2026-12-16T14:03+09:00",
    "head_title": "AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제"
-  },
-  {
-   "id": "C339f0d06",
-   "incident_id": null,
-   "type": "고객 보상",
-   "members": [
-    "912505dcc521",
-    "0c1f30dbb2e7"
-   ],
-   "first": "2026-12-16T10:38+09:00",
-   "last": "2026-12-16T11:49+09:00",
-   "head_title": "김제사랑상품권 카드정보 18건 유출 의심…피해 보상 지원"
   },
   {
    "id": "C648f0587",
