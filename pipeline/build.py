@@ -69,7 +69,8 @@ def kpis(incs, tallies, today):
     last = max((disclosed(i) for i in incs if disclosed(i)), default=None)
     recent = [i for i in incs if disclosed(i) and (today - d(disclosed(i))).days <= 30]
     open_ = [i for i in incs if i["status"] in ("조사 중", "피해 확인")]
-    t = sorted(tallies, key=lambda x: x["published"])[-1] if tallies else None
+    full = [x for x in tallies if not x.get("scope")]  # 업권 일부만 센 집계는 대표 지표에서 제외
+    t = sorted(full, key=lambda x: x["published"])[-1] if full else None
     return {
         "year": today.year,
         "incidents_year": len(this_year),

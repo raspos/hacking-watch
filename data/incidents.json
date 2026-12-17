@@ -162,7 +162,7 @@
    "group": "스탠다드차타드",
    "aliases": [],
    "title": "해킹 침해사고(금감원 집계)",
-   "summary": "금감원 2025년 침해사고 목록에 5월 18일 사고로 올라 있다. 세부 내용은 공개되지 않았다.",
+   "summary": "금감원 2025년 침해사고 목록에 5월 18일 사고로 올라 있다. 개인정보 469건이 유출됐다는 보도가 있으나 세부 내용은 공개되지 않았다.",
    "dates": {
     "occurred": "2025-05-18",
     "intrusion_est": null,
@@ -172,7 +172,23 @@
    },
    "damage": {
     "people": null,
-    "records": null,
+    "records": {
+     "current": 469,
+     "history": [
+      {
+       "date": "2025-10-24",
+       "value": 469,
+       "kind": "최초 발표",
+       "note": "금감원 국회 제출자료 인용 보도(뉴스프리존)",
+       "source": {
+        "title": "IM뱅크·하나카드 등 은행·카드·보험사 해킹 사고 잇따라",
+        "outlet": "뉴스프리존",
+        "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=653660",
+        "date": "2025-10-24"
+       }
+      }
+     ]
+    },
     "money_krw": null,
     "downtime_hours": null
    },
@@ -196,6 +212,12 @@
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20251226_0003455914",
      "date": "2025-12-26"
+    },
+    {
+     "title": "IM뱅크·하나카드 등 은행·카드·보험사 해킹 사고 잇따라",
+     "outlet": "뉴스프리존",
+     "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=653660",
+     "date": "2025-10-24"
     }
    ],
    "last_checked": "2026-12-04",
@@ -1503,7 +1525,7 @@
    "response": [],
    "authority": [],
    "status": "복구 완료",
-   "verification": "복수 출처 확인",
+   "verification": "단일 출처 보도",
    "sources": [
     {
      "title": "iM뱅크·바로저축은행도 악성코드 감염…금융 침해사고 속출",
@@ -1728,7 +1750,7 @@
    "response": [],
    "authority": [],
    "status": "조사 중",
-   "verification": "복수 출처 확인",
+   "verification": "단일 출처 보도",
    "sources": [
     {
      "title": "산은캐피탈, 해킹 나흘 만에 알았다…방치된 '테스트 페이지' 뚫려",
@@ -4447,6 +4469,151 @@
    "legal_note": null,
    "breach_point": "고객용 홈페이지·앱",
    "no_leak": false
+  },
+  {
+   "id": "HW-2026-055",
+   "company": "코엠페이먼츠",
+   "sector": "전자금융",
+   "group": "코엠페이먼츠",
+   "aliases": [],
+   "title": "2차 PG사 해킹으로 카드정보 유출 가능성",
+   "summary": "결제대행(PG)사 코엠페이먼츠가 8월 30일부터 9월 1일 사이 공격을 받아 결제요청 정보에 담긴 카드번호·유효기간, 일부 결제 방식에서는 생년월·카드 비밀번호 앞 2자리까지 유출됐을 가능성이 제기됐다. 회사는 실제 유출 대상을 특정하지 못했다고 밝혔다.",
+   "dates": {
+    "occurred": "2026-08-30",
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2026-09-09"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "카드번호",
+    "유효기간",
+    "생년월(일부)",
+    "카드 비밀번호 앞 2자리(일부)"
+   ],
+   "attack_type": "미확인",
+   "attack_path": "결제 요청 처리 시스템",
+   "attacker": null,
+   "response": [],
+   "authority": [
+    {
+     "date": "2026-09-09",
+     "agency": "금융감독원",
+     "action": "현장점검 후 검사 전환"
+    }
+   ],
+   "status": "조사 중",
+   "verification": "복수 출처 확인",
+   "sources": [
+    {
+     "title": "영세 2차 PG사도 뚫렸다…금감원 현장점검 착수",
+     "outlet": "SBS Biz",
+     "url": "https://biz.sbs.co.kr/amp/article/20000342777",
+     "date": "2026-09-09"
+    },
+    {
+     "title": "PG사 해킹에 카드정보 유출 정황…금감원 검사",
+     "outlet": "비즈워치",
+     "url": "https://news.bizwatch.co.kr/article/finance/2026/09/09/0025",
+     "date": "2026-09-09"
+    },
+    {
+     "title": "코엠페이먼츠 해킹 여파…PG업계 보안 점검",
+     "outlet": "바이라인네트워크",
+     "url": "https://byline.network/2026/09/0910-5/",
+     "date": "2026-09-10"
+    }
+   ],
+   "last_checked": "2026-12-04",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-056",
+   "company": "토스페이먼츠",
+   "sector": "전자금융",
+   "group": "비바리퍼블리카",
+   "aliases": [],
+   "title": "가맹점 연동키 노출로 결제내역 4131건 조회",
+   "summary": "가맹점 1곳의 웹사이트에서 결제연동 인증정보(연동키)가 노출돼 제3자가 결제내역을 조회했다. 구매자 2671명의 이름·마스킹된 카드번호·승인번호 등 영수증 수준 정보가 대상이며, 회사 시스템 침입은 없었다고 밝혔다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2026-09-09"
+   },
+   "damage": {
+    "people": {
+     "current": 2671,
+     "history": [
+      {
+       "date": "2026-09-09",
+       "value": 2671,
+       "kind": "최초 발표",
+       "note": "정보주체(회사 발표)"
+      }
+     ]
+    },
+    "records": {
+     "current": 4131,
+     "history": [
+      {
+       "date": "2026-09-09",
+       "value": 4131,
+       "kind": "최초 발표",
+       "note": "조회된 결제건수(회사 발표)"
+      }
+     ]
+    },
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "구매자 성명",
+    "마스킹된 카드번호",
+    "승인번호"
+   ],
+   "attack_type": "위탁업체·공급망 침해",
+   "attack_path": "가맹점 결제연동 인증정보(연동키)",
+   "attacker": null,
+   "response": [],
+   "authority": [
+    {
+     "date": "2026-09-09",
+     "agency": "금융감독원",
+     "action": "현장점검 후 검사 전환"
+    }
+   ],
+   "status": "조사 중",
+   "verification": "복수 출처 확인",
+   "sources": [
+    {
+     "title": "토스페이먼츠 가맹점 연동키 노출…결제망 보안 '숙제'",
+     "outlet": "머니투데이방송",
+     "url": "https://news.mtn.co.kr/news-detail/2026090914330522394",
+     "date": "2026-09-09"
+    },
+    {
+     "title": "토스페이먼츠, 가맹점 연동키 노출로 결제내역 조회",
+     "outlet": "바이라인네트워크",
+     "url": "https://byline.network/2026/09/0909-6/",
+     "date": "2026-09-09"
+    }
+   ],
+   "last_checked": "2026-12-04",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "위탁·협력 업체",
+   "no_leak": false
   }
  ],
  "official_tallies": [
@@ -4537,6 +4704,38 @@
      "outlet": "베타뉴스",
      "url": "https://www.betanews.net/article/view/beta202611050086",
      "date": "2026-11-05"
+    }
+   ]
+  },
+  {
+   "id": "T-2026-12-10",
+   "agency": "금융위원회",
+   "published": "2026-12-10",
+   "period_start": "2026-09-30",
+   "period_end": "2026-12-09",
+   "scope": "전자금융·온투업",
+   "companies": 40,
+   "incidents": 47,
+   "records": null,
+   "money_krw": 6000000000,
+   "money_approx": true,
+   "note": "전자금융업자 35곳(42건)·온투업자 5곳(5건) 침해사고 신고. 8건에서 회사 자금 약 60억원 무단이체(모두 관리자 계정 탈취). 고객 금전 피해는 확인되지 않음.",
+   "by_sector": {
+    "전자금융": 42,
+    "온투업": 5
+   },
+   "source": {
+    "title": "금융위 \"해킹으로 60억원 무단이체…현재까지 고객 금전 피해 없어\"",
+    "outlet": "데일리안",
+    "url": "https://www.dailian.co.kr/news/view/1725914/",
+    "date": "2026-12-10"
+   },
+   "sources": [
+    {
+     "title": "'약한 고리' 해킹에 60억 털리자 '킬 스위치' 켠다",
+     "outlet": "SBS Biz",
+     "url": "https://biz.sbs.co.kr/amp/article/20000352001",
+     "date": "2026-12-10"
     }
    ]
   }
