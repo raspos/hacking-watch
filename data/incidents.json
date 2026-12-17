@@ -921,7 +921,7 @@
    "last_checked": "2026-12-04",
    "notes": "",
    "legal_note": null,
-   "breach_point": "대출조회·계좌개설",
+   "breach_point": "부가·연계 서비스",
    "no_leak": false
   },
   {
@@ -1128,7 +1128,7 @@
    },
    "data_types": [],
    "attack_type": "미확인",
-   "attack_path": null,
+   "attack_path": "직원용 모바일영업지원 시스템 웹페이지(은행 추정)",
    "attacker": null,
    "response": [],
    "authority": [],
@@ -1148,6 +1148,12 @@
      "date": "2026-10-30"
     },
     {
+     "title": "BNK부산은행도 '해킹'…외주 개발직원 11명 정보 유출",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261002_0003813193",
+     "date": "2026-10-02"
+    },
+    {
      "title": "국민·하나·부산은행도 당했다…금융권 해킹 피해 확산(종합2보)",
      "outlet": "연합뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SMDVINmlJV2hJUmkwT01rWEhuZVR5bzFUWEVWeE8tcUJ6ZzRPX2hrLVlFN29pSFdSeEFOc2xQbnJIWjNXb0xmMmNrM3dOUDhPLV9nczkzWl9mb03SAWBBVV95cUxNMGM3NUhXcV93SnZlQ21hUEJ3c3kzamdZejVtUTZ1U3BuQzhISUpnTFE0Z2UtaUdNcGVlLXBOTzV3MExjRnNKWUUwcmZmY05QLURJdmhEWnhPSjlvYW1hR0w?oc=5",
@@ -1157,7 +1163,7 @@
    "last_checked": "2026-12-04",
    "notes": "",
    "legal_note": null,
-   "breach_point": "공개 안 됨",
+   "breach_point": "직원 업무 시스템",
    "no_leak": false
   },
   {
@@ -1236,7 +1242,7 @@
    "last_checked": "2026-12-04",
    "notes": "",
    "legal_note": null,
-   "breach_point": "대출조회·계좌개설",
+   "breach_point": "부가·연계 서비스",
    "no_leak": false
   },
   {
@@ -1550,7 +1556,7 @@
     "잔액"
    ],
    "attack_type": "미확인",
-   "attack_path": null,
+   "attack_path": "새마을금고중앙회 공제 홈페이지",
    "attacker": null,
    "response": [
     "피해 발생 시 전액 보상 방침"
@@ -1564,6 +1570,12 @@
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/general-finance/6319117",
      "date": "2026-10-14"
+    },
+    {
+     "title": "새마을금고 공제회원 400명 정보 유출…계좌번호·잔액 포함",
+     "outlet": "디지털데일리",
+     "url": "https://www.ddaily.co.kr/page/view/2026101317202684273",
+     "date": "2026-10-13"
     },
     {
      "title": "새마을금고, 400명대 고객정보 유출…\"피해발생시 전액보상\"(종합)",
@@ -1587,7 +1599,7 @@
    "last_checked": "2026-12-04",
    "notes": "",
    "legal_note": null,
-   "breach_point": "공개 안 됨",
+   "breach_point": "고객용 홈페이지·앱",
    "no_leak": false
   },
   {
@@ -1844,6 +1856,12 @@
      "title": "고팍스 정보 유출 피해 '9→2009명'…미래에셋생명도 1만 명 넘어",
      "outlet": "뉴스1",
      "url": "https://www.news1.kr/finance/blockchain-fintech/6357686",
+     "date": "2026-11-18"
+    },
+    {
+     "title": "미래에셋생명 개인정보 유출 1만 명 넘어… 9명이라던 고팍스도 2009명",
+     "outlet": "한국일보",
+     "url": "https://www.hankookilbo.com/news/article/A2026111811590001834",
      "date": "2026-11-18"
     },
     {
@@ -2189,7 +2207,7 @@
    "last_checked": "2026-12-04",
    "notes": "",
    "legal_note": null,
-   "breach_point": "대출조회·계좌개설",
+   "breach_point": "부가·연계 서비스",
    "no_leak": false
   },
   {
@@ -2816,7 +2834,7 @@
    "last_checked": "2026-12-04",
    "notes": "",
    "legal_note": null,
-   "breach_point": "대출조회·계좌개설",
+   "breach_point": "부가·연계 서비스",
    "no_leak": false
   },
   {
@@ -2905,6 +2923,12 @@
      "title": "삼성증권, 정보유출 고객에 3만원 지원금·1개월 수수료 면제",
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20261204_0003896390",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "삼성증권, 개인정보 유출 고객 1만 3895명 전원에 인당 3만 원 지급",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyaUtmNW5zdWpWdUdmLUV6dVpVWVpjd01jaTdseXpBU2xtQnV5UVFHWjNvQ3M0ZkFreWlqbXVTMVQyd2pYOEZ4c2lBYmlmSzh3Tk56N0JfUlNHenpjY1NNMkZ0TjR4U1Bxd1FHdHp3cGc?oc=5",
      "date": "2026-12-04"
     }
    ],
@@ -3290,9 +3314,9 @@
      "date": "2026-11-30"
     },
     {
-     "title": "거래소·금투협 잇단 해킹…각각 240여명·16명 정보 유출(종합 2보)",
-     "outlet": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFN3hZQTllUlVsajBUNUY2d1ZXU01sNWlEQVJUS0RjaWx2VWk2YUZMa3JLVnBsbG5nbHB0TmlNbXJTUnFwcTJmOFVDYnJ5N3R5LTRrMFpaNVhDbVRaaGxz?oc=5",
+     "title": "거래소·금투협에 에프앤가이드도…증권 유관기관·기업 잇단 해킹(종합2보)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9feVZoeDN1N0hFQ2Yxa1JUVE1QWEFlX2ZxSXdCUlAza0VCNkZDWFk4SXFPSVRGT3FOSVJiODV6MjBXNHY1OWN3LXRSZERIZms0M3BnV2t5d3oxbUnSAWBBVV95cUxNN1VTSXVuZmRKZzBnTUVoYXFlc3RkQ3ExQWlyS185NWVjc085eml6cElJcUtrZDVXSWlUaER6X3BSNmZ1M3pRRHFBZUxJWDM2NzBqUVkyZjdnN2ZyZHh2TFQ?oc=5",
      "date": "2026-11-30"
     }
    ],
@@ -3344,6 +3368,12 @@
      "title": "한국거래소 이어 금투협·에프앤가이드까지…금투업계 연쇄 해킹(종합2보)",
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20261130_0003889530",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "거래소·금투협에 에프앤가이드도…증권 유관기관·기업 잇단 해킹(종합2보)",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9feVZoeDN1N0hFQ2Yxa1JUVE1QWEFlX2ZxSXdCUlAza0VCNkZDWFk4SXFPSVRGT3FOSVJiODV6MjBXNHY1OWN3LXRSZERIZms0M3BnV2t5d3oxbUnSAWBBVV95cUxNN1VTSXVuZmRKZzBnTUVoYXFlc3RkQ3ExQWlyS185NWVjc085eml6cElJcUtrZDVXSWlUaER6X3BSNmZ1M3pRRHFBZUxJWDM2NzBqUVkyZjdnN2ZyZHh2TFQ?oc=5",
      "date": "2026-11-30"
     }
    ],
@@ -3508,7 +3538,19 @@
      "date": "2026-12-01"
     },
     {
+     "title": "[심층] 총임직원 3110명에 유출 명단은 5042명…NH투자증권, 샌 경로는 '파악 중'",
+     "outlet": "알파경제",
+     "url": "https://www.alphabiz.co.kr/news/articleView.html?idxno=201414",
+     "date": "2026-12-02"
+    },
+    {
      "title": "[속보] NH투자증권도 해킹 피해…5천102명 정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DOEJNS3BuMld6TmZpMERsQVpWX3N5Rm1UV09SVHl1b0FDR3M4NzI4UkZUQ3NNdkZjR1RZcDNYdjhQOUsyc2hVWC1HOTMwWDlsSFFDTW1UV2o1SkHSAWBBVV95cUxQMnBZVXJuNmtCVTB0dlRaa1N0Zmczcnh3c3RJNTBieHNQNHpZa0E3U3BJdzhoT3BUeXBfVFA0YmhyWlJhbENCdW1OOHVRTzkwcXVickpWRTNyT3JiY1FhTVA?oc=5",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "[속보] NH투자증권도 해킹 피해…고객·임직원 등 5천102명 정보 유출",
      "outlet": "연합뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DOEJNS3BuMld6TmZpMERsQVpWX3N5Rm1UV09SVHl1b0FDR3M4NzI4UkZUQ3NNdkZjR1RZcDNYdjhQOUsyc2hVWC1HOTMwWDlsSFFDTW1UV2o1SkHSAWBBVV95cUxQMnBZVXJuNmtCVTB0dlRaa1N0Zmczcnh3c3RJNTBieHNQNHpZa0E3U3BJdzhoT3BUeXBfVFA0YmhyWlJhbENCdW1OOHVRTzkwcXVickpWRTNyT3JiY1FhTVA?oc=5",
      "date": "2026-12-01"
@@ -3517,12 +3559,6 @@
      "title": "NH투자증권 해킹에 고객·임직원 등 5천102명 정보 유출",
      "outlet": "연합뉴스",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aV2hfQXBnUHlaVjV2MkZpRmNKeWFTVGRheER3YUtyLWo1Mi1rTUw2bWtWbXZVM2Y0bHYyU2VkVTgweTBMU01sTHpVa0JtVDhFRmo5NnFaaWoyeW_SAWBBVV95cUxPd0FaUnZmQndGU250WklHRHJ3QUg4MUdrVHlWa09kM1N1T05rTktVR21kUmxVbjdYcnpiVVhkNmVxaW9fNENSalo1NzJmc0E5dlctbVhyLW91YVRJTTVjQXc?oc=5",
-     "date": "2026-12-01"
-    },
-    {
-     "title": "[속보] NH투자증권도 해킹 피해…5102명 개인정보 유출",
-     "outlet": "뉴스1",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Nb2UyVGVqd0YwZF9saEs0WUwtM1ZDNWR3RTVJODV5amxrc1VEWjBIYzNGZDlNaUNPRndlYk1Fd2dSdEIyUlg2Qm9wNVpCU3VXeUdtYmFNQnJWRXhTOHk0?oc=5",
      "date": "2026-12-01"
     }
    ],
@@ -3611,37 +3647,58 @@
    "sector": "은행",
    "group": "산업은행",
    "aliases": [],
-   "title": "퇴직연금·뱅킹 시스템 외부 접근 정황",
-   "summary": "퇴직연금·뱅킹 시스템에 비정상적인 외부 접근 정황이 확인돼 퇴직연금 가입정보 유출 가능성을 조사 중이다. 정확한 규모는 파악 중이다.",
+   "title": "퇴직연금·뱅킹 사이트 해킹으로 고객 216명 유출",
+   "summary": "퇴직연금·뱅킹 사이트가 두 차례 공격받아 고객 216명(잠정)의 주민등록번호·계좌번호·퇴직연금 계약번호 등 13개 항목이 유출됐다. 금전 피해는 확인되지 않았다.",
    "dates": {
     "occurred": "2026-12-03",
     "intrusion_est": null,
-    "detected": null,
+    "detected": "2026-12-03",
     "reported": null,
     "disclosed": "2026-12-04"
    },
    "damage": {
-    "people": null,
+    "people": {
+     "current": 216,
+     "history": [
+      {
+       "date": "2026-12-07",
+       "value": 216,
+       "kind": "최초 발표",
+       "note": "잠정 집계",
+       "source": {
+        "title": "산업은행 해킹에 고객정보 유출…216명 잠정 집계",
+        "outlet": "EBN",
+        "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734142",
+        "date": "2026-12-07"
+       }
+      }
+     ]
+    },
     "records": null,
     "money_krw": null,
     "downtime_hours": null
    },
    "data_types": [
-    "퇴직연금 가입정보(추정)"
+    "주민등록번호",
+    "계좌번호",
+    "퇴직연금 계약번호",
+    "주소",
+    "휴대전화번호",
+    "직장정보"
    ],
    "attack_type": "미확인",
-   "attack_path": "외부 서비스",
+   "attack_path": "퇴직연금·뱅킹 사이트",
    "attacker": null,
    "response": [],
    "authority": [
     {
      "date": "2026-12-05",
-     "agency": "금융당국",
-     "action": "현장점검 예정"
+     "agency": "금융감독원",
+     "action": "현장점검 착수"
     }
    ],
    "status": "조사 중",
-   "verification": "확인 중",
+   "verification": "복수 출처 확인",
    "sources": [
     {
      "title": "산업은행 '해킹'에 퇴직연금 가입정보 유출…\"정확한 규모 파악 중\"",
@@ -3650,22 +3707,726 @@
      "date": "2026-12-04"
     },
     {
+     "title": "산업은행 해킹에 고객정보 유출…216명 잠정 집계",
+     "outlet": "EBN",
+     "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1734142",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "산업은행 해킹 피해 200여명 정보유출⋯계좌·주민번호까지 털렸다",
+     "outlet": "아이뉴스24",
+     "url": "https://m.inews24.com/v/2034681",
+     "date": "2026-12-07"
+    },
+    {
      "title": "산업은행 '해킹'에 퇴직연금 등 정보 유출 정황…금융당국, 5일 현장점검(종합)",
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20261204_0003896725",
      "date": "2026-12-04"
     },
     {
-     "title": "산업은행 \"퇴직연금·뱅킹 시스템 해킹 정황…유출 가능성 조사\"",
+     "title": "산업은행 해킹에 216명 정보 유출…주민번호·계좌번호 포함",
      "outlet": "연합뉴스",
-     "url": "https://www.yna.co.kr/view/AKR20261204156900002",
-     "date": "2026-12-04"
+     "url": "https://www.yna.co.kr/view/AKR20261207138200002",
+     "date": "2026-12-07"
     },
     {
-     "title": "[속보] 산업은행, 퇴직연금·뱅킹 시스템 해킹 정황",
+     "title": "산업은행 해킹에 17개국 IP 동원…전날 당국 합동조사 종료",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261210036800002",
+     "date": "2026-12-10"
+    }
+   ],
+   "last_checked": "2026-12-04",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-046",
+   "company": "현대카드",
+   "sector": "카드",
+   "group": "현대차",
+   "aliases": [],
+   "title": "가맹점 적립률 조회 페이지로 가맹점주 80만명 유출",
+   "summary": "로그인 없이 쓰는 '가맹점별 적립률 조회' 페이지에서 대량 조회가 일어나 가맹점주 약 80만명(중복 제거)의 이름·연락처·자택 주소·이메일·암호화된 계좌번호 등이 유출된 정황이 확인됐다. 주민등록번호·카드 결제정보는 유출되지 않았다고 회사는 밝혔다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": null,
+    "detected": "2026-12-06",
+    "reported": "2026-12-08",
+    "disclosed": "2026-12-08"
+   },
+   "damage": {
+    "people": {
+     "current": 800000,
+     "history": [
+      {
+       "date": "2026-12-08",
+       "value": 800000,
+       "kind": "최초 발표",
+       "note": "가맹점주·중복 제거 기준",
+       "approx": true
+      }
+     ]
+    },
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "성명",
+    "휴대전화번호",
+    "자택 주소",
+    "이메일",
+    "계좌번호(암호화)"
+   ],
+   "attack_type": "웹 시스템 취약점",
+   "attack_path": "비로그인 가맹점별 적립률 조회 페이지",
+   "attacker": null,
+   "response": [],
+   "authority": [
+    {
+     "date": "2026-12-10",
+     "agency": "금융감독원",
+     "action": "현장점검 착수"
+    }
+   ],
+   "status": "조사 중",
+   "verification": "공식 확인",
+   "sources": [
+    {
+     "title": "현대카드, 해킹으로 가맹점주 80만명 정보 유출",
+     "outlet": "MBC",
+     "url": "https://imnews.imbc.com/news/2026/econo/article/6871872_36932.html",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "현대카드서도 해킹…가맹점주 80여만명 개인정보 유출",
+     "outlet": "헤럴드경제",
+     "url": "https://biz.heraldcorp.com/article/10963088",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "현대카드, 해킹으로 가맹점주 80만명 개인정보 유출",
+     "outlet": "디지털데일리",
+     "url": "https://www.ddaily.co.kr/page/view/2026120818460492489",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "현대카드 가맹점주 80만명 정보 유출, 비로그인 조회창이 통로",
+     "outlet": "한국데이터경제신문",
+     "url": "https://www.dataeconomy.co.kr/news/articleView.html?idxno=44551",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "카드업계도 뚫렸다…현대카드, 해킹에 가맹점주 80만명 정보 유출",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZ1hpWFdiSDNEYmZGai15MS1wa2RzQ19ETTVqaFdYNjhFb2ExakJzQ0ttNTBOVzNJSGViRWMtWXR5dWxKcVNBR2Q0NGVxS0tPUTcxamM4bVdJY0wtdFB3cA?oc=5",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "카드업계도 뚫렸다…현대카드, 해킹에 가맹점주 80만건 정보 유출",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZ1hpWFdiSDNEYmZGai15MS1wa2RzQ19ETTVqaFdYNjhFb2ExakJzQ0ttNTBOVzNJSGViRWMtWXR5dWxKcVNBR2Q0NGVxS0tPUTcxamM4bVdJY0wtdFB3cA?oc=5",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "[속보] 현대카드 해킹으로 가맹점주 80만명 정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jbGVRR3M2ZVB2LUJKNGlPbS1RcmJfNmtPU3VBV3JWMWdvREFNc3dYemFhbmd2RHJPajZlbHBSbXA2Y2prbS1Rakpqc3FoY1Jtd05zd0luMFF4RlXSAWBBVV95cUxNWVpLdUVZOWNlSFVERkM3OXQya3NZcldTVzZkWl9XNDFMYkdzaGJDdy1VOVVOaGNVclJuTlBoSXZCMnR4ZHNPSkYxY0V3Y2J3a3ZGTnpKQW94MlJoMUlJUzE?oc=5",
+     "date": "2026-12-08"
+    }
+   ],
+   "last_checked": "2026-12-04",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-047",
+   "company": "NHN페이코",
+   "sector": "전자금융",
+   "group": "NHN",
+   "aliases": [],
+   "title": "클라우드 인프라 침해로 회원 606만명 유출",
+   "summary": "페이코가 쓰는 NHN클라우드 전산 인프라에 외부 공격자가 침입해 관리자 권한을 빼앗고 악성코드를 설치했다. 개인회원 약 570만명과 가맹점회원 약 36만명의 이름·연락처·계좌번호 등이, 일부는 주민등록번호와 신분증 사본까지 유출됐다. 결제 비밀번호·카드번호는 유출되지 않았다고 회사는 밝혔다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": "2026-11-29",
+    "detected": "2026-12-05",
+    "reported": null,
+    "disclosed": "2026-12-08"
+   },
+   "damage": {
+    "people": {
+     "current": 6060000,
+     "history": [
+      {
+       "date": "2026-12-08",
+       "value": 6060000,
+       "kind": "최초 발표",
+       "note": "개인회원 약 570만명 + 가맹점회원 약 36만명",
+       "approx": true
+      }
+     ]
+    },
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "성명",
+    "휴대전화번호",
+    "주소",
+    "계좌번호",
+    "주민등록번호(일부)",
+    "신분증 사본(일부)",
+    "CI"
+   ],
+   "attack_type": "위탁업체·공급망 침해",
+   "attack_path": "그룹 클라우드(NHN클라우드) 데이터센터",
+   "attacker": null,
+   "response": [],
+   "authority": [
+    {
+     "date": "2026-12-11",
+     "agency": "금융감독원",
+     "action": "NHN클라우드 금융 고객사 전수 점검"
+    }
+   ],
+   "status": "조사 중",
+   "verification": "공식 확인",
+   "sources": [
+    {
+     "title": "NHN클라우드 데이터센터 해킹에 NHN페이코도 570만명 대규모 유출사고",
+     "outlet": "보안뉴스",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147856",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "NHN클라우드 해킹 '일파만파'...페이코 회원 606만명 생년월일·성별·국적·CI '무방비 노출'",
+     "outlet": "머니투데이방송",
+     "url": "https://news.mtn.co.kr/article/2026120815593060637",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "페이코 606만명·현대카드 80만명 정보 유출…금융권 해킹 비상",
+     "outlet": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2658491",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "[속보] NHN페이코 해킹으로 개인정보 570만건 유출…\"결제정보 미포함\"",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261208106500017",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261208106300017",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "[속보] NHN페이코, 해킹에 개인정보 570만건 유출…결제정보 제외",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xXzBoVlJOckJLYXBFTTV3UUxvbklBeHMxUHR1c1g5ZTFTX3hxTmVyYTZ5WWFGRXN3Y1NHbXpZSHhFSnUwNlJNdjRETjNUT3dIVzVQRldYTTBJZ1FjV0NDODFRZkxmdHM?oc=5",
+     "date": "2026-12-08"
+    }
+   ],
+   "last_checked": "2026-12-04",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "위탁·협력 업체",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-048",
+   "company": "한국예탁결제원",
+   "sector": "금융인프라",
+   "group": "예탁결제원",
+   "aliases": [],
+   "title": "증권대행 홈페이지 해킹으로 주주 63명 유출",
+   "summary": "증권대행 홈페이지가 해킹돼 주주 63명의 이름·주소가 유출됐다. 계좌번호·배당금 내역 등 금융거래정보는 포함되지 않았다. 실명제 이전 등록 주주 정보 1만6888건도 조사 대상에 올랐지만 실존 여부는 확인되지 않았다.",
+   "dates": {
+    "occurred": "2026-12-08",
+    "intrusion_est": null,
+    "detected": "2026-12-08",
+    "reported": null,
+    "disclosed": "2026-12-08"
+   },
+   "damage": {
+    "people": {
+     "current": 63,
+     "history": [
+      {
+       "date": "2026-12-11",
+       "value": 63,
+       "kind": "최초 발표",
+       "note": ""
+      }
+     ]
+    },
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "성명",
+    "주소"
+   ],
+   "attack_type": "미확인",
+   "attack_path": "증권대행 홈페이지",
+   "attacker": null,
+   "response": [],
+   "authority": [
+    {
+     "date": "2026-12-11",
+     "agency": "금융위원회·금융감독원",
+     "action": "현장점검 착수"
+    }
+   ],
+   "status": "조사 중",
+   "verification": "공식 확인",
+   "sources": [
+    {
+     "title": "예탁결제원도 뚫렸다…외부 해킹으로 주주 63명 개인정보 유출 확인",
+     "outlet": "디지털타임스",
+     "url": "https://www.dt.co.kr/article/12100154",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "예탁결제원 해킹 사고로 주주 63명 개인정보 유출…금융정보는 제외",
+     "outlet": "포인트경제",
+     "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89210",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "예탁결제원 해킹에 '주주 63명' 개인정보 유출",
+     "outlet": "세이프타임즈",
+     "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248503",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "예탁결제원 \"해킹으로 주주 63명 정보 유출…이름·주소\"",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261211067600008",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "한국예탁결제원도 해킹 공격 받았다…\"정보 유출 여부 파악 중\"",
      "outlet": "뉴시스",
-     "url": "https://www.newsis.com/view/NISX20261204_0003896682",
-     "date": "2026-12-04"
+     "url": "https://www.newsis.com/view/NISX20261208_0003900709",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "'증권가 연쇄 해킹' 예탁결제원도 뚫렸다…개인 주주 정보 유출 정황",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zMHRkSWlpUG00NHA5aU9keXB6ZnlrUjRsTjl0VnlpRnQ3T0hVUlEwWkZheXNDd2FROEx2eXFqdWNfT0xKRmhfR1M5aWxMY1VQUUg1aHVkanJONmM?oc=5",
+     "date": "2026-12-08"
+    }
+   ],
+   "last_checked": "2026-12-04",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-049",
+   "company": "제주은행",
+   "sector": "은행",
+   "group": "신한금융",
+   "aliases": [],
+   "title": "법인 비대면 가입 시스템 해킹",
+   "summary": "주말 사이 법인고객 비대면 가입 시스템이 공격받아 법인고객 7명과 협력사 직원 20명의 정보가 유출됐다. 이어진 두 번째 공격으로 고객 1명의 정보 유출이 추가 확인됐다는 보도도 있다.",
+   "dates": {
+    "occurred": "2026-11-28",
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2026-11-30"
+   },
+   "damage": {
+    "people": {
+     "current": 27,
+     "history": [
+      {
+       "date": "2026-11-30",
+       "value": 27,
+       "kind": "최초 발표",
+       "note": "법인고객 7명 + 협력사 직원 20명"
+      }
+     ]
+    },
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "보안서약서 정보",
+    "성명"
+   ],
+   "attack_type": "미확인",
+   "attack_path": "법인고객 비대면 가입 시스템",
+   "attacker": null,
+   "response": [],
+   "authority": [
+    {
+     "date": "2026-12-07",
+     "agency": "금융감독원",
+     "action": "현장점검 착수"
+    }
+   ],
+   "status": "조사 중",
+   "verification": "복수 출처 확인",
+   "sources": [
+    {
+     "title": "신한금융 신한은행·베트남법인 이어 제주은행서도 해킹",
+     "outlet": "머니투데이",
+     "url": "https://www.mt.co.kr/finance/2026/11/30/2026113016401080158",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "금감원, 제주은행 해킹 사고 현장 점검 착수",
+     "outlet": "SBS Biz",
+     "url": "https://biz.sbs.co.kr/article/20000351550",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "NHN페이코 606만명 정보유출, 삼성證·제주銀 사고…금감원 현장점검(종합2보)",
+     "outlet": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026120817444218581",
+     "date": "2026-12-08"
+    }
+   ],
+   "last_checked": "2026-12-04",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "부가·연계 서비스",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-050",
+   "company": "우리은행",
+   "sector": "은행",
+   "group": "우리금융",
+   "aliases": [],
+   "title": "제휴서비스 신청 시스템 해킹으로 1만4175건 유출",
+   "summary": "뱅킹 시스템이 아닌 외부 제휴서비스 신청 시스템이 공격받아 은행 직원 1만3437건, 제휴서비스 신청인 738건 등 1만4175건의 이름·ID·전화번호·이메일이 유출됐다. 주민등록번호·금융정보는 유출되지 않았다고 은행은 밝혔다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": null,
+    "detected": "2026-12-16",
+    "reported": null,
+    "disclosed": "2026-12-17"
+   },
+   "damage": {
+    "people": null,
+    "records": {
+     "current": 14175,
+     "history": [
+      {
+       "date": "2026-12-17",
+       "value": 14175,
+       "kind": "최초 발표",
+       "note": "직원 1만3437건 + 제휴서비스 신청인 738건"
+      }
+     ]
+    },
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "성명",
+    "사용자 ID",
+    "전화번호",
+    "이메일"
+   ],
+   "attack_type": "미확인",
+   "attack_path": "외부 제휴서비스 신청 시스템",
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "조사 중",
+   "verification": "공식 확인",
+   "sources": [
+    {
+     "title": "해킹 막아냈던 우리은행마저…개인정보 1만 4175건 유출",
+     "outlet": "뉴스1",
+     "url": "https://www.news1.kr/finance/general-finance/6390164",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "우리은행, AI해킹으로 개인정보 1만4000여건 유출",
+     "outlet": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026121713554701014",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "[단독] 우리은행도 뚫렸다…직원 이름·행번·연락처 유출",
+     "outlet": "서울경제",
+     "url": "https://m.sedaily.com/article/20127900",
+     "date": "2026-12-17"
+    }
+   ],
+   "last_checked": "2026-12-04",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "부가·연계 서비스",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-051",
+   "company": "SC제일은행",
+   "sector": "은행",
+   "group": "스탠다드차타드",
+   "aliases": [],
+   "title": "인터넷뱅킹 부가서비스 해킹으로 고객 236명 유출",
+   "summary": "인터넷뱅킹 부가서비스에서 비정상 조회 시도가 있어 고객 236명의 인터넷뱅킹 이용자번호와 입출금 계좌번호가 유출됐다. 이체 시도는 모두 실패해 실제 출금은 없었다고 은행은 밝혔다.",
+   "dates": {
+    "occurred": "2026-12-13",
+    "intrusion_est": null,
+    "detected": "2026-12-14",
+    "reported": null,
+    "disclosed": "2026-12-17"
+   },
+   "damage": {
+    "people": {
+     "current": 236,
+     "history": [
+      {
+       "date": "2026-12-17",
+       "value": 236,
+       "kind": "최초 발표",
+       "note": ""
+      }
+     ]
+    },
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "인터넷뱅킹 이용자번호",
+    "입출금 계좌번호"
+   ],
+   "attack_type": "미확인",
+   "attack_path": "인터넷뱅킹 부가서비스",
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "조사 중",
+   "verification": "공식 확인",
+   "sources": [
+    {
+     "title": "[속보] SC제일은행, 인터넷뱅킹 부가서비스 해킹으로 고객 236명 정보유출",
+     "outlet": "파이낸셜뉴스",
+     "url": "https://www.fnnews.com/news/202612171313337653",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "SC제일은행도 해킹…인터넷뱅킹 서비스서 고객 236명 정보 유출",
+     "outlet": "SBS",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897796",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "SC제일은행 고객 정보 236명 유출... 인터넷뱅킹 부가서비스 노린 해킹",
+     "outlet": "보안뉴스",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=148068",
+     "date": "2026-12-17"
+    }
+   ],
+   "last_checked": "2026-12-04",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "부가·연계 서비스",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-052",
+   "company": "코인원",
+   "sector": "가상자산",
+   "group": "코인원",
+   "aliases": [],
+   "title": "상담 수탁업체 해킹으로 고객정보 유출",
+   "summary": "고객 상담을 맡긴 수탁업체(메타엠) 서버에 외부 공격자가 침입해 상담 이력이 있는 고객의 이름·연락처·계좌번호·주민등록번호 등이 유출됐다. 회사는 유출 인원을 공개하지 않았고 거래·지갑 시스템 침해 흔적은 없다고 밝혔다.",
+   "dates": {
+    "occurred": "2026-11-12",
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2026-11-15"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "성명",
+    "전화번호",
+    "이메일",
+    "계좌번호",
+    "주민등록번호"
+   ],
+   "attack_type": "위탁업체·공급망 침해",
+   "attack_path": "상담 수탁업체(메타엠) 서버",
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "조사 중",
+   "verification": "복수 출처 확인",
+   "sources": [
+    {
+     "title": "코인원, 외주업체 해킹으로 고객 정보 유출...코인 도난 정황 없어",
+     "outlet": "머니투데이방송",
+     "url": "https://news.mtn.co.kr/article/2026111515434276318",
+     "date": "2026-11-15"
+    },
+    {
+     "title": "코인원, 상담 외주사 해킹에 주민번호·비밀번호 유출…피해 인원 '미공개'",
+     "outlet": "소비자가 만드는 신문",
+     "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=768340",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "코인원은 개인정보유출 규모 '깜깜', 고팍스는 피해자 급증…거래소 신뢰 흔들",
+     "outlet": "ZDNet Korea",
+     "url": "https://zdnet.co.kr/view/?no=20261119104154",
+     "date": "2026-11-19"
+    }
+   ],
+   "last_checked": "2026-12-04",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "위탁·협력 업체",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-053",
+   "company": "페이허브",
+   "sector": "전자금융",
+   "group": "페이허브",
+   "aliases": [],
+   "title": "해킹으로 가맹점 정산자금 2억원 부정 이체",
+   "summary": "전자결제대행(PG)사 페이허브에서 가맹점 정산자금 약 2억원이 비정상 이체됐다. 금감원은 고객정보 유출보다 회사 자금을 빼내려는 공격으로 보고 현장점검을 연장했다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": null,
+    "detected": "2026-10-15",
+    "reported": null,
+    "disclosed": "2026-11-03"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": {
+     "current": 200000000,
+     "history": [
+      {
+       "date": "2026-11-03",
+       "value": 200000000,
+       "kind": "최초 발표",
+       "note": "",
+       "approx": true
+      }
+     ]
+    },
+    "downtime_hours": null
+   },
+   "data_types": [],
+   "attack_type": "미확인",
+   "attack_path": null,
+   "attacker": null,
+   "response": [],
+   "authority": [
+    {
+     "date": "2026-10-28",
+     "agency": "금융감독원",
+     "action": "현장점검 착수(이후 연장)"
+    }
+   ],
+   "status": "조사 중",
+   "verification": "복수 출처 확인",
+   "sources": [
+    {
+     "title": "PG사 '페이허브' 해킹으로 2억원 유출…금감원 현장점검 연장",
+     "outlet": "아주경제",
+     "url": "https://www.ajunews.com/view/20261103194505329",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "금감원, 2억 유출 '페이허브' 현장 점검 연장…추가 해킹 여부 조사",
+     "outlet": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026110321535791640",
+     "date": "2026-11-03"
+    },
+    {
+     "title": "줌펀드 해킹 3억·페이허브 2억, 금융권 첫 원화 탈취",
+     "outlet": "한국데이터경제신문",
+     "url": "https://www.dataeconomy.co.kr/news/articleView.html?idxno=43703",
+     "date": "2026-11-05"
+    }
+   ],
+   "last_checked": "2026-12-04",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "가상자산·자금 이체",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-054",
+   "company": "NHN KCP",
+   "sector": "전자금융",
+   "group": "NHN",
+   "aliases": [],
+   "title": "고객용 조회 페이지 비정상 접근, 매출전표 160건 조회",
+   "summary": "고객용 조회 페이지에 외부인이 비정상 접근해 매출전표 160건을 조회했다. NHN클라우드 침해와 연관됐는지는 확인되지 않았다.",
+   "dates": {
+    "occurred": "2026-11-17",
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2026-12-08"
+   },
+   "damage": {
+    "people": null,
+    "records": {
+     "current": 160,
+     "history": [
+      {
+       "date": "2026-12-08",
+       "value": 160,
+       "kind": "최초 발표",
+       "note": "조회된 매출전표"
+      }
+     ]
+    },
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "매출전표"
+   ],
+   "attack_type": "미확인",
+   "attack_path": "고객용 조회 페이지",
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "조사 중",
+   "verification": "단일 출처 보도",
+   "sources": [
+    {
+     "title": "NHN클라우드 해킹에…고객사 '연쇄 경고등'",
+     "outlet": "헤럴드경제",
+     "url": "https://biz.heraldcorp.com/article/10963818",
+     "date": "2026-12-09"
     }
    ],
    "last_checked": "2026-12-04",

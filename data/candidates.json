@@ -20,7 +20,7 @@
    "key": "new|현대카드|2026-50",
    "kind": "신규 사고 후보",
    "company": "현대카드",
-   "status": "pending",
+   "status": "accepted",
    "created": "2026-12-09T06:26+09:00",
    "articles": [
     {
@@ -141,7 +141,7 @@
    "key": "new|유안타증권|2026-50",
    "kind": "신규 사고 후보",
    "company": "유안타증권",
-   "status": "pending",
+   "status": "rejected",
    "created": "2026-12-08T17:17+09:00",
    "articles": [
     {
@@ -157,7 +157,7 @@
    "key": "new|NHN페이코|2026-50",
    "kind": "신규 사고 후보",
    "company": "NHN페이코",
-   "status": "pending",
+   "status": "accepted",
    "created": "2026-12-08T17:17+09:00",
    "articles": [
     {
@@ -362,7 +362,7 @@
    "key": "new|한국예탁결제원|2026-50",
    "kind": "신규 사고 후보",
    "company": "한국예탁결제원",
-   "status": "pending",
+   "status": "accepted",
    "created": "2026-12-08T17:17+09:00",
    "articles": [
     {
@@ -406,7 +406,7 @@
    "key": "new|토스뱅크|2026-41",
    "kind": "신규 사고 후보",
    "company": "토스뱅크",
-   "status": "pending",
+   "status": "rejected",
    "created": "2026-12-04T19:44+09:00",
    "articles": [
     {
@@ -422,7 +422,7 @@
    "key": "new|카카오뱅크|2026-41",
    "kind": "신규 사고 후보",
    "company": "카카오뱅크",
-   "status": "pending",
+   "status": "rejected",
    "created": "2026-12-04T19:44+09:00",
    "articles": [
     {
@@ -452,7 +452,7 @@
    "key": "new|빗썸|2026-42",
    "kind": "신규 사고 후보",
    "company": "빗썸",
-   "status": "pending",
+   "status": "rejected",
    "created": "2026-12-04T19:44+09:00",
    "articles": [
     {
@@ -468,7 +468,7 @@
    "key": "new|금융보안원|2026-42",
    "kind": "신규 사고 후보",
    "company": "금융보안원",
-   "status": "pending",
+   "status": "rejected",
    "created": "2026-12-04T19:44+09:00",
    "articles": [
     {
@@ -491,7 +491,7 @@
    "key": "new|케이뱅크|2026-47",
    "kind": "신규 사고 후보",
    "company": "케이뱅크",
-   "status": "pending",
+   "status": "rejected",
    "created": "2026-12-04T19:44+09:00",
    "articles": [
     {

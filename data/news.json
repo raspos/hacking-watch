@@ -447,8 +447,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C5f64d390"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "Ce2185652"
   },
   {
    "id": "3a69e19f701e",
@@ -463,8 +463,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C6d6a65b0"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "Ce2185652"
   },
   {
    "id": "25d5dc215b36",
@@ -480,8 +480,8 @@
    "type": "금융당국 조사",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cc7da42c1"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "C73e788ba"
   },
   {
    "id": "219ad53e6487",
@@ -510,8 +510,8 @@
    "type": "금융당국 조사",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C9fd05ece"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "C73e788ba"
   },
   {
    "id": "31cde8ec00e1",
@@ -566,8 +566,8 @@
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "Cd96ad60f"
+   "incident_id": "HW-2026-048",
+   "cluster_id": "C50100f2a"
   },
   {
    "id": "1c0a65db9c8f",
@@ -826,8 +826,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C57b5c750"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C7dccba88"
   },
   {
    "id": "6dec319916dc",
@@ -856,8 +856,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C57b5c750"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C7dccba88"
   },
   {
    "id": "7f74ee10470a",
@@ -872,8 +872,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C663521b8"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C7dccba88"
   },
   {
    "id": "5e3845eceb2d",
@@ -888,8 +888,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C54d5163b"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C7dccba88"
   },
   {
    "id": "a4fbe1e922ab",
@@ -904,8 +904,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cc7da42c1",
+   "incident_id": "HW-2026-046",
+   "cluster_id": "C884d193d",
    "dup_of": "4495092c8558"
   },
   {
@@ -927,8 +927,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cd96ad60f"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Ca8a07bcc"
   },
   {
    "id": "3b6d16799c59",
@@ -949,8 +949,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C261ef822"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Ca8a07bcc"
   },
   {
    "id": "ea42c1d3f335",
@@ -1005,8 +1005,8 @@
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "Cd75ce30f"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "d45abef7451f",
@@ -1021,8 +1021,8 @@
    "type": "피해 규모 확인",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C54d5163b"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "11fe372608e2",
@@ -1065,8 +1065,8 @@
    "type": "고객 보상",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cc7da42c1"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "C884d193d"
   },
   {
    "id": "f83a9e5723bf",
@@ -1080,7 +1080,7 @@
    "figures": [],
    "feed": "publisher_rss",
    "incident_id": null,
-   "cluster_id": "Cc7da42c1"
+   "cluster_id": "Cb1f8fc00"
   },
   {
    "id": "5f2857685bfb",
@@ -1167,8 +1167,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cd6196bbf"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C7dccba88"
   },
   {
    "id": "20bc41c32170",
@@ -1183,8 +1183,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "Cd6196bbf"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C7dccba88"
   },
   {
    "id": "b5862c1637dc",
@@ -1199,8 +1199,8 @@
    "type": "과징금 및 제재",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cea4a40bd"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C9f8d1a28"
   },
   {
    "id": "66e4ff0faa01",
@@ -1215,8 +1215,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C9a3c5c54"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C7dccba88"
   },
   {
    "id": "280b59fd2827",
@@ -1263,8 +1263,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C79a4f233"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd86a44d8"
   },
   {
    "id": "fb3da9b7a30c",
@@ -1285,8 +1285,8 @@
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C79a4f233"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "a22003fcaeff",
@@ -1307,8 +1307,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Ce5b678b9"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "c36c1ca8d5b2",
@@ -1323,8 +1323,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C8f620509"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd86a44d8"
   },
   {
    "id": "cefcec1bd64f",
@@ -1339,8 +1339,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C8f620509"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd86a44d8"
   },
   {
    "id": "51e64e22b1fa",
@@ -1361,8 +1361,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cd96ad60f",
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd86a44d8",
    "dup_of": "2f486adf7a39"
   },
   {
@@ -1378,8 +1378,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C261ef822"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd86a44d8"
   },
   {
    "id": "9711972f441f",
@@ -1394,8 +1394,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cc7da42c1"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd86a44d8"
   },
   {
    "id": "a2db32643135",
@@ -1410,8 +1410,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cd96ad60f"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd86a44d8"
   },
   {
    "id": "6ea3f4d4a44c",
@@ -1432,8 +1432,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cd96ad60f"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Ca8a07bcc"
   },
   {
    "id": "df2dd6a7c4f5",
@@ -1448,8 +1448,8 @@
    "type": "피해 규모 확인",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C8f620509"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Ca8a07bcc"
   },
   {
    "id": "8c7d97509af1",
@@ -1464,8 +1464,8 @@
    "type": "피해 규모 확인",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "Cd96ad60f"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Ca8a07bcc"
   },
   {
    "id": "15dedec9e72e",
@@ -1486,8 +1486,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Caae1e742"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Ca8a07bcc"
   },
   {
    "id": "df97ef688c48",
@@ -1508,8 +1508,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cd96ad60f",
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Ca8a07bcc",
    "dup_of": "dc5f3f80f291"
   },
   {
@@ -1531,8 +1531,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cd96ad60f"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Ca8a07bcc"
   },
   {
    "id": "2f486adf7a39",
@@ -1553,8 +1553,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cd96ad60f"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd86a44d8"
   },
   {
    "id": "425586213686",
@@ -1597,8 +1597,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cd96ad60f"
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd86a44d8"
   },
   {
    "id": "1f7ca339b2b1",
@@ -1643,8 +1643,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C8f620509"
+   "incident_id": "HW-2026-048",
+   "cluster_id": "C50100f2a"
   },
   {
    "id": "c83941cdfee1",
@@ -1659,8 +1659,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Caae1e742"
+   "incident_id": "HW-2026-048",
+   "cluster_id": "C50100f2a"
   },
   {
    "id": "2e1e39ce8f4a",
@@ -1709,8 +1709,8 @@
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "Ce42f6b97",
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C28aea5b3",
    "dup_of": "1d1103af86fd"
   },
   {
@@ -1726,8 +1726,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "Cd2dc2e65"
+   "incident_id": "HW-2026-048",
+   "cluster_id": "C50100f2a"
   },
   {
    "id": "2731940caa78",
@@ -1742,8 +1742,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Ce5b678b9",
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6",
    "dup_of": "ea0732195291"
   },
   {
@@ -1759,8 +1759,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cdcc4c40a"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C7dccba88"
   },
   {
    "id": "61dd7d922764",
@@ -1775,8 +1775,8 @@
    "type": "피해 규모 확인",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cd75ce30f"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "f2ba791f7a3c",
@@ -1797,8 +1797,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cb89c20c9"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "21a6a61a5293",
@@ -1813,8 +1813,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C9216f574"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C7dccba88"
   },
   {
    "id": "1d1103af86fd",
@@ -1835,8 +1835,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Ce42f6b97"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C28aea5b3"
   },
   {
    "id": "62b8515e4a8d",
@@ -1857,8 +1857,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Ce42f6b97"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C28aea5b3"
   },
   {
    "id": "f6cca901ed5c",
@@ -1879,8 +1879,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Ce5b678b9",
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6",
    "dup_of": "a48fe81e65e3"
   },
   {
@@ -1896,8 +1896,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cdcc4c40a"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C7dccba88"
   },
   {
    "id": "ec70db05bd36",
@@ -1918,8 +1918,8 @@
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "Ce5b678b9"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "dbc21d6251d9",
@@ -1940,8 +1940,8 @@
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C47d1f756"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "2b3658ee9c65",
@@ -1962,8 +1962,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cb89c20c9"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "6466303470f2",
@@ -1989,8 +1989,8 @@
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C92f6d340"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "41665a097e6d",
@@ -2011,8 +2011,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Ce5b678b9",
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6",
    "dup_of": "ea0732195291"
   },
   {
@@ -2034,8 +2034,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Ce5b678b9"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "4af2b165bfb5",
@@ -2056,8 +2056,8 @@
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C92f6d340"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "ea0732195291",
@@ -2078,8 +2078,8 @@
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "Ce5b678b9"
+   "incident_id": "HW-2026-047",
+   "cluster_id": "C0854bbf6"
   },
   {
    "id": "f7598b6d5a90",
@@ -12743,40 +12743,26 @@
    "head_title": "외국인 증권자금 10개월 연속 순유출…올해 1760억달러 빠져나가"
   },
   {
-   "id": "C5f64d390",
-   "incident_id": null,
+   "id": "Ce2185652",
+   "incident_id": "HW-2026-047",
    "type": "신규 해킹 사고",
    "members": [
+    "3a69e19f701e",
     "782f83d6f601"
    ],
-   "first": "2026-12-13T12:12+09:00",
-   "last": "2026-12-13T12:12+09:00",
-   "head_title": "페이코·기아샵부터 日 게임·야구단까지…NHN 해킹 후폭풍 확산"
-  },
-  {
-   "id": "C6d6a65b0",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "3a69e19f701e"
-   ],
    "first": "2026-12-13T06:40+09:00",
-   "last": "2026-12-13T06:40+09:00",
-   "head_title": "[단독] 카페24, 페이코 간편결제 신규 신청 중단…NHN페이코 유출 여파"
+   "last": "2026-12-13T12:12+09:00"
   },
   {
-   "id": "Cc7da42c1",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
+   "id": "C73e788ba",
+   "incident_id": "HW-2026-046",
+   "type": "금융당국 조사",
    "members": [
-    "9711972f441f",
-    "f83a9e5723bf",
-    "4495092c8558",
+    "2cda790df37f",
     "25d5dc215b36"
    ],
-   "first": "2026-12-08T20:08+09:00",
-   "last": "2026-12-11T23:05+09:00",
-   "head_title": "현대카드 개인정보 유출…금융권 보안 비상"
+   "first": "2026-12-11T15:42+09:00",
+   "last": "2026-12-11T23:05+09:00"
   },
   {
    "id": "Cd3b9b51a",
@@ -12790,17 +12776,6 @@
    "head_title": "JP모건·MS \"AI 사이버 공격, 은행 등 인프라 마비시킬 수도\""
   },
   {
-   "id": "C9fd05ece",
-   "incident_id": null,
-   "type": "금융당국 조사",
-   "members": [
-    "2cda790df37f"
-   ],
-   "first": "2026-12-11T15:42+09:00",
-   "last": "2026-12-11T15:42+09:00",
-   "head_title": "금융당국, 해킹에 뚫린 현대카드·예탁원 현장점검"
-  },
-  {
    "id": "C45d1ba97",
    "incident_id": null,
    "type": "보안 정책",
@@ -12812,22 +12787,17 @@
    "head_title": "예탁원 \"증권대행 홈페이지 해킹 사고로 주주 63명 정보 유출\""
   },
   {
-   "id": "Cd96ad60f",
-   "incident_id": null,
+   "id": "C50100f2a",
+   "incident_id": "HW-2026-048",
    "type": "신규 해킹 사고",
    "members": [
-    "058e070af7bb",
-    "dc5f3f80f291",
-    "2f486adf7a39",
-    "8c7d97509af1",
-    "a2db32643135",
-    "6ea3f4d4a44c",
-    "2bb240d309bd",
+    "6606578ee911",
+    "c83941cdfee1",
+    "1c47c8b10cb7",
     "c8333c8d38e5"
    ],
-   "first": "2026-12-08T18:03+09:00",
-   "last": "2026-12-11T10:46+09:00",
-   "head_title": "[속보] 현대카드, 해킹으로 정보 유출…금감원에 보고"
+   "first": "2026-12-08T16:28+09:00",
+   "last": "2026-12-11T10:46+09:00"
   },
   {
    "id": "Cc3d965c0",
@@ -12948,16 +12918,23 @@
    "last": "2026-12-10T08:38+09:00"
   },
   {
-   "id": "C57b5c750",
-   "incident_id": null,
+   "id": "C7dccba88",
+   "incident_id": "HW-2026-047",
    "type": "신규 해킹 사고",
    "members": [
+    "d94d37328a26",
+    "21a6a61a5293",
+    "ff4cde9721ae",
+    "66e4ff0faa01",
+    "20bc41c32170",
+    "c95eef811354",
+    "5e3845eceb2d",
+    "7f74ee10470a",
     "1ea236d89abf",
     "a3fc0b03efad"
    ],
-   "first": "2026-12-09T18:30+09:00",
-   "last": "2026-12-09T19:44+09:00",
-   "head_title": "전남광주시 \"NHN페이코 정보 유출, 시 관리 책임 무관\""
+   "first": "2026-12-08T14:57+09:00",
+   "last": "2026-12-09T19:44+09:00"
   },
   {
    "id": "Cfbd18e8c",
@@ -12971,39 +12948,20 @@
    "head_title": "\"점검 끝냈는데 또 터졌다\"…금융권 해킹 안전지대 '無'"
   },
   {
-   "id": "C663521b8",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "7f74ee10470a"
-   ],
-   "first": "2026-12-09T18:07+09:00",
-   "last": "2026-12-09T18:07+09:00",
-   "head_title": "전남광주시, 페이코 정보 유출에 \"시 관리 영역 아니다\""
-  },
-  {
-   "id": "C54d5163b",
-   "incident_id": null,
+   "id": "Ca8a07bcc",
+   "incident_id": "HW-2026-046",
    "type": "피해 규모 확인",
    "members": [
-    "d45abef7451f",
-    "5e3845eceb2d"
+    "dc5f3f80f291",
+    "15dedec9e72e",
+    "8c7d97509af1",
+    "df2dd6a7c4f5",
+    "6ea3f4d4a44c",
+    "3b6d16799c59",
+    "2bb240d309bd"
    ],
-   "first": "2026-12-09T16:01+09:00",
-   "last": "2026-12-09T17:29+09:00",
-   "head_title": "NHN페이코 해킹에 탈퇴 회원 개인정보도 유출 확인"
-  },
-  {
-   "id": "C261ef822",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "8ba740a21d04",
-    "3b6d16799c59"
-   ],
-   "first": "2026-12-08T20:08+09:00",
-   "last": "2026-12-09T17:01+09:00",
-   "head_title": "현대카드도 뚫렸다…가맹점주 개인정보 유출"
+   "first": "2026-12-08T18:33+09:00",
+   "last": "2026-12-09T17:02+09:00"
   },
   {
    "id": "Cf1f1af4f",
@@ -13028,16 +12986,26 @@
    "head_title": "SOOP, 해킹에 회원 668명 정보 유출…비밀번호·카드번호 미포함(종합)"
   },
   {
-   "id": "Cd75ce30f",
-   "incident_id": null,
+   "id": "C0854bbf6",
+   "incident_id": "HW-2026-047",
    "type": "피해 규모 확인",
    "members": [
+    "ea0732195291",
+    "4af2b165bfb5",
+    "a48fe81e65e3",
+    "6466303470f2",
+    "2b3658ee9c65",
+    "dbc21d6251d9",
+    "ec70db05bd36",
     "61dd7d922764",
+    "f2ba791f7a3c",
+    "a22003fcaeff",
+    "fb3da9b7a30c",
+    "d45abef7451f",
     "3a8ee640e3e3"
    ],
-   "first": "2026-12-08T15:39+09:00",
-   "last": "2026-12-09T16:05+09:00",
-   "head_title": "간편결제 '페이코' 대규모 개인정보 유출"
+   "first": "2026-12-08T13:41+09:00",
+   "last": "2026-12-09T16:05+09:00"
   },
   {
    "id": "C5fc8922b",
@@ -13060,6 +13028,27 @@
    "first": "2026-12-09T14:42+09:00",
    "last": "2026-12-09T14:42+09:00",
    "head_title": "예보 사장 \"목표기금 55조∼60조원…금융사 해킹 감점 검토\""
+  },
+  {
+   "id": "C884d193d",
+   "incident_id": "HW-2026-046",
+   "type": "고객 보상",
+   "members": [
+    "4495092c8558"
+   ],
+   "first": "2026-12-09T14:35+09:00",
+   "last": "2026-12-09T14:35+09:00"
+  },
+  {
+   "id": "Cb1f8fc00",
+   "incident_id": null,
+   "type": "보안 투자",
+   "members": [
+    "f83a9e5723bf"
+   ],
+   "first": "2026-12-09T14:25+09:00",
+   "last": "2026-12-09T14:25+09:00",
+   "head_title": "TF 가동에도 전 금융권 해킹 확산…금감원 IT 보안 인력 '비상'"
   },
   {
    "id": "C3ebd5dd2",
@@ -13086,38 +13075,14 @@
    "head_title": "해킹도 벅찬데 AI 에이전트 결제까지 확산…카드사 보안 대응 과제는"
   },
   {
-   "id": "Cd6196bbf",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "20bc41c32170",
-    "c95eef811354"
-   ],
-   "first": "2026-12-09T09:23+09:00",
-   "last": "2026-12-09T09:54+09:00",
-   "head_title": "NHN, 페이코 해킹 여파에 장 초반 9% 급락"
-  },
-  {
-   "id": "Cea4a40bd",
-   "incident_id": null,
+   "id": "C9f8d1a28",
+   "incident_id": "HW-2026-047",
    "type": "과징금 및 제재",
    "members": [
     "b5862c1637dc"
    ],
    "first": "2026-12-09T07:00+09:00",
-   "last": "2026-12-09T07:00+09:00",
-   "head_title": "활성회원의 3배 털린 '역대급 해킹유출' NHN페이코…기관·경영진 중징계 가능성"
-  },
-  {
-   "id": "C9a3c5c54",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "66e4ff0faa01"
-   ],
-   "first": "2026-12-09T06:31+09:00",
-   "last": "2026-12-09T06:31+09:00",
-   "head_title": "NHN페이코 해킹의 경고…클라우드 뚫리면 고객사도 위험하다"
+   "last": "2026-12-09T07:00+09:00"
   },
   {
    "id": "C0cd0c9eb",
@@ -13131,56 +13096,21 @@
    "head_title": "카드사마저 뚫렸다…금융권 전방위 해킹에 '비상'"
   },
   {
-   "id": "C79a4f233",
-   "incident_id": null,
-   "type": "피해 규모 확인",
+   "id": "Cd86a44d8",
+   "incident_id": "HW-2026-046",
+   "type": "신규 해킹 사고",
    "members": [
-    "fb3da9b7a30c",
+    "058e070af7bb",
+    "2f486adf7a39",
+    "a2db32643135",
+    "c36c1ca8d5b2",
+    "cefcec1bd64f",
+    "8ba740a21d04",
+    "9711972f441f",
     "6e92b56832c2"
    ],
-   "first": "2026-12-08T20:16+09:00",
-   "last": "2026-12-08T20:44+09:00",
-   "head_title": "'606만명 개인정보 유출' NHN페이코 해킹 사건, 서울청이 수사(종합2보)"
-  },
-  {
-   "id": "Ce5b678b9",
-   "incident_id": null,
-   "type": "피해 규모 확인",
-   "members": [
-    "ea0732195291",
-    "a48fe81e65e3",
-    "ec70db05bd36",
-    "a22003fcaeff"
-   ],
-   "first": "2026-12-08T13:41+09:00",
-   "last": "2026-12-08T20:12+09:00",
-   "head_title": "[속보] NHN페이코 해킹으로 개인정보 570만건 유출…\"결제정보 미포함\""
-  },
-  {
-   "id": "C8f620509",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "1c47c8b10cb7",
-    "df2dd6a7c4f5",
-    "c36c1ca8d5b2",
-    "cefcec1bd64f"
-   ],
-   "first": "2026-12-08T17:06+09:00",
-   "last": "2026-12-08T20:08+09:00",
-   "head_title": "한국예탁결제원도 해킹 피해…일부 주주 개인정보 유출"
-  },
-  {
-   "id": "Caae1e742",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "c83941cdfee1",
-    "15dedec9e72e"
-   ],
-   "first": "2026-12-08T17:00+09:00",
-   "last": "2026-12-08T18:37+09:00",
-   "head_title": "'증권가 연쇄 해킹' 예탁결제원도 뚫렸다…개인 주주 정보 유출 정황"
+   "first": "2026-12-08T18:03+09:00",
+   "last": "2026-12-08T20:44+09:00"
   },
   {
    "id": "C86226584",
@@ -13238,85 +13168,15 @@
    "head_title": "해킹에 공장 멈춘 LG엔솔, 500억 사이버보험 가입…영업손실도 보장"
   },
   {
-   "id": "Cd2dc2e65",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "6606578ee911"
-   ],
-   "first": "2026-12-08T16:28+09:00",
-   "last": "2026-12-08T16:28+09:00",
-   "head_title": "한국예탁결제원도 해킹 공격 받았다…\"정보 유출 여부 파악 중\""
-  },
-  {
-   "id": "Cdcc4c40a",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "d94d37328a26",
-    "ff4cde9721ae"
-   ],
-   "first": "2026-12-08T14:57+09:00",
-   "last": "2026-12-08T15:47+09:00",
-   "head_title": "'NHN클라우드 해킹' 도미노…페이코 606만 회원정보 유출(종합)"
-  },
-  {
-   "id": "Cb89c20c9",
-   "incident_id": null,
-   "type": "피해 규모 확인",
-   "members": [
-    "2b3658ee9c65",
-    "f2ba791f7a3c"
-   ],
-   "first": "2026-12-08T14:04+09:00",
-   "last": "2026-12-08T15:39+09:00",
-   "head_title": "NHN페이코, 606만명 주민번호·계좌번호 등 유출…\"결제정보는 제외\""
-  },
-  {
-   "id": "C9216f574",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "21a6a61a5293"
-   ],
-   "first": "2026-12-08T15:31+09:00",
-   "last": "2026-12-08T15:31+09:00",
-   "head_title": "페이코 해킹에 AI 도구 '아르텍스' 사용 정황…IP서 관측"
-  },
-  {
-   "id": "Ce42f6b97",
-   "incident_id": null,
+   "id": "C28aea5b3",
+   "incident_id": "HW-2026-047",
    "type": "금융당국 조사",
    "members": [
     "1d1103af86fd",
     "62b8515e4a8d"
    ],
    "first": "2026-12-08T15:16+09:00",
-   "last": "2026-12-08T15:16+09:00",
-   "head_title": "금감원, '606만 명 개인정보 유출' NHN페이코 현장점검 착수"
-  },
-  {
-   "id": "C47d1f756",
-   "incident_id": null,
-   "type": "피해 규모 확인",
-   "members": [
-    "dbc21d6251d9"
-   ],
-   "first": "2026-12-08T14:27+09:00",
-   "last": "2026-12-08T14:27+09:00",
-   "head_title": "NHN페이코도 해킹으로 개인정보 유출…개인·가맹점 606만명 피해"
-  },
-  {
-   "id": "C92f6d340",
-   "incident_id": null,
-   "type": "피해 규모 확인",
-   "members": [
-    "4af2b165bfb5",
-    "6466303470f2"
-   ],
-   "first": "2026-12-08T13:50+09:00",
-   "last": "2026-12-08T13:57+09:00",
-   "head_title": "NHN페이코 계좌·주민번호 등 개인회원 570만명 정보 유출"
+   "last": "2026-12-08T15:16+09:00"
   },
   {
    "id": "C6e43a070",
