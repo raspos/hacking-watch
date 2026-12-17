@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "key": "chg|HW-2026-078|600",
+   "kind": "피해 규모 변경 후보",
+   "company": "한국은행",
+   "incident_id": "HW-2026-078",
+   "current": 186,
+   "reported": 600,
+   "status": "rejected",
+   "created": "2026-12-17T16:24+09:00",
+   "articles": [
+    {
+     "id": "d29b41958825",
+     "title": "한국은행 \"충남 20대 인구 연평균 1천600명 수도권 등으로 유출\"",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261210142500063",
+     "published": "2026-12-10T17:00+09:00"
+    }
+   ]
+  },
+  {
    "key": "new|고팍스|2026-50",
    "kind": "신규 사고 후보",
    "company": "고팍스",

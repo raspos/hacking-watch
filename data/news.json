@@ -610,8 +610,10 @@
    "url": "https://www.yna.co.kr/view/AKR20261210142500063",
    "url_kind": "original",
    "published": "2026-12-10T17:00+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "한국은행"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [
     {
      "value": 600,
@@ -620,8 +622,8 @@
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "Cb3148830"
+   "incident_id": "HW-2026-078",
+   "cluster_id": "Ccc9fba77"
   },
   {
    "id": "177ad04c4757",
@@ -4581,12 +4583,14 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GSGRIVzliZlBobENBRjdYTHlHbTZKWlpsdkEzTmdCbVlJMk5Id19NX09Dc3FjeEE1YzVrZ0E4alFUaHpzd2NUVUQ2aDJ3U29fODNaNEhJMEJBc21wVUJnRdIBeEFVX3lxTE5nUnZORU1QbUdKNVBtSXJhUngxWFE3Q3lEZEtLYllHRWlWSnBqd3NDMUQ0MjVaLVRJSHpzOTAtYkpZSUR5SDNvM0V5Y3FJd1lOY2M2aTZZclAwaUI4ejE4ajVrbUhxdnNuTEZnSHlCcEsya0ZZNXJXRQ?oc=5",
    "url_kind": "google_redirect",
    "published": "2026-11-09T17:00+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "하이퍼리즘"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cf960b315"
+   "incident_id": "HW-2026-084",
+   "cluster_id": "C0b4c15ac"
   },
   {
    "id": "d7062d810d1a",
@@ -7323,8 +7327,10 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JN3BXSVh2UHVRdEZKZVNGT3otTkZMS25YR2p6cHpHdGN3VzZJNDBWRDcyalY4dktxcURPSTFwUDZyTXBoRGd6Umo5TVMtYmxNUDVNQVE3cHREQnc1ZVY4V9IBeEFVX3lxTE85RHg4amZKc3pJa2FEZlZacjhnOVZOaF8wVWFQb2VrX20xanpZc0tkMGY3N3JBeXFLbWMxX3d0cVhjYlFHcjRmNGxFQjVpd2UtYklMdnFmT2N6eTF0bmx6S0g3MFJ1NUdRRFFsSnY1T0ZZMGxxdHhZRA?oc=5",
    "url_kind": "google_redirect",
    "published": "2026-10-11T16:00+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "한국은행"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [
     {
      "value": 1020000,
@@ -7333,8 +7339,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cf62d1048"
+   "incident_id": "HW-2026-078",
+   "cluster_id": "C8acfc5e7"
   },
   {
    "id": "c4b59134a74a",
@@ -12826,15 +12832,14 @@
    "head_title": "전자금융·온투업 해킹 47건에 60억 탈취…보안 강화"
   },
   {
-   "id": "Cb3148830",
-   "incident_id": null,
-   "type": "보안 정책",
+   "id": "Ccc9fba77",
+   "incident_id": "HW-2026-078",
+   "type": "신규 해킹 사고",
    "members": [
     "d29b41958825"
    ],
    "first": "2026-12-10T17:00+09:00",
-   "last": "2026-12-10T17:00+09:00",
-   "head_title": "한국은행 \"충남 20대 인구 연평균 1천600명 수도권 등으로 유출\""
+   "last": "2026-12-10T17:00+09:00"
   },
   {
    "id": "Cd811d2d1",
@@ -13937,15 +13942,14 @@
    "last": "2026-11-09T17:00+09:00"
   },
   {
-   "id": "Cf960b315",
-   "incident_id": null,
-   "type": "보안 정책",
+   "id": "C0b4c15ac",
+   "incident_id": "HW-2026-084",
+   "type": "신규 해킹 사고",
    "members": [
     "35f25b6677d7"
    ],
    "first": "2026-11-09T17:00+09:00",
-   "last": "2026-11-09T17:00+09:00",
-   "head_title": "가상자산 업계 덮친 해킹 공포…거래소들 이어 하이퍼리즘까지"
+   "last": "2026-11-09T17:00+09:00"
   },
   {
    "id": "C2921d67a",
@@ -15293,15 +15297,14 @@
    "head_title": "금융권 훑고 다닌 'AI 해킹'…\"더 큰 피해 올 수도\"[K금융의 보안 민낯④]"
   },
   {
-   "id": "Cf62d1048",
-   "incident_id": null,
-   "type": "보안 정책",
+   "id": "C8acfc5e7",
+   "incident_id": "HW-2026-078",
+   "type": "신규 해킹 사고",
    "members": [
     "3098fa07c59b"
    ],
    "first": "2026-10-11T16:00+09:00",
-   "last": "2026-10-11T16:00+09:00",
-   "head_title": "한국은행·국책은행 해킹시도 '역대 최대'…올 들어 102만건 돌파"
+   "last": "2026-10-11T16:00+09:00"
   },
   {
    "id": "C0057fb20",

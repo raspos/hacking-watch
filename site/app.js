@@ -30,6 +30,8 @@
     if (n >= 1e4) { var m = n / 1e4; return { v: (m >= 100 ? Math.round(m).toLocaleString('ko-KR') : Math.round(m * 10) / 10), u: '만' }; }
     return { v: num(n), u: '' };
   }
+  var BASIS = { occurred: '발생', detected: '인지', reported: '신고' };
+  function basisMark(i) { return i.date_basis && i.date_basis !== 'disclosed' ? '<span class="na" title="공개일 미상, ' + BASIS[i.date_basis] + '일 기준"> ' + BASIS[i.date_basis] + '</span>' : ''; }
   function val(inc, k, unit) {
     var v = cur(inc, k);
     if (v == null) return (inc.no_leak && k !== 'money_krw') ? '<span class="na">유출 없음</span>' : '<span class="na">–</span>';
@@ -84,7 +86,7 @@
   function events() {
     var ev = [];
     D.incidents.forEach(function (i) {
-      if (i.disclosed_on) ev.push({ date: i.disclosed_on, kind: 'new', label: '신규 사고', inc: i, text: i.title });
+      if (i.disclosed_on) ev.push({ date: i.disclosed_on, kind: 'new', label: i.date_basis && i.date_basis !== 'disclosed' ? '신규 사고(' + BASIS[i.date_basis] + '일 기준)' : '신규 사고', inc: i, text: i.title });
       ['people', 'records', 'money_krw'].forEach(function (k) {
         var h = (i.damage[k] || {}).history || [];
         for (var n = 1; n < h.length; n++) {
@@ -156,7 +158,7 @@
     });
     $('#tbCount').textContent = rows.length + '건';
     $('#tbl tbody').innerHTML = rows.map(function (i) {
-      return '<tr data-inc="' + i.id + '" tabindex="0"><td class="num">' + dShort(i.disclosed_on) + '</td><td><span class="co">' + esc(i.company) + '</span></td><td>' + esc(i.sector) + '</td>' +
+      return '<tr data-inc="' + i.id + '" tabindex="0"><td class="num">' + dShort(i.disclosed_on) + basisMark(i) + '</td><td><span class="co">' + esc(i.company) + '</span></td><td>' + esc(i.sector) + '</td>' +
         '<td class="num">' + val(i, 'people', '') + '</td><td class="num">' + val(i, 'records', '') + '</td><td class="num">' + (cur(i, 'money_krw') != null ? val(i, 'money_krw') : '<span class="na">–</span>') + '</td>' +
         '<td>' + (bp(i) ? esc(bp(i)) : '<span class="na">–</span>') + '</td><td><span class="st' + (OPEN[i.status] ? ' open' : '') + '">' + esc(i.status) + '</span></td>' +
         '<td><span class="badge ' + VER[i.verification] + '">' + VER_SHORT[i.verification] + '</span></td></tr>';
@@ -214,7 +216,7 @@
     trend: function () {
       var m = D.monthly, lab = function (x) { return x.month.replace('-', '.'); }, tick = function (x) { return x.month.slice(5) === '01' ? x.month.slice(2, 4) + '.01' : x.month.slice(5); };
       return '<div class="grid2">' +
-        box('월별 해킹 사고', '공개 월 기준 · 건', vbars(m.map(function (x) { return { label: lab(x), tick: tick(x), value: x.incidents }; }), { label: '월별 사고 건수', fmt: function (v) { return v + '건'; } })) +
+        box('월별 해킹 사고', '공개 월 기준(공개일이 없는 2025년 국감 자료 사고는 발생 월) · 건', vbars(m.map(function (x) { return { label: lab(x), tick: tick(x), value: x.incidents }; }), { label: '월별 사고 건수', fmt: function (v) { return v + '건'; } })) +
         box('월별 개인정보 유출 인원', '공개 월 기준 · 회사·당국 발표나 복수 보도로 확인된 인원만 · 명', vbars(m.map(function (x) { return { label: lab(x), tick: tick(x), value: x.people }; }), { label: '월별 유출 인원', fmt: function (v) { return num(v) + '명'; } })) +
         box('업권별 사고 건수', '건', hbars(D.sectors.slice().sort(function (a, b) { return b.n - a.n; }).map(function (s) { return { label: s.sector, value: s.n }; }), function (v) { return v + '건'; })) +
         breachBox() +
@@ -235,6 +237,21 @@
       var sectors = Object.keys(D.breach.by_sector);
       return '<div class="grid2">' + breachBox() +
         box('업권별 뚫린 곳', '건', heat('업권', sectors, cols, function (r, c) { return D.breach.by_sector[r][c] || 0; })) + '</div>';
+    },
+    supply: function () {
+      var L = D.supply_chain || [];
+      if (!L.length) return '<p class="empty">연결된 사고가 없습니다.</p>';
+      var cls = { '같은 사고': 'v1', '같은 업체, 별개 사고': 'v2', '연관 조사 중': 'v3' };
+      return '<p class="unit">한 위탁·협력 업체가 뚫리면 여러 금융회사 고객이 함께 피해를 봅니다. 공지나 당국 발표로 같은 침해가 확인된 관계와 아직 조사 중인 관계를 구분했습니다.</p><div class="chg-list">' + L.map(function (v) {
+        var inc = v.linked.map(function (x) {
+          var fig = x.people != null ? num(x.people) + '명' : x.records != null ? num(x.records) + '건' : '규모 미공개';
+          return '<button class="chip" type="button" data-inc="' + x.id + '">' + esc(x.company) + ' · ' + fig + '</button>';
+        }).join(' ');
+        var oth = v.others.length ? '<div class="steps"><span class="why">함께 영향받은 곳(규모 미공개)</span> ' + v.others.map(function (o) { return '<span class="s1">' + esc(o) + '</span>'; }).join(' ') + '</div>' : '';
+        return '<div class="chg"><div class="top2"><b>' + esc(v.vendor) + '</b><span class="badge ' + (cls[v.status] || 'v4') + '">' + esc(v.status) + '</span></div>' +
+          '<div class="steps"><span class="why">' + esc(v.role) + '</span></div>' + (inc ? '<div class="chips" style="margin-top:8px">' + inc + '</div>' : '') + oth +
+          '<div class="steps"><span class="why">' + esc(v.note) + '</span></div></div>';
+      }).join('') + '</div>';
     },
     change: function () {
       if (!D.changes.length) return '<p class="empty">변경된 사고가 없습니다.</p>';

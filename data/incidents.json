@@ -58,7 +58,7 @@
    "group": "KB금융",
    "aliases": [],
    "title": "종료된 서버 해킹으로 임직원 정보 유출",
-   "summary": "서비스를 끝낸 서버가 해킹돼 임직원 사번과 이메일이 유출됐다. 회사는 고객 정보 유출은 없다고 밝혔다.",
+   "summary": "서비스를 끝낸 모바일관리(MDM) 서버가 해킹돼 임직원 사번과 이메일 등이 유출됐다. 금감원 국회 제출자료 기준 유출 정보는 2673건이며, 회사는 고객 정보 유출은 없다고 밝혔다.",
    "dates": {
     "occurred": "2025-05-16",
     "intrusion_est": null,
@@ -68,7 +68,17 @@
    },
    "damage": {
     "people": null,
-    "records": null,
+    "records": {
+     "current": 2673,
+     "history": [
+      {
+       "date": "2025-06-25",
+       "value": 2673,
+       "kind": "최초 발표",
+       "note": "강민국 의원 자료 인용 보도. 임직원 정보 중심"
+      }
+     ]
+    },
     "money_krw": null,
     "downtime_hours": null
    },
@@ -77,7 +87,7 @@
     "이메일"
    ],
    "attack_type": "미확인",
-   "attack_path": "내부 시스템",
+   "attack_path": "모바일관리(MDM) 서버",
    "attacker": null,
    "response": [
     "서버 격리",
@@ -85,7 +95,7 @@
    ],
    "authority": [],
    "status": "피해 확인",
-   "verification": "단일 출처 보도",
+   "verification": "복수 출처 확인",
    "sources": [
     {
      "title": "롯데카드 이어 은행·보험사도 해킹 사고…올해만 8건 발생",
@@ -98,6 +108,18 @@
      "outlet": "뉴시스",
      "url": "https://www.newsis.com/view/NISX20251226_0003455914",
      "date": "2025-12-26"
+    },
+    {
+     "title": "롯데카드 이어 은행·보험사도 해킹 사고…올해만 8건 발생",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20251022_0003372335",
+     "date": "2025-10-22"
+    },
+    {
+     "title": "금융권 해킹 6년간 27건…올해 상반기 KB라이프 2673건 등(강민국 의원)",
+     "outlet": "뉴스핌",
+     "url": "https://m.newspim.com/newsamp/view/20250625000278",
+     "date": "2025-06-25"
     }
    ],
    "last_checked": "2026-12-17",
@@ -1635,7 +1657,7 @@
    "group": "OK금융",
    "aliases": [],
    "title": "대출 고객 정보 유출 뒤 2차 해킹",
-   "summary": "대출 고객 정보 유출이 확인된 데 이어 2차 해킹으로 예금 고객 268명의 정보까지 빠져나가 피해 고객이 518명으로 늘었다. 처음 250명으로 알려진 대출 고객 수는 183명으로 집계됐다.",
+   "summary": "대출 고객 정보 유출이 확인된 데 이어 2차 해킹으로 예금 고객 268명의 정보까지 빠져나가 피해 고객이 518명으로 늘었다. 대출 고객은 처음 183명에서 250명으로 늘어났다.",
    "dates": {
     "occurred": null,
     "intrusion_est": null,
@@ -1648,16 +1670,22 @@
      "current": 518,
      "history": [
       {
+       "date": "2026-10-13",
+       "value": 183,
+       "kind": "최초 발표",
+       "note": "대출 고객 최초 집계"
+      },
+      {
        "date": "2026-10-15",
        "value": 250,
-       "kind": "최초 발표",
-       "note": "대출 고객"
+       "kind": "추가 피해",
+       "note": "대출 고객 재집계"
       },
       {
        "date": "2026-10-18",
        "value": 518,
        "kind": "추가 피해",
-       "note": "대출 고객 183명 + 2차 해킹 예금 고객 268명. 대출 고객 수는 250명→183명으로 다시 집계됨",
+       "note": "대출 고객 250명 + 2차 해킹 예금 고객 268명",
        "source": {
         "title": "금감원, 2차 해킹 피해 OK저축은행 현장점검 돌입…예금 고객정보까지 유출",
         "outlet": "뉴스1",
@@ -3199,24 +3227,52 @@
    "sector": "전자금융",
    "group": "이나인페이",
    "aliases": [],
-   "title": "해외송금업체 해킹 자금 탈취 보도",
-   "summary": "소액 해외송금업체가 해킹으로 약 25억원을 빼앗겼다는 보도가 나왔다. 금감원은 구체 피해액을 확인하지 않았고 회사는 고객 자금·정보 유출은 없다고 밝혔다.",
+   "title": "PG 홈페이지 웹쉘 공격으로 고객 258명 정보 유출·법인계좌 자금 탈취",
+   "summary": "PG 서비스 홈페이지의 파일 첨부 기능 취약점으로 악성 파일이 올라가 법인계좌에서 약 25억원이 빠져나갔다는 보도가 나왔다(회사·금감원 미확인). 회사는 11월 28일 첫 안내에서 개인정보 유출 정황이 없다고 했다가, 12월 4일 추가 안내로 고객 258명(407건)의 이름·계좌번호·주민등록번호 등 유출을 공개했다.",
    "dates": {
-    "occurred": null,
+    "occurred": "2026-11-25",
     "intrusion_est": null,
-    "detected": null,
+    "detected": "2026-12-01",
     "reported": null,
     "disclosed": "2026-11-27"
    },
    "damage": {
-    "people": null,
-    "records": null,
+    "people": {
+     "current": 258,
+     "history": [
+      {
+       "date": "2026-12-04",
+       "value": 258,
+       "kind": "추가 피해",
+       "note": "회사 추가 안내(첫 안내는 유출 정황 없음)"
+      }
+     ]
+    },
+    "records": {
+     "current": 407,
+     "history": [
+      {
+       "date": "2026-12-04",
+       "value": 407,
+       "kind": "최초 발표",
+       "note": "회사 추가 안내. 인원과 건수 차이는 설명되지 않음"
+      }
+     ]
+    },
     "money_krw": null,
     "downtime_hours": null
    },
-   "data_types": [],
-   "attack_type": "미확인",
-   "attack_path": null,
+   "data_types": [
+    "성명",
+    "계좌번호",
+    "은행명",
+    "휴대전화번호",
+    "주소",
+    "주민등록번호",
+    "이메일"
+   ],
+   "attack_type": "웹 시스템 취약점",
+   "attack_path": "PG 홈페이지 파일 첨부 기능(웹쉘)",
    "attacker": null,
    "response": [],
    "authority": [
@@ -3227,7 +3283,7 @@
     }
    ],
    "status": "조사 중",
-   "verification": "확인 중",
+   "verification": "복수 출처 확인",
    "sources": [
     {
      "title": "이나인페이, 해킹에 25억 원 털려…금융권 해킹 피해 '최대'",
@@ -3242,6 +3298,18 @@
      "date": "2026-11-27"
     },
     {
+     "title": "이나인페이, 고객 258명 개인정보 유출 뒤늦게 공개",
+     "outlet": "뉴스탑코리아",
+     "url": "https://www.newstopkorea.com/ko-kr/articles/49623",
+     "date": "2026-12-05"
+    },
+    {
+     "title": "이나인페이, 보안사고 여파에 IPO 일정 내년 1월로 연기",
+     "outlet": "뉴스탑코리아",
+     "url": "https://www.newstopkorea.com/ko-kr/articles/49617",
+     "date": "2026-12-05"
+    },
+    {
      "title": "국내 송금업체 이나인페이 해킹으로 25억원 피해…금감원 현장점검",
      "outlet": "중앙일보",
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KRFB5NFJjb2V4TW85UkxkM0lfeTdoZ0kzbG82MGotdW5HeWxMS0dzaUFWcVFPblNMSGV5N2RHTWVOTXlZTFVxTldQV2t1YUFsS0wwRVl3?oc=5",
@@ -3249,9 +3317,9 @@
     }
    ],
    "last_checked": "2026-12-17",
-   "notes": "뉴스1은 약 25억원 탈취로 보도했으나 금감원은 피해액을 확인하지 않았고 회사는 고객 자금·정보 유출이 없다고 밝혀 금액은 미공개로 둔다. 관리자 검토 대상.",
+   "notes": "약 25억원 탈취는 보도 기준이며 회사·금감원이 금액을 확인하지 않아 피해액 칸에는 넣지 않음. 회사 첫 안내(11-28)는 유출 정황 없음이었음.",
    "legal_note": null,
-   "breach_point": "가상자산·자금 이체",
+   "breach_point": "고객용 홈페이지·앱",
    "no_leak": false
   },
   {
@@ -4977,7 +5045,7 @@
    "sector": "전자금융",
    "group": "웰컴금융",
    "aliases": [],
-   "title": "가맹점 관리자 페이지 비정상 접근으로 1326명 유출",
+   "title": "가맹점 관리자 페이지 비정상 접근으로 1327명 유출",
    "summary": "가맹점 관리자 페이지에 비정상 접근이 일어나 결제 이용자의 이름·연락처·결제내역·빌링키 등이 유출됐다. 카드번호·CVC는 유출되지 않았다. 웰컴저축은행과는 다른 회사·사고다.",
    "dates": {
     "occurred": "2026-11-04",
@@ -4988,7 +5056,7 @@
    },
    "damage": {
     "people": {
-     "current": 1326,
+     "current": 1327,
      "history": [
       {
        "date": "2026-11-20",
@@ -5000,7 +5068,13 @@
        "date": "2026-11-24",
        "value": 1326,
        "kind": "재조사 정정",
-       "note": "회사 정정 공지"
+       "note": "회사 2차 공지"
+      },
+      {
+       "date": "2026-11-26",
+       "value": 1327,
+       "kind": "재조사 정정",
+       "note": "회사 3차 공지. 12-03 4차 공지에서 35명은 마스킹된 카드번호도 유출"
       }
      ]
     },
@@ -5011,8 +5085,10 @@
    "data_types": [
     "성명",
     "연락처",
+    "이메일",
     "결제내역",
-    "빌링키"
+    "빌링키",
+    "마스킹된 카드번호(35명)"
    ],
    "attack_type": "웹 시스템 취약점",
    "attack_path": "가맹점 관리자 페이지",
@@ -5029,10 +5105,10 @@
      "date": "2026-11-24"
     },
     {
-     "title": "웰컴페이먼츠 개인정보 유출 정정 공지 정리",
-     "outlet": "알려줘닷컴",
-     "url": "https://www.alryujo.com/781",
-     "date": "2026-11-25"
+     "title": "개인정보 유출 안내(4차)",
+     "outlet": "웰컴페이먼츠",
+     "url": "https://welcomepayments.co.kr/",
+     "date": "2026-12-03"
     }
    ],
    "last_checked": "2026-12-17",
@@ -5675,14 +5751,213 @@
    "sector": "전자금융",
    "group": "비플",
    "aliases": [],
-   "title": "해킹으로 개인정보 유출·상품권 PIN 도용",
-   "summary": "외부 해킹으로 이름·전화번호가 유출되고 모바일 상품권 PIN이 도용됐다. 보도된 피해 규모 3000명은 개인정보 유출과 PIN 도용이 구분되지 않아 수치로 넣지 않았다. 회사는 약 9700만원을 보상했다.",
+   "title": "해킹으로 상품권 PIN 도용, 피해액 약 9770만원",
+   "summary": "앱 운영사가 해킹돼 상품권 PIN이 유출·도용됐다. 회사 추산 피해 고객 3200여명, 피해액 약 9770만원이며 전액 보상했다. 이름·생년월일·전화번호 노출 가능성도 안내했지만 유출 인원은 따로 밝히지 않았다.",
    "dates": {
     "occurred": null,
     "intrusion_est": null,
     "detected": "2025-09-24",
     "reported": null,
-    "disclosed": "2025-09-26"
+    "disclosed": "2025-09-27"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": {
+     "current": 97700000,
+     "history": [
+      {
+       "date": "2025-09-27",
+       "value": 97700000,
+       "kind": "최초 발표",
+       "note": "회사 추산 상품권 도용 피해액(전액 보상). 피해 고객 3200여명은 정보 유출 인원과 다름",
+       "approx": true
+      }
+     ]
+    },
+    "downtime_hours": null
+   },
+   "data_types": [
+    "상품권 PIN",
+    "성명(가능성)",
+    "생년월일(가능성)",
+    "전화번호(가능성)"
+   ],
+   "attack_type": "미확인",
+   "attack_path": null,
+   "attacker": null,
+   "response": [
+    "피해액 전액 보상"
+   ],
+   "authority": [],
+   "status": "피해 확인",
+   "verification": "공식 확인",
+   "sources": [
+    {
+     "title": "비플페이 해킹…상품권 PIN 유출·도용 3200명 피해",
+     "outlet": "전자신문",
+     "url": "https://www.etnews.com/20250927000033",
+     "date": "2025-09-27"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-077",
+   "company": "고위드",
+   "sector": "전자금융",
+   "group": "고위드",
+   "aliases": [],
+   "title": "관리자 계정 탈취로 법인카드 비정상 결제",
+   "summary": "법인카드 지출관리 서비스의 구글 워크스페이스 구독료 결제 기능에서 내부 관리자 계정이 탈취돼 여러 카드사 법인카드로 비정상 결제가 시도됐다. 일부는 승인까지 됐지만 정산 전 전액 취소돼 금전 피해는 없었다고 회사는 밝혔다. 고객사 656곳이 영향을 받았다.",
+   "dates": {
+    "occurred": "2026-10-27",
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2026-10-28"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "고객 정보(범위 미공개)"
+   ],
+   "attack_type": "인증·계정 관리 취약점",
+   "attack_path": "내부 관리자 계정(정기결제 승인 기능)",
+   "attacker": null,
+   "response": [
+    "비정상 결제 전액 취소",
+    "관리자 계정 담당자별 분리",
+    "구독료 10% 할인 보상"
+   ],
+   "authority": [],
+   "status": "피해 확인",
+   "verification": "복수 출처 확인",
+   "sources": [
+    {
+     "title": "고위드, 고객 정보 유출-GWS 구독료 비정상 결제…침해사고 신고",
+     "outlet": "와우테일",
+     "url": "https://wowtale.net/2026/10/28/267059/",
+     "date": "2026-10-28"
+    },
+    {
+     "title": "[단독] 법인카드도 뚫렸다…해킹으로 수백만원 결제까지",
+     "outlet": "한국경제",
+     "url": "https://www.hankyung.com/article/2026110957461",
+     "date": "2026-11-09"
+    },
+    {
+     "title": "복수 카드사서 발생, 일부는 결제 후 전액취소…실제 금전피해는 없어",
+     "outlet": "한국센터뉴스",
+     "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1436928",
+     "date": "2026-11-10"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "직원 업무 시스템",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-078",
+   "company": "한국은행",
+   "sector": "금융인프라",
+   "group": "한국은행",
+   "aliases": [],
+   "title": "온라인 연수 수탁업체 해킹으로 직원 186명 유출",
+   "summary": "온라인 연수를 맡긴 수탁업체 시스템이 5월 9일부터 한 달간 침입당해 한은 직원 186명의 이름·이메일·전화번호·직급과 수탁사 사이트의 암호화된 비밀번호가 유출됐다. 한은 내부 시스템과 금융정보는 침해되지 않았다고 밝혔다. 국정감사 자료로 9월 말 알려졌다.",
+   "dates": {
+    "occurred": "2026-05-09",
+    "intrusion_est": null,
+    "detected": null,
+    "reported": "2026-06-12",
+    "disclosed": "2026-09-28"
+   },
+   "damage": {
+    "people": {
+     "current": 186,
+     "history": [
+      {
+       "date": "2026-09-28",
+       "value": 186,
+       "kind": "최초 발표",
+       "note": "직원(국정감사 제출자료)"
+      }
+     ]
+    },
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "성명",
+    "이메일",
+    "전화번호",
+    "직급·직무",
+    "암호화된 비밀번호"
+   ],
+   "attack_type": "위탁업체·공급망 침해",
+   "attack_path": "온라인 연수 수탁업체 시스템",
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "피해 확인",
+   "verification": "복수 출처 확인",
+   "sources": [
+    {
+     "title": "한국은행 직원 이름·전화번호·비밀번호 유출…186명 피해",
+     "outlet": "머니투데이방송",
+     "url": "https://news.mtn.co.kr/news-detail/2026092810483660387",
+     "date": "2026-09-28"
+    },
+    {
+     "title": "한은 해킹 시도 8개월 새 4.5배 급증…직원 186명 정보 유출",
+     "outlet": "아이뉴스24",
+     "url": "https://inews24.com/view/2009524",
+     "date": "2026-09-28"
+    },
+    {
+     "title": "한은 직원 개인정보 무더기 유출…5년간 해킹 시도 2천번",
+     "outlet": "SBS Biz",
+     "url": "https://biz.sbs.co.kr/amp/article/20000336868",
+     "date": "2026-09-28"
+    },
+    {
+     "title": "한국은행·국책은행 해킹시도 '역대 최대'…올 들어 102만건 돌파",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JN3BXSVh2UHVRdEZKZVNGT3otTkZMS25YR2p6cHpHdGN3VzZJNDBWRDcyalY4dktxcURPSTFwUDZyTXBoRGd6Umo5TVMtYmxNUDVNQVE3cHREQnc1ZVY4V9IBeEFVX3lxTE85RHg4amZKc3pJa2FEZlZacjhnOVZOaF8wVWFQb2VrX20xanpZc0tkMGY3N3JBeXFLbWMxX3d0cVhjYlFHcjRmNGxFQjVpd2UtYklMdnFmT2N6eTF0bmx6S0g3MFJ1NUdRRFFsSnY1T0ZZMGxxdHhZRA?oc=5",
+     "date": "2026-10-11"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "위탁·협력 업체",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-079",
+   "company": "엘케이보험중개",
+   "sector": "보험",
+   "group": "엘케이",
+   "aliases": [],
+   "title": "단체보험 청구 위탁업체 해킹, 보험사 10곳 고객 영향",
+   "summary": "보험사 10곳(ABL생명·KB손해보험·교보생명·한화생명·한화손해보험·삼성생명·메리츠화재·현대해상·DB손해보험·예별손해보험)에서 단체보험 보험금 청구 업무를 맡은 중개사 전산시스템이 해킹돼 피보험자(가족 포함)의 이름·주민등록번호·휴대전화번호 등이 유출됐다. 전체 규모는 공개되지 않았고 예별손해보험만 66명을 따로 공지했다.",
+   "dates": {
+    "occurred": "2026-10-25",
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2026-11-14"
    },
    "damage": {
     "people": null,
@@ -5692,8 +5967,400 @@
    },
    "data_types": [
     "성명",
-    "전화번호",
-    "상품권 PIN"
+    "주민등록번호",
+    "휴대전화번호"
+   ],
+   "attack_type": "위탁업체·공급망 침해",
+   "attack_path": "단체보험 보험금 청구 시스템",
+   "attacker": null,
+   "response": [],
+   "authority": [
+    {
+     "date": "2026-12-03",
+     "agency": "금융감독원",
+     "action": "보험중개사 점검 확대"
+    }
+   ],
+   "status": "조사 중",
+   "verification": "복수 출처 확인",
+   "sources": [
+    {
+     "title": "해킹 통로 된 '위탁'…금감원, 보험중개사 점검 확대",
+     "outlet": "SBS Biz",
+     "url": "https://biz.sbs.co.kr/amp/article/20000350563",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "예별손보 수탁업체 해킹…피보험자 66명 개인정보 유출",
+     "outlet": "토요경제",
+     "url": "https://sateconomy.co.kr/news/view/1065585652326066",
+     "date": "2026-11-23"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "위탁·협력 업체",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-080",
+   "company": "HWS보험중개",
+   "sector": "보험",
+   "group": "HWS",
+   "aliases": [],
+   "title": "단체보험 청구 업무 중개사 정보 유출",
+   "summary": "단체보험 보험금 청구 업무를 하는 중개사로, 11월 20일 개인정보 유출을 공지했다. 규모와 위탁 보험사는 공개되지 않았다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2026-11-20"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [],
+   "attack_type": "미확인",
+   "attack_path": null,
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "조사 중",
+   "verification": "단일 출처 보도",
+   "sources": [
+    {
+     "title": "해킹 통로 된 '위탁'…금감원, 보험중개사 점검 확대",
+     "outlet": "SBS Biz",
+     "url": "https://biz.sbs.co.kr/amp/article/20000350563",
+     "date": "2026-12-03"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-081",
+   "company": "사이먼글로벌보험중개",
+   "sector": "보험",
+   "group": "사이먼글로벌",
+   "aliases": [],
+   "title": "단체상해보험 앱 인증 결함으로 정보 유출",
+   "summary": "단체상해보험 앱의 인증 결함을 악용해 주민등록번호·진단명 등이 유출됐거나 유출 가능성이 있다고 공지했다. 유출은 2025년에 일어났고 회사는 2026년 11월 말에 확인했다. 규모는 공개되지 않았다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": null,
+    "detected": "2026-11-28",
+    "reported": null,
+    "disclosed": "2026-12-03"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "주민등록번호",
+    "진단명"
+   ],
+   "attack_type": "인증·계정 관리 취약점",
+   "attack_path": "단체상해보험 앱 인증",
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "조사 중",
+   "verification": "공식 확인",
+   "sources": [
+    {
+     "title": "개인정보 유출 안내",
+     "outlet": "사이먼글로벌보험중개",
+     "url": "https://simon-global.co.kr/",
+     "date": "2026-12-03"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "발생 시점은 '2025년'으로만 공개됨.",
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-082",
+   "company": "머니박스레밋",
+   "sector": "전자금융",
+   "group": "머니박스",
+   "aliases": [],
+   "title": "해외송금업체 해킹으로 운영자금 무단이체·고객정보 유출",
+   "summary": "외부 해킹으로 회사 운영자금이 무단 이체되고 고객 이름·은행명이 유출됐다. 12월 4일 첫 입장은 유출 정황이 없다는 것이었으나 12월 6일 사과문에서 유출을 확인했다. 피해 고객 수와 금액은 공개되지 않았다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": null,
+    "detected": "2026-12-02",
+    "reported": null,
+    "disclosed": "2026-12-06"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "성명",
+    "은행명"
+   ],
+   "attack_type": "미확인",
+   "attack_path": null,
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "조사 중",
+   "verification": "공식 확인",
+   "sources": [
+    {
+     "title": "머니박스레밋 해킹…운영자금 이체·고객정보 유출",
+     "outlet": "데일리시큐",
+     "url": "https://www.dailysecu.com/news/articleView.html?idxno=210086",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "개인정보 유출 사과문",
+     "outlet": "머니박스레밋",
+     "url": "https://www.moneyboxremit.com/th/notice/19",
+     "date": "2026-12-06"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-083",
+   "company": "섹타나인",
+   "sector": "전자금융",
+   "group": "SPC",
+   "aliases": [],
+   "title": "PG 가맹점 관리자 계정 침해로 구매자 정보 유출",
+   "summary": "SPC 계열 섹타나인의 PG 가맹점 관리자 계정이 침해돼 지급대행 서비스 구매자의 이름·마스킹된 카드번호·카드사가 유출됐다. 카드 비밀번호·CVC는 유출되지 않았다. 규모는 공개되지 않았다.",
+   "dates": {
+    "occurred": "2026-11-06",
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2026-11-08"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "구매자명",
+    "마스킹된 카드번호",
+    "카드사"
+   ],
+   "attack_type": "인증·계정 관리 취약점",
+   "attack_path": "PG 가맹점 관리자 계정",
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "조사 중",
+   "verification": "단일 출처 보도",
+   "sources": [
+    {
+     "title": "섹타나인, 가맹점 관리자 계정 침해로 구매자 정보 유출",
+     "outlet": "보안뉴스",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=147199",
+     "date": "2026-11-12"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "고객용 홈페이지·앱",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-084",
+   "company": "하이퍼리즘",
+   "sector": "가상자산",
+   "group": "하이퍼리즘",
+   "aliases": [],
+   "title": "업무용 서버 무단 접근으로 개인정보 유출",
+   "summary": "디지털자산 운용사 하이퍼리즘의 업무용 서버에 무단 접근이 일어나 클라우드 문서 저장소의 이름·소속·직급·이메일·전화번호가 유출됐다. 재산상 피해는 확인되지 않았다고 밝혔다.",
+   "dates": {
+    "occurred": "2026-10-30",
+    "intrusion_est": null,
+    "detected": "2026-11-03",
+    "reported": null,
+    "disclosed": "2026-11-07"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "성명",
+    "소속",
+    "직급",
+    "이메일",
+    "전화번호"
+   ],
+   "attack_type": "미확인",
+   "attack_path": "업무용 서버(클라우드 문서 저장소)",
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "조사 중",
+   "verification": "단일 출처 보도",
+   "sources": [
+    {
+     "title": "하이퍼리즘, 업무용 서버 무단 접근으로 개인정보 유출",
+     "outlet": "뉴스웨이",
+     "url": "https://newsway.co.kr/news/view?ud=2026110711263156439",
+     "date": "2026-11-07"
+    },
+    {
+     "title": "가상자산 업계 덮친 해킹 공포…거래소들 이어 하이퍼리즘까지",
+     "outlet": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GSGRIVzliZlBobENBRjdYTHlHbTZKWlpsdkEzTmdCbVlJMk5Id19NX09Dc3FjeEE1YzVrZ0E4alFUaHpzd2NUVUQ2aDJ3U29fODNaNEhJMEJBc21wVUJnRdIBeEFVX3lxTE5nUnZORU1QbUdKNVBtSXJhUngxWFE3Q3lEZEtLYllHRWlWSnBqd3NDMUQ0MjVaLVRJSHpzOTAtYkpZSUR5SDNvM0V5Y3FJd1lOY2M2aTZZclAwaUI4ejE4ajVrbUhxdnNuTEZnSHlCcEsya0ZZNXJXRQ?oc=5",
+     "date": "2026-11-09"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "직원 업무 시스템",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-085",
+   "company": "브라이트픽스",
+   "sector": "전자금융",
+   "group": "브라이트픽스",
+   "aliases": [],
+   "title": "금융위 발표 침해사고 16곳에 포함",
+   "summary": "금융위원회가 10월 14일 발표한 침해사고 확인 금융회사 16곳 중 전자금융업자로 이름이 올랐다. 사고 내용과 규모는 공개되지 않았다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2026-10-14"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [],
+   "attack_type": "미확인",
+   "attack_path": null,
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "조사 중",
+   "verification": "공식 확인",
+   "sources": [
+    {
+     "title": "「제2차 긴급 상황대응 회의」 개최(보도자료)",
+     "outlet": "금융위원회",
+     "url": "https://www.fsc.go.kr/po010103/87927",
+     "date": "2026-10-14"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "",
+   "legal_note": null,
+   "breach_point": "공개 안 됨",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-086",
+   "company": "나이스정보통신",
+   "sector": "전자금융",
+   "group": "나이스",
+   "aliases": [],
+   "title": "지역화폐 운영 서버 비정상 접근, 카드정보 파일 발견",
+   "summary": "온통대전 등 지역화폐 시스템 운영 서버에 비정상 접근이 확인됐고, 7개 지자체 카드정보 1만3516건(온통대전 1만2259건)이 담긴 압축파일이 내부 서버에서 발견됐다. 외부 전송 흔적은 없으나 유출 가능성은 배제되지 않았다. 12월 13일 공개된 업무 시스템 사고와는 다른 시스템이다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": null,
+    "detected": "2026-12-12",
+    "reported": null,
+    "disclosed": "2026-12-16"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "카드번호",
+    "유효기간(286건)",
+    "CVC(42건)"
+   ],
+   "attack_type": "미확인",
+   "attack_path": "지역화폐 운영 서버",
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "조사 중",
+   "verification": "공식 확인",
+   "sources": [
+    {
+     "title": "온통대전 카드정보 1만2259건 담긴 파일 발견…외부 전송은 미확인",
+     "outlet": "뉴시스",
+     "url": "https://nwww.newsis.com/view/NISX20261216_0003911729",
+     "date": "2026-12-16"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "1만3516건은 유출 확정 수치가 아니어서 피해 규모에 넣지 않음(외부 전송 미확인).",
+   "legal_note": null,
+   "breach_point": "직원 업무 시스템",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2025-012",
+   "company": "마스턴투자운용",
+   "sector": "증권",
+   "group": "마스턴",
+   "aliases": [],
+   "title": "서버 사이버 공격으로 임직원·투자자 정보 유출",
+   "summary": "서버가 공격받아 일부 임직원과 외부 투자자의 이름·연락처·주소가 유출됐다. 규모는 공개되지 않았다.",
+   "dates": {
+    "occurred": "2025-04-11",
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2025-05-07"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "성명",
+    "연락처",
+    "주소"
    ],
    "attack_type": "미확인",
    "attack_path": null,
@@ -5704,16 +6371,61 @@
    "verification": "단일 출처 보도",
    "sources": [
     {
-     "title": "비플페이 해킹 사고 정리",
-     "outlet": "털리미",
-     "url": "https://teollimi.com/incidents/bplpay-2025",
-     "date": "2025-09-26"
+     "title": "마스턴투자운용, 서버 해킹으로 고객 정보 유출",
+     "outlet": "머니투데이방송",
+     "url": "https://news.mtn.co.kr/news-detail/2025050910104938562",
+     "date": "2025-05-09"
     }
    ],
    "last_checked": "2026-12-17",
    "notes": "",
    "legal_note": null,
    "breach_point": "공개 안 됨",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2025-013",
+   "company": "새마을금고(안양)",
+   "sector": "상호금융",
+   "group": "새마을금고",
+   "aliases": [],
+   "title": "이사장이 회원 개인정보를 외부 업체에 유출",
+   "summary": "안양의 한 새마을금고 이사장이 회원 개인정보를 외부 업체에 고의로 넘겼다. 금고 측은 1천 건 미만이라고 밝혔고 회원에게는 통지하지 않았다. 중앙회 공제 홈페이지 사고와는 별개다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": null,
+    "detected": null,
+    "reported": null,
+    "disclosed": "2025-06-13"
+   },
+   "damage": {
+    "people": null,
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "회원 개인정보"
+   ],
+   "attack_type": "내부자",
+   "attack_path": null,
+   "attacker": null,
+   "response": [],
+   "authority": [],
+   "status": "피해 확인",
+   "verification": "단일 출처 보도",
+   "sources": [
+    {
+     "title": "새마을금고 이사장이 회원정보 유출…회원 통지도 안 해",
+     "outlet": "SBS Biz",
+     "url": "https://biz.sbs.co.kr/amp/article/20000240269",
+     "date": "2025-06-13"
+    }
+   ],
+   "last_checked": "2026-12-17",
+   "notes": "규모는 '1천 건 미만'(금고 측)으로만 공개돼 수치로 넣지 않음. 발생은 2024년 10월(보도).",
+   "legal_note": null,
+   "breach_point": "내부 직원",
    "no_leak": false
   }
  ],
@@ -5854,19 +6566,126 @@
     "url": "https://www.newsis.com/view/NISX20251022_0003372335",
     "date": "2025-10-22"
    }
+  }
+ ],
+ "supply_chain": [
+  {
+   "vendor": "NHN클라우드",
+   "role": "그룹 클라우드 인프라",
+   "status": "같은 사고",
+   "incidents": [
+    "HW-2026-047"
+   ],
+   "others": [],
+   "note": "페이코가 쓰는 클라우드 인프라 침해."
   },
   {
-   "id": "U-2026-02",
-   "date": "2026-11-09",
-   "sector": "카드",
-   "description": "법인카드 정보 해킹으로 수백만원 부정결제(회사명 비공개, 단독 보도).",
-   "people": null,
-   "source": {
-    "title": "[단독] 법인카드도 뚫렸다…해킹으로 수백만원 결제까지",
-    "outlet": "한국경제",
-    "url": "https://www.hankyung.com/article/2026110957461",
-    "date": "2026-11-09"
-   }
+   "vendor": "NHN클라우드",
+   "role": "그룹 클라우드 인프라",
+   "status": "연관 조사 중",
+   "incidents": [
+    "HW-2026-054"
+   ],
+   "others": [],
+   "note": "NHN KCP 조회 페이지 접근과 클라우드 침해의 연관성은 확인되지 않음."
+  },
+  {
+   "vendor": "엘케이보험중개",
+   "role": "단체보험 보험금 청구 위탁",
+   "status": "같은 사고",
+   "incidents": [
+    "HW-2026-079",
+    "HW-2026-068"
+   ],
+   "others": [
+    "ABL생명",
+    "KB손해보험",
+    "교보생명",
+    "한화생명",
+    "한화손해보험",
+    "삼성생명",
+    "메리츠화재",
+    "현대해상",
+    "DB손해보험"
+   ],
+   "note": "위탁 보험사 10곳. 예별손보 66명만 따로 공지됐고 나머지는 규모 미공개."
+  },
+  {
+   "vendor": "메타엠",
+   "role": "고객 상담 위탁",
+   "status": "같은 사고",
+   "incidents": [
+    "HW-2026-052",
+    "HW-2026-044"
+   ],
+   "others": [],
+   "note": "코인원 상담 수탁업체 침해로 삼성화재 고객 휴대전화번호도 유출."
+  },
+  {
+   "vendor": "글로벌금융판매",
+   "role": "제휴 보험대리점(GA)",
+   "status": "같은 사고",
+   "incidents": [
+    "HW-2026-059"
+   ],
+   "others": [],
+   "note": "대리점 영업지원시스템 침해. 카디프생명 약 80건은 대리점 사고 전체의 일부."
+  },
+  {
+   "vendor": "나이스정보통신",
+   "role": "결제 단말·지역화폐 운영",
+   "status": "같은 업체, 별개 사고",
+   "incidents": [
+    "HW-2026-058",
+    "HW-2026-086"
+   ],
+   "others": [
+    "온통대전 등 7개 지자체 지역화폐"
+   ],
+   "note": "업무 시스템 사고(12-13)와 지역화폐 서버 사고(12-16)는 다른 시스템."
+  },
+  {
+   "vendor": "다우기술",
+   "role": "그룹웨어 운영",
+   "status": "같은 사고",
+   "incidents": [
+    "HW-2026-033"
+   ],
+   "others": [],
+   "note": "플라이빗 사내 그룹웨어 침해 경유."
+  },
+  {
+   "vendor": "한국은행 온라인 연수 수탁업체",
+   "role": "직원 연수 위탁",
+   "status": "같은 사고",
+   "incidents": [
+    "HW-2026-078"
+   ],
+   "others": [],
+   "note": "한은 내부 시스템은 침해되지 않음."
+  },
+  {
+   "vendor": "효성에프엠에스",
+   "role": "자동이체(CMS) 연동",
+   "status": "같은 사고",
+   "incidents": [
+    "HW-2026-060"
+   ],
+   "others": [
+    "메뉴잇"
+   ],
+   "note": "연동 서비스 고객사가 별도 통지."
+  },
+  {
+   "vendor": "보험 전산솔루션 업체(지넥슨)",
+   "role": "보험대리점 전산",
+   "status": "같은 사고",
+   "incidents": [],
+   "others": [
+    "보험대리점 2곳(회사명 비공개, U-2025-01)",
+    "관리자 정보 유출 GA 14곳"
+   ],
+   "note": "2025년 GA 해킹. 당국은 회사명을 공개하지 않음."
   }
  ],
  "investment": null

@@ -48,6 +48,15 @@ def disclosed(inc):
     return d.get("disclosed") or d.get("reported") or d.get("detected") or d.get("occurred")
 
 
+def date_basis(inc):
+    """화면 날짜가 실제 공개일인지, 공개일이 없어 다른 날짜로 대신했는지."""
+    d = inc["dates"]
+    for k in ("disclosed", "reported", "detected", "occurred"):
+        if d.get(k):
+            return k
+    return None
+
+
 def public_incident(inc):
     out = {k: inc.get(k) for k in ("id", "company", "sector", "group", "title", "summary", "dates", "damage", "data_types",
                                    "attack_type", "attack_path", "attacker", "response", "authority", "status",
@@ -56,6 +65,7 @@ def public_incident(inc):
     out["delay_report"] = days(inc["dates"].get("detected"), inc["dates"].get("reported"))
     out["delay_disclose"] = days(inc["dates"].get("detected"), inc["dates"].get("disclosed"))
     out["disclosed_on"] = disclosed(inc)
+    out["date_basis"] = date_basis(inc)
     return out
 
 
@@ -67,7 +77,7 @@ def kpis(incs, tallies, today):
     ppl = [cur(i, "people") for i in solid if cur(i, "people") is not None]
     money = [cur(i, "money_krw") for i in solid if cur(i, "money_krw") is not None]
     last = max((disclosed(i) for i in incs if disclosed(i)), default=None)
-    recent = [i for i in incs if disclosed(i) and (today - d(disclosed(i))).days <= 30]
+    recent = [i for i in incs if disclosed(i) and 0 <= (today - d(disclosed(i))).days < 30]  # 오늘 포함 30일
     open_ = [i for i in incs if i["status"] in ("조사 중", "피해 확인")]
     full = [x for x in tallies if not x.get("scope")]  # 업권 일부만 센 집계는 대표 지표에서 제외
     t = sorted(full, key=lambda x: x["published"])[-1] if full else None
@@ -274,11 +284,15 @@ def main():
     news = read_json(DATA / "news.json", {"articles": [], "clusters": []})
     today = now_kst().date()
     incs = [i for i in db["incidents"] if not i.get("hidden")]
+    by_id = {i["id"]: i for i in incs}
     out = {
         "generated": now_kst().isoformat(timespec="minutes"),
         "kpi": kpis(incs, db.get("official_tallies", []), today),
         "tallies": db.get("official_tallies", []),
         "unnamed": db.get("unnamed", []),
+        "supply_chain": [dict(v, linked=[{"id": x, "company": by_id[x]["company"], "sector": by_id[x]["sector"],
+                                          "people": cur(by_id[x], "people"), "records": cur(by_id[x], "records")}
+                                         for x in v["incidents"] if x in by_id]) for v in db.get("supply_chain", [])],
         "incidents": [public_incident(i) for i in sorted(incs, key=lambda x: disclosed(x) or "", reverse=True)],
         "monthly": monthly(incs),
         "sectors": [{"sector": s, "n": sum(1 for i in incs if i["sector"] == s)} for s in SECTORS if any(i["sector"] == s for i in incs)],
