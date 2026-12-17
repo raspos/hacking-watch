@@ -1,6 +1,736 @@
 {
  "articles": [
   {
+   "id": "6af27a931247",
+   "title": "우리은행마저 해킹…금융위, 5대 금융 소집해 보안대책 점검",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yX3JaaVJVam54MDZhYkxwc0g3Y0NYYWx5Ml9pX0VzeTRDUlJHLWdYWmFRNU01YTgwbzBBQVVDRzBLWHBZZms2ODNHMlByWVF3M2FnMWI3d0xES0JHTXlQelpn?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T19:56+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C18a4baf3"
+  },
+  {
+   "id": "60ac9db2ffe4",
+   "title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217176100002",
+   "url_kind": "original",
+   "published": "2026-12-17T18:31+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C799affa6"
+  },
+  {
+   "id": "4a891508fd95",
+   "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217172100002",
+   "url_kind": "original",
+   "published": "2026-12-17T17:47+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "cf242ee19b7f",
+   "title": "4대 은행 모두 해킹 피해…AI 공격 진화에 금융권 비상(종합)",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217145451002",
+   "url_kind": "original",
+   "published": "2026-12-17T17:13+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cabf140c1"
+  },
+  {
+   "id": "9eb4b9c51d2b",
+   "title": "'공주페이' 운영 시스템서 개인정보 유출 의심 정황…서비스 일부 중단",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80eHhpNVkxeGhBNExORXV4eXlrSVRMTUxaY0R1WWotVm9MMTFBVTVNTEYyMEpFRkJaOEx1eVZ2SkpwSmNrOEtFcGRJczVia2kzTkttY3UtSXhHNldLY0EtZQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T16:33+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C6b1304af"
+  },
+  {
+   "id": "ecbb5f984e2c",
+   "title": "티머니모빌리티 업무 시스템 해킹 당해…결제 내역 8.6만건 유출",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rc3h5NTVMQ2VrXzNVSENndHl1c0RTVmFWaDdfRzlrZkZJa1doRlo3LTl2ZlowbkRQRHp3c0xERlRtNjFlWHRvTnhLbnBvQmZ3MzI5Wm5Ocld0cGlFa1JFUNIBeEFVX3lxTE14ODFMN3FKM3pXemQtR2wzTGN0UWdfY1NCVzJuM2lrLTB0bTNCN2U2QWZaZFN0cTB6SzQ4bnUzX01pR3hpREZGa1V6VmpIUk12RWJwdU9HQkVoYXhfTUktVWE5M2ZyT25zZ1BMQi0wRS11WkJGX2c2MA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T16:02+09:00",
+   "companies": [
+    "티머니"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 86000,
+     "unit": "건",
+     "text": "8.6만건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2025-014",
+   "cluster_id": "C5e69b175"
+  },
+  {
+   "id": "dcd7098ba590",
+   "title": "티머니도 뚫렸다…내부 업무 시스템 해킹, 결제 내역 8.6만건 유출",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rc3h5NTVMQ2VrXzNVSENndHl1c0RTVmFWaDdfRzlrZkZJa1doRlo3LTl2ZlowbkRQRHp3c0xERlRtNjFlWHRvTnhLbnBvQmZ3MzI5Wm5Ocld0cGlFa1JFUNIBeEFVX3lxTE14ODFMN3FKM3pXemQtR2wzTGN0UWdfY1NCVzJuM2lrLTB0bTNCN2U2QWZaZFN0cTB6SzQ4bnUzX01pR3hpREZGa1V6VmpIUk12RWJwdU9HQkVoYXhfTUktVWE5M2ZyT25zZ1BMQi0wRS11WkJGX2c2MA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T16:02+09:00",
+   "companies": [
+    "티머니"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 86000,
+     "unit": "건",
+     "text": "8.6만건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2025-014",
+   "cluster_id": "C5e69b175"
+  },
+  {
+   "id": "4fb2897931cd",
+   "title": "4대 시중은행 모두 개인정보 유출…AI 해킹에 금융권 비상",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217145400002",
+   "url_kind": "original",
+   "published": "2026-12-17T16:01+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cabf140c1"
+  },
+  {
+   "id": "5f25294f8ca0",
+   "title": "우리은행 노조 \"직원 정보 1만 3437건 유출\"…회장·행장에 책임 요구",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGRFZPWkJUUFBNNUQ0YTZaalY5Q2hmcFQ1SEYxWVVLcTM0MWF6S2ItWW5NdlpOTUVKd2EzenJDczFRRzBpNldWZTctQjdzZ3pJb1JfaWxlNExGaWwzcHRpbUJ3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T15:51+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 3437,
+     "unit": "건",
+     "text": "3437건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "5b6fefd0090c",
+   "title": "우리은행 해킹 피해…직원·신청인 개인정보 1만4175건 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51X19GdUREZlp3anIxanJLZU9iazNBc3MyU09DUGozel8yNVVaM01PQ244TkRuYV9Ec2l3LUVFbXNCRXpHWkg3LVRTUQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T15:47+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 4175,
+     "unit": "건",
+     "text": "4175건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "713d4e61597b",
+   "title": "해킹에 뚫린 우리은행",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3Wml0LTF6VlY3YlR1eGJ5N3NYdEhMdUY1bjVyb0czdTNNOXpnOHByQkhpU0s1UkhHZk9Kek5RcGVpT2YxWUNZM0I3Zw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T15:34+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "dup_of": "05c291222032",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "acb49e165b19",
+   "title": "우리은행도 해킹 피해…직원·신청인 개인정보 1만4175건 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80MTE5Ynd6eFlCVU0zZExtSUNFZy1DWUNuTVlxSm9GQ1hvWDVpQk1uTllMYVpLVGp0N25IQ2dwdDl4dGtIcnhSY1JtYw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T15:33+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 4175,
+     "unit": "건",
+     "text": "4175건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "dup_of": "57c892d20283",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "a5f8f9c49c06",
+   "title": "\"BNK금융, 경남은행 합병 철회해야…경남자금 역외유출 뻔해\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217139400052",
+   "url_kind": "original",
+   "published": "2026-12-17T15:32+09:00",
+   "companies": [
+    "BNK경남은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C44613652"
+  },
+  {
+   "id": "9742aabebd84",
+   "title": "티머니모빌리티 PG결제서 개인정보 유출…결제내역 8만6천여건",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217138200017",
+   "url_kind": "original",
+   "published": "2026-12-17T15:29+09:00",
+   "companies": [
+    "티머니"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2025-014",
+   "cluster_id": "Cea6e02a6"
+  },
+  {
+   "id": "f4d83bd4d42b",
+   "title": "결국 우리은행마저 AI 해킹에 뚫렸다…4대 은행 모두 해킹 피해",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261217_0003913485",
+   "url_kind": "original",
+   "published": "2026-12-17T15:10+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "401dce9e83ce",
+   "title": "우리은행도 AI 해킹 피해",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VdHZCOERGOUFQZUY4MDFNWEtrZXJCNFA2Mzl4OGJEUDJGdEVpTW5zSXVibjZOdUVLdmU0bnJKSEF0b1IxOTJjUWdYNHlRdnpvVnZncmZCMHY2ejjSAWBBVV95cUxNdGVCTTZGYVFCaHpiSEJSLTFGaGc2SnRCUzhVc1pmTXZlVEs5Zk9zY3JUWlJXYW02QWlYMzNpOUNwbllpc01rbWZSTmplNW10ZmRVbGpCSzVXQklsMExtMkw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T14:53+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "a5fbc90c2049",
+   "title": "우리은행 이어 SC제일은행도 뚫렸다…고객 236명 계좌번호 유출",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LS2tsMzBaMFJEWFRuMTQtWkkxczlGa0NpZFE4TzlsN1daRHRfdV9Wc29teE9pdFVfVTYtUFlPdzlvNFV3TFdpVFJYSm9ZQ0dEYnVjWVNn?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T14:44+09:00",
+   "companies": [
+    "SC제일은행",
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 236,
+     "unit": "명",
+     "text": "236명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "dup_of": "6c6e92663dfc",
+   "cluster_id": "C9e01ce34"
+  },
+  {
+   "id": "05c291222032",
+   "title": "AI 해킹에 뚫린 우리은행",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CTkg0QjBPN0lMWmJRS25hZ1VaVXNmNTJOanMwRzBQZFJXQ3pQY3lhLTB2WUdOODVnTjA3TVNlZWYwcHliclpkdm5yczJub1RMazJrbjdWRTRFay1ZaWlicUhzQlBSUQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T14:41+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "56bd0b918a23",
+   "title": "우리은행, 제휴서비스 신청 시스템 해킹 피해",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zckM4MGRFbXNsXzQ0c0VuSV9DZzZJbGwxVXM0X1pLaVpLLUlnb2FwbzNBMnFIc2xBT1dwbTlZZzJ6RU5memV3ZXVaYjhNRlBodS16MV9nZ0lHLTZmOUpZaUw2WFA2UQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T14:41+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "97f61f60aca6",
+   "title": "우리은행도 해킹 피해…개인정보 1만4000여 건 유출",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iOHROUjVrN0RIbDhWeFg3SFVGS2c4c0NOT0hBcF9UZjVaQTU1MjI2RXphNHNaMy1xNjB1ZUN5TmI4d3hmSzhXbWZXYnQ3Mlo0MlE1VGVDYUNBTmVUa0IwVzg2QWlfUQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T14:41+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "6f04dd4c1e7b",
+   "title": "잇따르는 금융권 해킹…우리은행도 개인정보 유출",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxaGxIMWpIVXgzUXlPRmEzaTk5YVNkbUdGa2VlR1hXVDZjSjNYX3ZhWEoycmdNUms5OXprWkRfcnN2c0l5WlNTNE5hTVB0WjItenZZSUFRY1hpNEVyLWZLNw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T14:41+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "0dae885fdb51",
+   "title": "우리은행 개인정보 유출…시스템 폐쇄·보안 점검",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8ybUFsM3pLenZwOFk0WHpLeGIzTlM1X2pBVEZMNlR5ekxjZnc3S2xtXzRVbXZleTVMdEtZdDFQR1BxSVd6WWtld3I2RzVOV29HRUpiZE4zZU85cDJRNlllWmJtVVNmeEFtWkJQYmZGdjU5bFVMT0FMVNIBeEFVX3lxTE8ybUFsM3pLenZwOFk0WHpLeGIzTlM1X2pBVEZMNlR5ekxjZnc3S2xtXzRVbXZleTVMdEtZdDFQR1BxSVd6WWtld3I2RzVOV29HRUpiZE4zZU85cDJRNlllWmJtVVNmeEFtWkJQYmZGdjU5bFVMT0FMVA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T14:41+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "b41ec7a66c0f",
+   "title": "정진완 우리은행장 \"고개 숙여 사과\"…해킹 피해 은행 8곳으로",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PUU5hdjl6LWlzWEVuMFU0cEhka3FLRjRvcEo3M2R0eHVHZzhIUzFjTy1FVFJGTzdiOU5WWmpGQVoyM2psN3M2VW5Fb003RlBJMzdUb1Z1U2pucF9SbGxGMFR3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T14:27+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "62d08fc7305b",
+   "title": "우리은행·SC제일은행도 뚫렸다…개인정보 1만4천건 유출(종합2보)",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217100152002",
+   "url_kind": "original",
+   "published": "2026-12-17T14:13+09:00",
+   "companies": [
+    "SC제일은행",
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 4000,
+     "unit": "건",
+     "text": "4천건"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "06213d98ce86",
+   "title": "우리은행도 AI 해킹에 뚫렸다…임직원 등 개인정보 1만4천여 건 유출",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3MmZKOHR3elJ1TnRncmhocUFMWGt6SzlyQkMtRVZVMm1iOGNleEdkQnVJYzh6NjQwS2h1U2pmRUhuMzZ5a0lVYTc2QmdjRGNmVDA3Y0RNby05UDQyRkF2RHBBejJ6bnFiY0VCNFZCbEg?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T14:10+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "dup_of": "2ff540ff6ad5",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "6c6e92663dfc",
+   "title": "SC제일은행도 뚫렸다…계좌번호 등 236명 고객 정보 유출",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261217_0003913231",
+   "url_kind": "original",
+   "published": "2026-12-17T13:46+09:00",
+   "companies": [
+    "SC제일은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 236,
+     "unit": "명",
+     "text": "236명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-051",
+   "cluster_id": "C9e01ce34"
+  },
+  {
+   "id": "3aa470b1d338",
+   "title": "英총리 \"AI 사이버 공격에 수주 내 재앙 가능성…금융망 마비 우려\"",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261217_0003913076",
+   "url_kind": "original",
+   "published": "2026-12-17T13:44+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C9fce3c47"
+  },
+  {
+   "id": "99347fc77a95",
+   "title": "SC제일은행도 해킹…인터넷뱅킹 서비스에서 고객 236명 정보유출(종합)",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217103251002",
+   "url_kind": "original",
+   "published": "2026-12-17T13:42+09:00",
+   "companies": [
+    "SC제일은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 236,
+     "unit": "명",
+     "text": "236명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-051",
+   "dup_of": "24fca5e055ff",
+   "cluster_id": "C9e01ce34"
+  },
+  {
+   "id": "0803f7927adc",
+   "title": "AI에 뚫린 '2차 인증' 방패…우리·SC제일은행도 정보 유출(종합)",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfcUdpblNFalNXYmNsS295WHlZVVdtOXBZeC1aM2ZRUnNSRnZiaXJaUTZOSEpocnFBdUd0T29KZm1kUUhxdDJOMHl3UnBwZ3ZoMThCd1U4a0hrUG1ZSDVIbzBn?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T13:40+09:00",
+   "companies": [
+    "SC제일은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-051",
+   "cluster_id": "C9e01ce34"
+  },
+  {
+   "id": "c18db44b8f1a",
+   "title": "우리은행도 AI 해킹에 뚫려…직원 등 개인정보 1만4000여 건 유출",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261217_0003913192",
+   "url_kind": "original",
+   "published": "2026-12-17T13:35+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "24fca5e055ff",
+   "title": "[속보]SC제일은행도 부가서비스 해킹…고객 236명 정보유출",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261217_0003913186",
+   "url_kind": "original",
+   "published": "2026-12-17T13:31+09:00",
+   "companies": [
+    "SC제일은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 236,
+     "unit": "명",
+     "text": "236명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-051",
+   "cluster_id": "C9e01ce34"
+  },
+  {
+   "id": "ca268a446bc1",
+   "title": "[1보] SC제일은행 \"인터넷뱅킹 부가서비스에서 고객 236명 정보유출\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217103200002",
+   "url_kind": "original",
+   "published": "2026-12-17T13:24+09:00",
+   "companies": [
+    "SC제일은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 236,
+     "unit": "명",
+     "text": "236명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-051",
+   "cluster_id": "C9e01ce34"
+  },
+  {
+   "id": "7d4ed78284e1",
+   "title": "해킹 막아냈던 우리은행마저…개인정보 1만 4175건 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KVUd3TDg4LVY1ZUVQYUt6S0NtdGZrbHRJQVdfUFRlcHZLOG52cVY5VkZPUVIyeW9SSzI5OHRtUS1xOHZjZDVWMzZPYUFUS3JPam5iazl6ZWdmM2J4Z3Ywd0F3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T13:17+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 4175,
+     "unit": "건",
+     "text": "4175건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "57c892d20283",
+   "title": "[속보]우리은행도 해킹 피해…개인정보 1만4000건 유출",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261217_0003913159",
+   "url_kind": "original",
+   "published": "2026-12-17T13:15+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 4000,
+     "unit": "건",
+     "text": "4000건"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "7fe7d728dc0e",
+   "title": "SC제일은행 고객 236명 정보 유출…인터넷뱅킹 비정상 조회",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wN3BXTFNNdXd1R0l1NkEyaEl1NTlUWVdQeldKZGE3Tkh1cGdMTmZEZzFFZGVvQ3YwMjk4eHByUkNkWXR0XzJ2NENrOEF4LV9Yd3Vpb3VhdVlVak5KY2lCQmh3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T13:11+09:00",
+   "companies": [
+    "SC제일은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 236,
+     "unit": "명",
+     "text": "236명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-051",
+   "cluster_id": "C9e01ce34"
+  },
+  {
+   "id": "2ff540ff6ad5",
+   "title": "[속보] 우리은행도 뚫렸다…개인정보 1.4만 건 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tVElEREN2aEdPQ0dMNlNCN1Jtb0lmRm1mdzZlWURDWjdZMTM4RTNqd3JtcnNRa1JGS01fYWlGdS1WV1R6VW13STBhRVNLcXBHMlF3OHZwMW9ETnNQREg4Z2lR?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T13:08+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 14000,
+     "unit": "건",
+     "text": "1.4만 건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "1c90a08cf76b",
+   "title": "[속보] 우리은행, 제휴서비스 시스템 해킹…개인정보 1만4000건 유출",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwT2FFeGJzTGF6UVVjcV9XMG9oT29OUS1wa1lXT054YzM2Nnp2SWMzSXhlek10T3FNU2VSbHZwbnVBaEdOcFM1RmdrX2FmV0VqTmg1R2xR?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T13:08+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 4000,
+     "unit": "건",
+     "text": "4000건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "dup_of": "cf35207dfc97",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "9c5d59875387",
+   "title": "우리은행도 AI 해킹피해…개인정보 1만4천건 유출(종합)",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217100151002",
+   "url_kind": "original",
+   "published": "2026-12-17T13:05+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 4000,
+     "unit": "건",
+     "text": "4천건"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C22d57fe1"
+  },
+  {
+   "id": "cf35207dfc97",
+   "title": "[1보] 우리은행, 제휴서비스 시스템 해킹…개인정보 1만4천건 유출",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217100100002",
+   "url_kind": "original",
+   "published": "2026-12-17T13:01+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 4000,
+     "unit": "건",
+     "text": "4천건"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C22d57fe1"
+  },
+  {
    "id": "7fb5e887b73f",
    "title": "해킹에 몸집 키우는 금감원 IT 조직…전문인력 확보는 숙제",
    "outlet": "뉴시스",
@@ -12514,8 +13244,146 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-17T12:19:10+09:00",
+ "updated": "2026-12-18T00:53:50+09:00",
  "clusters": [
+  {
+   "id": "C18a4baf3",
+   "incident_id": "HW-2026-050",
+   "type": "보안 정책",
+   "members": [
+    "6af27a931247"
+   ],
+   "first": "2026-12-17T19:56+09:00",
+   "last": "2026-12-17T19:56+09:00"
+  },
+  {
+   "id": "C799affa6",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "60ac9db2ffe4"
+   ],
+   "first": "2026-12-17T18:31+09:00",
+   "last": "2026-12-17T18:31+09:00",
+   "head_title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다"
+  },
+  {
+   "id": "C7b38706b",
+   "incident_id": "HW-2026-050",
+   "type": "신규 해킹 사고",
+   "members": [
+    "b41ec7a66c0f",
+    "05c291222032",
+    "56bd0b918a23",
+    "6f04dd4c1e7b",
+    "0dae885fdb51",
+    "401dce9e83ce",
+    "f4d83bd4d42b",
+    "4a891508fd95"
+   ],
+   "first": "2026-12-17T14:27+09:00",
+   "last": "2026-12-17T17:47+09:00"
+  },
+  {
+   "id": "Cabf140c1",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "4fb2897931cd",
+    "cf242ee19b7f"
+   ],
+   "first": "2026-12-17T16:01+09:00",
+   "last": "2026-12-17T17:13+09:00",
+   "head_title": "4대 시중은행 모두 개인정보 유출…AI 해킹에 금융권 비상"
+  },
+  {
+   "id": "C6b1304af",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "e00b97ccf72f",
+    "9eb4b9c51d2b"
+   ],
+   "first": "2026-12-17T10:28+09:00",
+   "last": "2026-12-17T16:33+09:00",
+   "head_title": "'공주페이' 개인정보 유출 의심 정황…긴급 대응체계 운영"
+  },
+  {
+   "id": "C5e69b175",
+   "incident_id": "HW-2025-014",
+   "type": "피해 규모 확인",
+   "members": [
+    "ecbb5f984e2c",
+    "dcd7098ba590"
+   ],
+   "first": "2026-12-17T16:02+09:00",
+   "last": "2026-12-17T16:02+09:00"
+  },
+  {
+   "id": "C22d57fe1",
+   "incident_id": "HW-2026-050",
+   "type": "피해 규모 확인",
+   "members": [
+    "cf35207dfc97",
+    "9c5d59875387",
+    "2ff540ff6ad5",
+    "57c892d20283",
+    "7d4ed78284e1",
+    "c18db44b8f1a",
+    "62d08fc7305b",
+    "97f61f60aca6",
+    "5b6fefd0090c",
+    "5f25294f8ca0"
+   ],
+   "first": "2026-12-17T13:01+09:00",
+   "last": "2026-12-17T15:51+09:00"
+  },
+  {
+   "id": "C44613652",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "a5f8f9c49c06"
+   ],
+   "first": "2026-12-17T15:32+09:00",
+   "last": "2026-12-17T15:32+09:00",
+   "head_title": "\"BNK금융, 경남은행 합병 철회해야…경남자금 역외유출 뻔해\""
+  },
+  {
+   "id": "Cea6e02a6",
+   "incident_id": "HW-2025-014",
+   "type": "신규 해킹 사고",
+   "members": [
+    "9742aabebd84"
+   ],
+   "first": "2026-12-17T15:29+09:00",
+   "last": "2026-12-17T15:29+09:00"
+  },
+  {
+   "id": "C9e01ce34",
+   "incident_id": "HW-2026-051",
+   "type": "신규 해킹 사고",
+   "members": [
+    "7fe7d728dc0e",
+    "ca268a446bc1",
+    "24fca5e055ff",
+    "0803f7927adc",
+    "6c6e92663dfc"
+   ],
+   "first": "2026-12-17T13:11+09:00",
+   "last": "2026-12-17T13:46+09:00"
+  },
+  {
+   "id": "C9fce3c47",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "3aa470b1d338"
+   ],
+   "first": "2026-12-17T13:44+09:00",
+   "last": "2026-12-17T13:44+09:00",
+   "head_title": "英총리 \"AI 사이버 공격에 수주 내 재앙 가능성…금융망 마비 우려\""
+  },
   {
    "id": "C8c83d670",
    "incident_id": null,
@@ -12537,17 +13405,6 @@
    ],
    "first": "2026-12-14T09:37+09:00",
    "last": "2026-12-17T10:49+09:00"
-  },
-  {
-   "id": "C6b1304af",
-   "incident_id": null,
-   "type": "보안 정책",
-   "members": [
-    "e00b97ccf72f"
-   ],
-   "first": "2026-12-17T10:28+09:00",
-   "last": "2026-12-17T10:28+09:00",
-   "head_title": "'공주페이' 개인정보 유출 의심 정황…긴급 대응체계 운영"
   },
   {
    "id": "C7a4dfd6a",

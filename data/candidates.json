@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "key": "new|BNK경남은행|2026-51",
+   "kind": "신규 사고 후보",
+   "company": "BNK경남은행",
+   "status": "pending",
+   "created": "2026-12-18T00:53+09:00",
+   "articles": [
+    {
+     "id": "a5f8f9c49c06",
+     "title": "\"BNK금융, 경남은행 합병 철회해야…경남자금 역외유출 뻔해\"",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261217139400052",
+     "published": "2026-12-17T15:32+09:00"
+    }
+   ]
+  },
+  {
    "key": "chg|HW-2026-078|600",
    "kind": "피해 규모 변경 후보",
    "company": "한국은행",

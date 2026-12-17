@@ -1,6 +1,21 @@
 {
  "runs": [
   {
+   "started": "2026-12-18T00:51:19+09:00",
+   "finished": "2026-12-18T00:53:50+09:00",
+   "mode": "regular",
+   "queries": 114,
+   "fetched": 252,
+   "added": 39,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:SC제일은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-17T12:17:33+09:00",
    "finished": "2026-12-17T12:19:10+09:00",
    "mode": "regular",
