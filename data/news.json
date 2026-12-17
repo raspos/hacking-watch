@@ -4130,8 +4130,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": "HW-2026-025",
-   "cluster_id": "Cf8661312"
+   "incident_id": "HW-2026-095",
+   "cluster_id": "Cab75d64a"
   },
   {
    "id": "37c8a2e29bd4",
@@ -6459,7 +6459,7 @@
    "url_kind": "google_redirect",
    "published": "2026-10-23T16:00+09:00",
    "companies": [
-    "새마을금고"
+    "새마을금고중앙회"
    ],
    "type": "신규 해킹 사고",
    "figures": [],
@@ -6902,7 +6902,7 @@
    "url_kind": "google_redirect",
    "published": "2026-10-14T16:00+09:00",
    "companies": [
-    "새마을금고"
+    "새마을금고중앙회"
    ],
    "type": "추가 피해 발생",
    "figures": [],
@@ -7061,7 +7061,7 @@
    "published": "2026-10-14T16:00+09:00",
    "companies": [
     "OK저축은행",
-    "새마을금고"
+    "새마을금고중앙회"
    ],
    "type": "신규 해킹 사고",
    "figures": [],
@@ -7155,7 +7155,7 @@
    "url_kind": "google_redirect",
    "published": "2026-10-13T16:00+09:00",
    "companies": [
-    "새마을금고"
+    "새마을금고중앙회"
    ],
    "type": "고객 보상",
    "figures": [
@@ -7197,7 +7197,7 @@
    "url_kind": "google_redirect",
    "published": "2026-10-13T16:00+09:00",
    "companies": [
-    "새마을금고"
+    "새마을금고중앙회"
    ],
    "type": "신규 해킹 사고",
    "figures": [],
@@ -7242,7 +7242,7 @@
    "published": "2026-10-13T16:00+09:00",
    "companies": [
     "OK저축은행",
-    "새마을금고"
+    "새마을금고중앙회"
    ],
    "type": "신규 해킹 사고",
    "figures": [],
@@ -7258,7 +7258,7 @@
    "url_kind": "google_redirect",
    "published": "2026-10-13T16:00+09:00",
    "companies": [
-    "새마을금고"
+    "새마을금고중앙회"
    ],
    "type": "피해 규모 확인",
    "figures": [
@@ -12083,7 +12083,7 @@
    "url_kind": "google_redirect",
    "published": "2025-08-18T16:00+09:00",
    "companies": [
-    "웰컴금융그룹"
+    "웰릭스에프앤아이대부"
    ],
    "type": "피해 규모 확인",
    "figures": [],
@@ -13730,12 +13730,11 @@
    "head_title": "금감원 \"취약점 방치로 코인 해킹 땐 엄정 대응\"…원점 점검 당부"
   },
   {
-   "id": "Cf8661312",
-   "incident_id": "HW-2026-025",
+   "id": "Cab75d64a",
+   "incident_id": "HW-2026-095",
    "type": "피해 규모 확인",
    "members": [
-    "553bef9ef541",
-    "3348dd7a66ce"
+    "553bef9ef541"
    ],
    "first": "2026-11-18T17:00+09:00",
    "last": "2026-11-18T17:00+09:00"
@@ -13772,6 +13771,16 @@
    "first": "2026-11-18T17:00+09:00",
    "last": "2026-11-18T17:00+09:00",
    "head_title": "잇단 금융권 해킹…금감원, 자산운용사에 \"외주업체 점검\" 주문"
+  },
+  {
+   "id": "Cf8661312",
+   "incident_id": "HW-2026-025",
+   "type": "피해 규모 확인",
+   "members": [
+    "3348dd7a66ce"
+   ],
+   "first": "2026-11-18T17:00+09:00",
+   "last": "2026-11-18T17:00+09:00"
   },
   {
    "id": "Ca2c88e65",
