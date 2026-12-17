@@ -819,6 +819,31 @@ fix("HW-2026-084", verification="복수 출처 확인", notes="11월 6일 피해
     add=[S("하이퍼리즘, 업무 서버 무단 접근…개인정보 유출 사과", NX, "https://nwww.newsis.com/view/NISX20261109_0003860091", "2026-11-09")])
 fix("HW-2025-012", verification="복수 출처 확인",
     add=[S("마스턴투자운용, 악성코드 공격으로 고객 정보 유출", "파이낸셜뉴스", "https://www.fnnews.com/news/202505091405427249", "2025-05-09")])
+# 공식 원문(회사 공지·당국 자료) 보강 — 2026-12-17 직접 열람 확인분
+OFF = {
+    "HW-2026-046": [S("가맹점주 개인정보 유출에 대한 안내 및 사과의 말씀", "현대카드", "https://bizhub.hyundaicard.com/me/csm/sv/CSMSV1401_06.do", "2026-12-17")],
+    "HW-2026-047": [S("개인정보 유출 안내 및 사과 말씀드립니다", "NHN페이코", "https://oc.payco.com/payco/hc/notice/5631/", "2026-12-08")],
+    "HW-2026-048": [S("증권대행 홈페이지 개인(신용)정보 유출 안내(2차)", "한국예탁결제원", "https://www.ksd.or.kr/ko/about-ksd/ksd-news/notice/37329", "2026-12-09")],
+    "HW-2026-051": [S("SC제일은행 개인(신용)정보유출 안내", "SC제일은행", "https://www.standardchartered.co.kr/np/kr/cm/cm/IndexNoticeBoard2.jsp?bId=7474&DtlId=1", "2026-12-17")],
+    "HW-2026-058": [S("개인정보 유출 안내 및 사과문", "NICE정보통신", "https://www.nicevan.co.kr/about/notice?content=NORMAL&id=501", "2026-12-13")],
+    "HW-2026-059": [S("개인정보 유출(의심) 관련 안내 및 사과 말씀(홈페이지 팝업)", "글로벌금융판매", "https://www.globalfm.kr/page/home", "2026-12-11")],
+    "HW-2026-061": [S("개인정보 유출 안내", "페이소프트", "https://paysoft.co.kr/security-notice/", "2026-12-01")],
+    "HW-2026-086": [S("침해사고 발생 사실 통지", "NICE정보통신", "https://www.nicevan.co.kr/about/notice?content=NORMAL&id=522", "2026-12-16"),
+                    S("온통대전 카드정보 유출 가능성에 4개 기관 공동 대응(보도자료)", "대전광역시", "https://www.daejeon.go.kr/drh/board/boardNormalView.do?boardId=normal_0189&menuSeq=1632&ntatcSeq=1533014567", "2026-12-17")],
+    "HW-2025-009": [S("롯데카드(주)의 정보유출 관련 1.5개월 업무정지 및 50억원 과징금 부과(보도자료)", "금융위원회", "https://www.fsc.go.kr/po010102/87455", "2026-07-31"),
+                    S("해킹 대응을 위한 과기정통부-금융위 합동 브리핑", "금융위원회", "https://www.fsc.go.kr/no010103/85368", "2025-09-23")],
+    "HW-2025-010": [S("디지털 자산 입출금 서비스 긴급 점검 사유에 대해 안내드립니다(추가 안내)", "업비트", "https://upbit.com/service_center/notice?id=5800", "2025-11-27"),
+                    S("회원 여러분께 사과의 말씀 드립니다", "업비트", "https://upbit.com/service_center/notice?id=5803", "2025-11-28")],
+    "HW-2026-010": [S("금융권 침해사고 재발방지를 위해 금융보안 관리체계를 전면 강화하겠습니다(보도자료)", "금융위원회", "https://www.fsc.go.kr/po010103/87927", "2026-10-14")],
+    "HW-2026-011": [S("금융권 침해사고 재발방지를 위해 금융보안 관리체계를 전면 강화하겠습니다(보도자료)", "금융위원회", "https://www.fsc.go.kr/po010103/87927", "2026-10-14"), S("기존 개인(신용)정보 유출 관련 추가 안내", "KB국민은행", "https://otalk.kbstar.com/quics?page=C019391&bbsMode=view&articleId=146878&QSL=F", "2026-10-26")],
+    "HW-2026-012": [S("금융권 침해사고 재발방지를 위해 금융보안 관리체계를 전면 강화하겠습니다(보도자료)", "금융위원회", "https://www.fsc.go.kr/po010103/87927", "2026-10-14")],
+    "HW-2026-026": [S("개인(신용)정보 유출 고객지원 사항 안내", "대신증권", "https://money2.daishin.com/html/Notice/2026/261126/hts_d.html", "2026-11-26")],
+    "HW-2026-031": [S("고객 개인(신용)정보 유출 안내", "미래에셋증권", "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344057&categoryId=66", "2026-11-07"),
+                    S("임직원 개인정보 유출 안내", "미래에셋증권", "https://securities.miraeasset.com/bbs/board/message/view.do?messageId=2344060&categoryId=66", "2026-11-07")],
+    "HW-2026-035": [S("개인(신용)정보 유출 사실 안내", "삼성증권", "https://www.samsungpop.com/ux/kor/customer/notice/notice/noticeViewContent.do?MenuSeqNo=24906", "2026-11-23")],
+}
+for _id, _srcs in OFF.items():
+    fix(_id, add=_srcs)
 # 같은 주소 중복 출처 정리
 for _i in INC:
     _seen, _out = set(), []
