@@ -11,7 +11,7 @@
   var root = document.documentElement;
   try { var t = localStorage.getItem('hw-theme'); if (t) root.dataset.theme = t; } catch (e) {}
   $('#theme').addEventListener('click', function () {
-    var next = root.dataset.theme === 'light' ? 'dark' : 'light';
+    var next = root.dataset.theme === 'dark' ? 'light' : 'dark';
     root.dataset.theme = next; try { localStorage.setItem('hw-theme', next); } catch (e) {}
   });
 
