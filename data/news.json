@@ -1,6 +1,50 @@
 {
  "articles": [
   {
+   "id": "7fb5e887b73f",
+   "title": "해킹에 몸집 키우는 금감원 IT 조직…전문인력 확보는 숙제",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261217_0003912833",
+   "url_kind": "original",
+   "published": "2026-12-17T11:23+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C8c83d670"
+  },
+  {
+   "id": "139ad7882e3e",
+   "title": "블록체인 이니시아, 해킹으로 47억 털려…빗썸도 출금 중단",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sb3VmUGxBWEZzanR1YkYwdFZhYlRrX2xzaTU4Z3lxOHp4LTNHTzRwMTB5NndsU2hWMU4xYUFuS0VTbnh4RVpKQTVmMHRuazFERFpaUm5rMHdiVWRLaDhXQlZOeTloZw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T10:49+09:00",
+   "companies": [
+    "빗썸"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-027",
+   "cluster_id": "C12ad2641"
+  },
+  {
+   "id": "e00b97ccf72f",
+   "title": "'공주페이' 개인정보 유출 의심 정황…긴급 대응체계 운영",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261217070100063",
+   "url_kind": "original",
+   "published": "2026-12-17T10:28+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C6b1304af"
+  },
+  {
    "id": "1ec6b6a48663",
    "title": "버넘 英총리 \"AI 해킹에 몇주 내 재앙 올 수도…은행 인출도 못하는\"",
    "outlet": "뉴스1",
@@ -12462,8 +12506,41 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-17T04:30:19+09:00",
+ "updated": "2026-12-17T12:19:10+09:00",
  "clusters": [
+  {
+   "id": "C8c83d670",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "7fb5e887b73f"
+   ],
+   "first": "2026-12-17T11:23+09:00",
+   "last": "2026-12-17T11:23+09:00",
+   "head_title": "해킹에 몸집 키우는 금감원 IT 조직…전문인력 확보는 숙제"
+  },
+  {
+   "id": "C12ad2641",
+   "incident_id": "HW-2026-027",
+   "type": "신규 해킹 사고",
+   "members": [
+    "98a84531de3b",
+    "139ad7882e3e"
+   ],
+   "first": "2026-12-14T09:37+09:00",
+   "last": "2026-12-17T10:49+09:00"
+  },
+  {
+   "id": "C6b1304af",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "e00b97ccf72f"
+   ],
+   "first": "2026-12-17T10:28+09:00",
+   "last": "2026-12-17T10:28+09:00",
+   "head_title": "'공주페이' 개인정보 유출 의심 정황…긴급 대응체계 운영"
+  },
   {
    "id": "C7a4dfd6a",
    "incident_id": null,
@@ -12652,16 +12729,6 @@
    "first": "2026-12-14T11:30+09:00",
    "last": "2026-12-14T11:30+09:00",
    "head_title": "다올투자증권, 해킹 시도로 홈페이지 서비스 중단"
-  },
-  {
-   "id": "C12ad2641",
-   "incident_id": "HW-2026-027",
-   "type": "신규 해킹 사고",
-   "members": [
-    "98a84531de3b"
-   ],
-   "first": "2026-12-14T09:37+09:00",
-   "last": "2026-12-14T09:37+09:00"
   },
   {
    "id": "Cf8c0392d",
