@@ -2178,8 +2178,9 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": "HW-2026-023",
-   "cluster_id": "C15b1ca9f"
+   "incident_id": null,
+   "cluster_id": "Cd8a1ff63",
+   "manual_incident": ""
   },
   {
    "id": "b6c0cabcad52",
@@ -5406,8 +5407,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": "HW-2026-024",
-   "cluster_id": "Ce0cfeb36"
+   "incident_id": "HW-2026-057",
+   "cluster_id": "Cb17b1ed6"
   },
   {
    "id": "ba9bad60ad7f",
@@ -5574,8 +5575,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": "HW-2026-024",
-   "cluster_id": "Cbbf3f5ca"
+   "incident_id": "HW-2026-057",
+   "cluster_id": "Cd3c30b7f"
   },
   {
    "id": "6565cb6d904c",
@@ -5590,8 +5591,8 @@
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": "HW-2026-024",
-   "cluster_id": "Cbbf3f5ca"
+   "incident_id": "HW-2026-057",
+   "cluster_id": "Cd3c30b7f"
   },
   {
    "id": "874e55680491",
@@ -6103,8 +6104,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": "HW-2026-024",
-   "cluster_id": "Cbbf3f5ca"
+   "incident_id": "HW-2026-057",
+   "cluster_id": "Cd3c30b7f"
   },
   {
    "id": "165beee50b9f",
@@ -13202,14 +13203,15 @@
    "head_title": "금융지주 해킹 과징금 50억→최대 2.4조…전금법 개정안, 국회 넘을까"
   },
   {
-   "id": "C15b1ca9f",
-   "incident_id": "HW-2026-023",
+   "id": "Cd8a1ff63",
+   "incident_id": null,
    "type": "신규 해킹 사고",
    "members": [
     "2ec02ef112bf"
    ],
    "first": "2026-12-07T06:40+09:00",
-   "last": "2026-12-07T06:40+09:00"
+   "last": "2026-12-07T06:40+09:00",
+   "head_title": "해킹 협박에 한 달째 '개점휴업'…고팍스, 완전자본잠식에 '이중고'"
   },
   {
    "id": "Cc414e792",
@@ -14342,8 +14344,8 @@
    "last": "2026-10-29T16:00+09:00"
   },
   {
-   "id": "Cbbf3f5ca",
-   "incident_id": "HW-2026-024",
+   "id": "Cd3c30b7f",
+   "incident_id": "HW-2026-057",
    "type": "신규 해킹 사고",
    "members": [
     "3830edd41047",
@@ -14365,8 +14367,8 @@
    "head_title": "대부업체·제약사·병원 줄줄이 해킹…해커 국내 활동 가능성"
   },
   {
-   "id": "Ce0cfeb36",
-   "incident_id": "HW-2026-024",
+   "id": "Cb17b1ed6",
+   "incident_id": "HW-2026-057",
    "type": "금융당국 조사",
    "members": [
     "3afc021fe67a"

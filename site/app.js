@@ -215,13 +215,13 @@
       var m = D.monthly, lab = function (x) { return x.month.replace('-', '.'); }, tick = function (x) { return x.month.slice(5) === '01' ? x.month.slice(2, 4) + '.01' : x.month.slice(5); };
       return '<div class="grid2">' +
         box('월별 해킹 사고', '공개 월 기준 · 건', vbars(m.map(function (x) { return { label: lab(x), tick: tick(x), value: x.incidents }; }), { label: '월별 사고 건수', fmt: function (v) { return v + '건'; } })) +
-        box('월별 개인정보 유출 인원', '공개 월 기준 · 인원이 공개된 사고만 · 명', vbars(m.map(function (x) { return { label: lab(x), tick: tick(x), value: x.people }; }), { label: '월별 유출 인원', fmt: function (v) { return num(v) + '명'; } })) +
+        box('월별 개인정보 유출 인원', '공개 월 기준 · 회사·당국 발표나 복수 보도로 확인된 인원만 · 명', vbars(m.map(function (x) { return { label: lab(x), tick: tick(x), value: x.people }; }), { label: '월별 유출 인원', fmt: function (v) { return num(v) + '명'; } })) +
         box('업권별 사고 건수', '건', hbars(D.sectors.slice().sort(function (a, b) { return b.n - a.n; }).map(function (s) { return { label: s.sector, value: s.n }; }), function (v) { return v + '건'; })) +
         breachBox() +
         '</div>';
     },
     rank: function () {
-      var r = D.rankings, lab = function (x) { return { label: x.company, value: x.value, id: x.id }; };
+      var r = D.rankings, lab = function (x) { return { label: x.company + (x.weak ? ' (보도 1곳·확인 중)' : ''), value: x.value, id: x.id }; };
       return '<div class="grid2">' +
         box('개인정보 유출 인원 순위', '명 · 사고별', hbars(r.people.map(lab), function (v) { return num(v) + '명'; }, true)) +
         box('유출 정보 건수 순위', '건 · 인원과 별도 집계', hbars(r.records.map(lab), function (v) { return num(v) + '건'; }, true)) +

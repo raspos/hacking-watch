@@ -1,6 +1,76 @@
 {
  "items": [
   {
+   "key": "new|고팍스|2026-50",
+   "kind": "신규 사고 후보",
+   "company": "고팍스",
+   "status": "rejected",
+   "created": "2026-12-17T16:15+09:00",
+   "articles": [
+    {
+     "id": "2ec02ef112bf",
+     "title": "해킹 협박에 한 달째 '개점휴업'…고팍스, 완전자본잠식에 '이중고'",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9faXo1NWFUNzJDVGtvYXIydnZJcGZacHhxQVZ0bGotR21RUXFDelVKejlaTm5Gdk1tMUdFMWJaOURRei0wNU1BQk45RmNJaXZhc0RUeHJEUFd4NUN1NDU0NkhDT05KUQ?oc=5",
+     "published": "2026-12-07T06:40+09:00"
+    }
+   ]
+  },
+  {
+   "key": "chg|HW-2026-047|6060000",
+   "kind": "피해 규모 변경 후보",
+   "company": "NHN페이코",
+   "incident_id": "HW-2026-047",
+   "current": 5700000,
+   "reported": 6060000,
+   "status": "rejected",
+   "created": "2026-12-17T16:15+09:00",
+   "articles": [
+    {
+     "id": "fb3da9b7a30c",
+     "title": "'606만명 개인정보 유출' NHN페이코 해킹 사건, 서울청이 수사(종합2보)",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900976",
+     "published": "2026-12-08T20:16+09:00"
+    },
+    {
+     "id": "f2ba791f7a3c",
+     "title": "NHN페이코 해킹에 606만명 정보 유출",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkcTJTUDM1bjBGMWRHaTdqMUs1OXRTbTlHaWtxc3JfR3c2Q25iNGt5V3dPQVRWZG1HR25JZHoyQ3VURjd1R2JQUkRvQQ?oc=5",
+     "published": "2026-12-08T15:39+09:00"
+    },
+    {
+     "id": "1d1103af86fd",
+     "title": "금감원, '606만 명 개인정보 유출' NHN페이코 현장점검 착수",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YU1p5Qm1kNDRFTXhON0VrenFjb3Mzc3RGRWJjcnFjMEhqX0xvbHd1NWUxSUlvM09sRVJpd3RNdkIwUnFMaFYzTEI4d2x5U01KV3pGSnBlc2VTb01mMHB1LVV3?oc=5",
+     "published": "2026-12-08T15:16+09:00"
+    },
+    {
+     "id": "62b8515e4a8d",
+     "title": "간편결제 NHN페이코 606만명 개인정보 유출…금감원, 현장점검",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YU1p5Qm1kNDRFTXhON0VrenFjb3Mzc3RGRWJjcnFjMEhqX0xvbHd1NWUxSUlvM09sRVJpd3RNdkIwUnFMaFYzTEI4d2x5U01KV3pGSnBlc2VTb01mMHB1LVV3?oc=5",
+     "published": "2026-12-08T15:16+09:00"
+    },
+    {
+     "id": "dbc21d6251d9",
+     "title": "NHN페이코도 해킹으로 개인정보 유출…개인·가맹점 606만명 피해",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261208_0003900344",
+     "published": "2026-12-08T14:27+09:00"
+    },
+    {
+     "id": "2b3658ee9c65",
+     "title": "NHN페이코, 606만명 주민번호·계좌번호 등 유출…\"결제정보는 제외\"",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yVUxSTDh6X2M4ODhndWFGSXhrWWQybG5DS1ctZk5mbnNNQXpYeC1QX21mTzR2UjlpYmcwUVFWMW0yMkRPZE5DVVRxRk9QS3BDY0N3dDM4dll2MDFOc2p5TkhWbGFiLTdh?oc=5",
+     "published": "2026-12-08T14:04+09:00"
+    }
+   ]
+  },
+  {
    "key": "new|다올투자증권|2026-51",
    "kind": "신규 사고 후보",
    "company": "다올투자증권",

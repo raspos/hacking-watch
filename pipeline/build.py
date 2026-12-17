@@ -92,7 +92,8 @@ def monthly(incs):
         if not m:
             continue
         by[m]["incidents"] += 1
-        by[m]["people"] += cur(i, "people") or 0
+        if i["verification"] in ("공식 확인", "복수 출처 확인"):  # 연간 합계와 같은 기준
+            by[m]["people"] += cur(i, "people") or 0
         by[m]["records"] += cur(i, "records") or 0
     if not by:
         return []
@@ -111,7 +112,8 @@ def rankings(incs):
     def top(key, n=15):
         rows = [i for i in incs if cur(i, key) is not None and cur(i, key) > 0]
         rows.sort(key=lambda i: -cur(i, key))
-        return [{"id": i["id"], "company": i["company"], "sector": i["sector"], "value": cur(i, key)} for i in rows[:n]]
+        return [{"id": i["id"], "company": i["company"], "sector": i["sector"], "value": cur(i, key),
+                 "weak": i["verification"] not in ("공식 확인", "복수 출처 확인")} for i in rows[:n]]
     cnt = Counter(i["company"] for i in incs)
     return {
         "people": top("people"), "records": top("records"), "money": top("money_krw"), "downtime": top("downtime_hours"),
