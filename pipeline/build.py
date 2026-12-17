@@ -229,7 +229,7 @@ def rss(incs, news_items):
                      f"<description>{html.escape(i.get('summary') or '')}</description></item>")
     now = now_kst().strftime("%a, %d %b %Y %H:%M:%S +0900")
     return ("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\"><channel><title>Hacking워치 — 사고 업데이트</title>"
-            f"<link>{BASE}</link><description>대한민국 해킹·정보유출 사고 현황판 (databrew)</description><language>ko</language>"
+            f"<link>{BASE}</link><description>대한민국 금융권 해킹·정보유출 사고 현황판 (databrew)</description><language>ko</language>"
             f"<lastBuildDate>{now}</lastBuildDate>" + "".join(items) + "</channel></rss>\n")
 
 

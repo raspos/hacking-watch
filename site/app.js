@@ -312,7 +312,7 @@
   window.addEventListener('hashchange', route);
 
   $('#share').addEventListener('click', function () {
-    var data = { title: 'Hacking워치', text: '대한민국 해킹·정보유출 사고 현황판', url: location.href };
+    var data = { title: 'Hacking워치', text: '대한민국 금융권 해킹·정보유출 사고 현황판', url: location.href };
     if (navigator.share) navigator.share(data).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(function () { $('#share').textContent = '주소 복사됨'; });
   });
 

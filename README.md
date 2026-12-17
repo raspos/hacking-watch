@@ -1,6 +1,6 @@
 # Hacking워치
 
-databrew WATCH 시리즈 — 대한민국 해킹·정보유출 사고 현황판. https://hacking.databrew.co.kr
+databrew WATCH 시리즈 — 대한민국 금융권 해킹·정보유출 사고 현황판. https://hacking.databrew.co.kr
 
 ## 구조
 - `data/incidents.json` — 사고 DB(원본). 사고별 ID·날짜·피해(인원/건수/금액/중단시간, 변경 이력 보존)·공격 유형·당국 조치·출처·검증 상태. 공식 집계(`official_tallies`), 회사명 미공개 사고(`unnamed`)도 여기.
