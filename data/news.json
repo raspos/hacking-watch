@@ -1,6 +1,48 @@
 {
  "articles": [
   {
+   "id": "24ca9353d7ff",
+   "title": "저축은행중앙회 광고심의시스템도 해킹 피해…개인정보 유출",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261218_0003915677",
+   "url_kind": "original",
+   "published": "2026-12-18T19:28+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C97bcb5d3"
+  },
+  {
+   "id": "986f7a188790",
+   "title": "계좌번호에 비밀번호 네자리까지…상상인플러스저축은행 고객정보 유출",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KZ19XTDBiZjJ3VzdyTHYySWRpeTFGamxvTHFvTlkxd2xhWUNJeHJIZHo5LUtGenI0WEpycEEteGUtc0RnWTY4bnVTa1VGNHU1Mmc2X2R3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-18T19:07+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C6b969137"
+  },
+  {
+   "id": "3ea7127acd6b",
+   "title": "저축은행중앙회 광고심의시스템도 해킹…유출 규모 조사 중",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mZzNhUkJZS3l1ZzBISjV1U1BUWjBEYkphVVJTd0lEbWtyb2MyNTRzcmozUWt2R3BDZG1FSlMzSE5zT0tTcVZhNDljbTlxRkVEek1VWlQtTVZfUFFMNFdoZmFB?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-18T18:49+09:00",
+   "companies": [],
+   "type": "금융당국 조사",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C97bcb5d3"
+  },
+  {
    "id": "91420736b901",
    "title": "우리금융, 포용금융·정보보호 강화…은행은 '영업추진그룹' 꾸렸다",
    "outlet": "뉴스1",
@@ -513,8 +555,8 @@
    ],
    "feed": "google_news",
    "incident_id": "HW-2026-051",
-   "dup_of": "7fe7d728dc0e",
-   "cluster_id": "C9e01ce34"
+   "cluster_id": "C9e01ce34",
+   "dup_of": "7fe7d728dc0e"
   },
   {
    "id": "f4d83bd4d42b",
@@ -13526,8 +13568,32 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-18T18:43:49+09:00",
+ "updated": "2026-12-19T04:00:30+09:00",
  "clusters": [
+  {
+   "id": "C97bcb5d3",
+   "incident_id": null,
+   "type": "금융당국 조사",
+   "members": [
+    "3ea7127acd6b",
+    "24ca9353d7ff"
+   ],
+   "first": "2026-12-18T18:49+09:00",
+   "last": "2026-12-18T19:28+09:00",
+   "head_title": "저축은행중앙회 광고심의시스템도 해킹…유출 규모 조사 중"
+  },
+  {
+   "id": "C6b969137",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "0a80054e9bfb",
+    "986f7a188790"
+   ],
+   "first": "2026-12-18T14:38+09:00",
+   "last": "2026-12-18T19:07+09:00",
+   "head_title": "상상인플러스저축은행, 해킹 피해…계좌·비밀번호 등 개인정보 유출"
+  },
   {
    "id": "C7670cea5",
    "incident_id": null,
@@ -13594,17 +13660,6 @@
    "first": "2026-12-18T15:15+09:00",
    "last": "2026-12-18T15:15+09:00",
    "head_title": "상상인플러스저축은행도 해킹…통장 비밀번호까지 유출"
-  },
-  {
-   "id": "C6b969137",
-   "incident_id": null,
-   "type": "보안 정책",
-   "members": [
-    "0a80054e9bfb"
-   ],
-   "first": "2026-12-18T14:38+09:00",
-   "last": "2026-12-18T14:38+09:00",
-   "head_title": "상상인플러스저축은행, 해킹 피해…계좌·비밀번호 등 개인정보 유출"
   },
   {
    "id": "C5b147fb3",
