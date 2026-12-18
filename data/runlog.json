@@ -1,6 +1,26 @@
 {
  "runs": [
   {
+   "started": "2026-12-18T18:41:14+09:00",
+   "finished": "2026-12-18T18:43:49+09:00",
+   "mode": "regular",
+   "queries": 114,
+   "fetched": 250,
+   "added": 12,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:개인정보 유출 site:newsis.com when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:랜섬웨어 OR 침해사고 site:newsis.com when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-18T11:23:27+09:00",
    "finished": "2026-12-18T11:26:07+09:00",
    "mode": "regular",

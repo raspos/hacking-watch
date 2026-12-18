@@ -1,6 +1,146 @@
 {
  "articles": [
   {
+   "id": "91420736b901",
+   "title": "우리금융, 포용금융·정보보호 강화…은행은 '영업추진그룹' 꾸렸다",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGXzJ0dEtVbHZxc1k0eUZaMGRTdU5peWZRckFXaEp1NFY4SG5ack5Mb3BQUEYzWEVoaHFreEtpbXNheVZHWnBtS1RiNFF0cmNGUXg0RDlJalU3T3V4TXVSQUpn?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-18T18:24+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C7670cea5"
+  },
+  {
+   "id": "31c898384c02",
+   "title": "우리금융, 정보보호센터 신설…포용금융·AI 전환 강화",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261218159400002",
+   "url_kind": "original",
+   "published": "2026-12-18T18:02+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C85c62ffc"
+  },
+  {
+   "id": "bc24b5b4aa8d",
+   "title": "포스코이앤씨 '더샵' 홈페이지 개인정보 유출…\"해킹 의심\"",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261218_0003915592",
+   "url_kind": "original",
+   "published": "2026-12-18T17:30+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C139defed"
+  },
+  {
+   "id": "970675eaf994",
+   "title": "\"AI 장착 사이버공격에 美기업들 보험금 청구 사상 최대\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261218153200009",
+   "url_kind": "original",
+   "published": "2026-12-18T17:24+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C0bab40ce"
+  },
+  {
+   "id": "349ab3277a0b",
+   "title": "'북중러 배후' AI 사이버 공격에 美대형은행들 살얼음판",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIa080MXJkRkhYb2RtZHVpeTZXZHBvbEIxbURaaGJ1ZG43cW9oVHJsZ2ZMbHZVZWdUN1UwS3hCbVdkRkY5T2VTNlAwb0prLU1vVm56YjQ5SHhES2vSAWBBVV95cUxPSVljMEZtSTVhdUJzVF9HcWpkTDZUeERIZEE2dGdDbzR3eVh6Smx4RlVMWExzcjVzNVVvVENGejhlaUNiS0R2OV9hZkNCdDk3VGotQW84NXRyWVE1ZlR1N3k?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-18T15:24+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C86ccdddf"
+  },
+  {
+   "id": "35c2570cc28d",
+   "title": "상상인플러스저축은행도 해킹…통장 비밀번호까지 유출",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261218119000002",
+   "url_kind": "original",
+   "published": "2026-12-18T15:15+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cda17012d"
+  },
+  {
+   "id": "fa9eaacb480e",
+   "title": "상상인플러스저축은행 또 해킹…통장 비밀번호까지 유출",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZX3VmVHI0b0RiU25iVk9aSkxtczJRTnBnV3h4eXNfRHNwSV9sRXI1RVh6SC1yeEI4LVdyUjN5TTFGV2tkd0VVa2NuVDcwaDJXSVRaVzIxSkF5RWfSAWBBVV95cUxPZDdsQWhUVVBtakVERVpLZEwtdE5ybEZZTE1GY0V2ZDVVVEZ6djR0cHNKMVdoZFlKQUxYaFNYXzRaQWtTeWNRLTRhanBQdjB6LXpIdktfdUtTYkdZejdBQ3U?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-18T15:15+09:00",
+   "companies": [],
+   "type": "추가 피해 발생",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cda17012d"
+  },
+  {
+   "id": "0a80054e9bfb",
+   "title": "상상인플러스저축은행, 해킹 피해…계좌·비밀번호 등 개인정보 유출",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261218_0003915140",
+   "url_kind": "original",
+   "published": "2026-12-18T14:38+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C6b969137"
+  },
+  {
+   "id": "82d38b877200",
+   "title": "상상인플러스저축은행서 또 개인정보 유출…통장 비번까지 털렸다",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKaVFleGk5aHdoUXQ2TFRMc2V5YlVDb09pbWdFUTFaMmtVRVVsbVpwOFNuYzNQODdjRlhVdXZUQXpmdXJuQUpqU3I2ZThqQzRQamtDSU02MnBzUFVrelFjWEFn?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-18T13:55+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C5b147fb3"
+  },
+  {
+   "id": "7b9ff4e3fbf2",
+   "title": "금융·통신사 해킹하면 최대 징역 20년…해킹 처벌 대폭 강화",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuNEROV0JWV2Q2SGhWbEVFUHRzLWJzbElPSmxKdTU4VTJhM2x3bDZfMFdsQmdVMm9tOXVaU1ltazNSWXlWOGd6LXhYR183cFFnOEZNWEhibGRKdVhEV0J3akx5Z20tdw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-18T11:50+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C5266adcb"
+  },
+  {
    "id": "7c7d5f0972b5",
    "title": "금감원 \"금융권 해킹 일상화…예방 넘어 신속한 복구 중요\"",
    "outlet": "연합뉴스",
@@ -352,6 +492,29 @@
    "feed": "publisher_rss",
    "incident_id": "HW-2025-014",
    "cluster_id": "Cea6e02a6"
+  },
+  {
+   "id": "04c6e861d83a",
+   "title": "SC제일은행 고객 236명 계좌번호 등 유출",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hdkNneFNEVGRfT2tUbjZRWFpjNTVkZWJ4VFhPUTB0MFlxYVhrZ05hWEc4LU9RMUxzNHBZRE5lV2tyTzBmaXBDNjZ0a1Zxb2NYTGx2YjhNdUZqNjDSAWBBVV95cUxNWHdWejNieU54Wm9ZakhaRjFaOU1RUm9jNU5wTEVlOUJRSml5OXlSeEJ3RVI4M1ZoSGhuSHJxbU9HMUFtRldWZnVwbFJZNURkdF9fNVhpNi1waE0xaVhxQnU?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T15:16+09:00",
+   "companies": [
+    "SC제일은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 236,
+     "unit": "명",
+     "text": "236명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-051",
+   "dup_of": "7fe7d728dc0e",
+   "cluster_id": "C9e01ce34"
   },
   {
    "id": "f4d83bd4d42b",
@@ -878,6 +1041,20 @@
    "feed": "publisher_rss",
    "incident_id": null,
    "cluster_id": "C6b1304af"
+  },
+  {
+   "id": "eee1ded2bb96",
+   "title": "고객 탈세 제보하며 개인정보 넘긴 보험설계사 벌금형 집행유예",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNQ2RoMWxZdFppVzVaTHliRy1CQ1Z1aW5reGpPS3VUU2hteWdYWG90QUVwOVQxSWJnQ0dQelA4cHVfcTlGOHo0WTd5akVXTHJxOFREbUFnNnduRk3SAWBBVV95cUxPWFl2dUpwZkYzSnJMeG1JZGdWV1FMV2RMWVg3Nmw4UmswUGNLaU1BNjk0OWVuZVBTYVdXZm9rZkMtdTJGdGpoTVVXZHZIMzdPLW9sUEY2VVZnZEV4aEtxR3U?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T09:34+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C344bb619"
   },
   {
    "id": "1ec6b6a48663",
@@ -13349,8 +13526,108 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-18T11:26:07+09:00",
+ "updated": "2026-12-18T18:43:49+09:00",
  "clusters": [
+  {
+   "id": "C7670cea5",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "91420736b901"
+   ],
+   "first": "2026-12-18T18:24+09:00",
+   "last": "2026-12-18T18:24+09:00",
+   "head_title": "우리금융, 포용금융·정보보호 강화…은행은 '영업추진그룹' 꾸렸다"
+  },
+  {
+   "id": "C85c62ffc",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "31c898384c02"
+   ],
+   "first": "2026-12-18T18:02+09:00",
+   "last": "2026-12-18T18:02+09:00",
+   "head_title": "우리금융, 정보보호센터 신설…포용금융·AI 전환 강화"
+  },
+  {
+   "id": "C139defed",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "bc24b5b4aa8d"
+   ],
+   "first": "2026-12-18T17:30+09:00",
+   "last": "2026-12-18T17:30+09:00",
+   "head_title": "포스코이앤씨 '더샵' 홈페이지 개인정보 유출…\"해킹 의심\""
+  },
+  {
+   "id": "C0bab40ce",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "970675eaf994"
+   ],
+   "first": "2026-12-18T17:24+09:00",
+   "last": "2026-12-18T17:24+09:00",
+   "head_title": "\"AI 장착 사이버공격에 美기업들 보험금 청구 사상 최대\""
+  },
+  {
+   "id": "C86ccdddf",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "349ab3277a0b"
+   ],
+   "first": "2026-12-18T15:24+09:00",
+   "last": "2026-12-18T15:24+09:00",
+   "head_title": "'북중러 배후' AI 사이버 공격에 美대형은행들 살얼음판"
+  },
+  {
+   "id": "Cda17012d",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "35c2570cc28d",
+    "fa9eaacb480e"
+   ],
+   "first": "2026-12-18T15:15+09:00",
+   "last": "2026-12-18T15:15+09:00",
+   "head_title": "상상인플러스저축은행도 해킹…통장 비밀번호까지 유출"
+  },
+  {
+   "id": "C6b969137",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "0a80054e9bfb"
+   ],
+   "first": "2026-12-18T14:38+09:00",
+   "last": "2026-12-18T14:38+09:00",
+   "head_title": "상상인플러스저축은행, 해킹 피해…계좌·비밀번호 등 개인정보 유출"
+  },
+  {
+   "id": "C5b147fb3",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "82d38b877200"
+   ],
+   "first": "2026-12-18T13:55+09:00",
+   "last": "2026-12-18T13:55+09:00",
+   "head_title": "상상인플러스저축은행서 또 개인정보 유출…통장 비번까지 털렸다"
+  },
+  {
+   "id": "C5266adcb",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "7b9ff4e3fbf2"
+   ],
+   "first": "2026-12-18T11:50+09:00",
+   "last": "2026-12-18T11:50+09:00",
+   "head_title": "금융·통신사 해킹하면 최대 징역 20년…해킹 처벌 대폭 강화"
+  },
   {
    "id": "Cf2a4a0f3",
    "incident_id": null,
@@ -13556,6 +13833,17 @@
    ],
    "first": "2026-12-14T09:37+09:00",
    "last": "2026-12-17T10:49+09:00"
+  },
+  {
+   "id": "C344bb619",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "eee1ded2bb96"
+   ],
+   "first": "2026-12-17T09:34+09:00",
+   "last": "2026-12-17T09:34+09:00",
+   "head_title": "고객 탈세 제보하며 개인정보 넘긴 보험설계사 벌금형 집행유예"
   },
   {
    "id": "C7a4dfd6a",
