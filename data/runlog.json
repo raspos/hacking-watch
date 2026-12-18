@@ -1,6 +1,31 @@
 {
  "runs": [
   {
+   "started": "2026-12-18T11:23:27+09:00",
+   "finished": "2026-12-18T11:26:07+09:00",
+   "mode": "regular",
+   "queries": 114,
+   "fetched": 244,
+   "added": 7,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:KB국민은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:한국은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:한화생명 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-18T00:51:19+09:00",
    "finished": "2026-12-18T00:53:50+09:00",
    "mode": "regular",

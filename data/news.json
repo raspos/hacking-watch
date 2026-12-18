@@ -1,6 +1,78 @@
 {
  "articles": [
   {
+   "id": "7c7d5f0972b5",
+   "title": "금감원 \"금융권 해킹 일상화…예방 넘어 신속한 복구 중요\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261218063600002",
+   "url_kind": "original",
+   "published": "2026-12-18T11:00+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cf2a4a0f3"
+  },
+  {
+   "id": "0a7b577ed171",
+   "title": "한국은행 팀·부장들 \"밀실 이전 당장 멈춰야…독립성 침해 시도하지 말라\"",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261218_0003914583",
+   "url_kind": "original",
+   "published": "2026-12-18T10:13+09:00",
+   "companies": [
+    "한국은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-078",
+   "cluster_id": "C01e78ca0"
+  },
+  {
+   "id": "759ff8b09dc8",
+   "title": "4대 은행 모두 해킹에 뚫렸다…금융위, 5대 금융지주·은행 소집",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261218_0003914265",
+   "url_kind": "original",
+   "published": "2026-12-18T08:18+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C51d3fc3e"
+  },
+  {
+   "id": "bb1a03b0abf6",
+   "title": "금융권 해킹發 블랙 옥토버는 시작일 뿐…\"AI 해킹 시대 기본 보안부터 지켜야\"",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GemtMY0dnXzJpYWJuNzljYmpYSzhnZ01fWlJwQnVUSVc0T0ZxTDJIRkJFeWhneTloS01ucjZDTFVxWFJabnA2cmh3Zno5V1RESmpmSElrd2RIUjJLLTZuR9IBeEFVX3lxTE9BdU02a3ZCV2pJNUZrRVZvdHVRR3JjNFJ3Z05IZ0dqQi0zRXBfVVVVVmtDR29jY1JlMm9saGpzYm10QnJrTm9MU2w1RmdjaEZRSzlvODE2QVJXb21EalN6UkliNWdwNnFXRm5RUlBRdjE4S3RnUGFISQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-18T06:00+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C8f1dd440"
+  },
+  {
+   "id": "ff41f6b24990",
+   "title": "금융위, '잇단 해킹'에 5대 금융지주·은행 소집",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UNE5lYmItZ012OXZkTEJ3cUFzbUVjVExxQWFDUEJSMlFuNTNTUUloSnpfRVlsTW1ZQ21OVkhwUm9BRldkZHo0bjlpMWpMemt1LVo2TGF4QXRIbjjSAWBBVV95cUxOR2VIWjlGMHd5YzRzRk00NzcwRFNyWk5POE82M2FqUFVFamhXWUcwT0h3eUxwdkt5Q1B3Q3dXcVpHWUxxZ0t3aTVibjVZVGdRZFB3dnEzbG5aRGM2cEZNYWU?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T21:10+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C799affa6"
+  },
+  {
    "id": "6af27a931247",
    "title": "우리은행마저 해킹…금융위, 5대 금융 소집해 보안대책 점검",
    "outlet": "뉴스1",
@@ -73,6 +145,22 @@
    "feed": "google_news",
    "incident_id": null,
    "cluster_id": "C6b1304af"
+  },
+  {
+   "id": "c80cb1cd2af4",
+   "title": "SC제일은행도 해킹에 개인정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BZ0V4dGp5MEJCMmN6OE12YlRIazdhRVktbVJZSDZRYTRJZFJ6di0tcmFYVGJWbTFpR1JNODRJOUlOU0ItWndkNFZBMA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T16:17+09:00",
+   "companies": [
+    "SC제일은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-051",
+   "cluster_id": "C9e01ce34"
   },
   {
    "id": "ecbb5f984e2c",
@@ -190,8 +278,8 @@
    "figures": [],
    "feed": "google_news",
    "incident_id": "HW-2026-050",
-   "dup_of": "05c291222032",
-   "cluster_id": "C7b38706b"
+   "cluster_id": "C7b38706b",
+   "dup_of": "05c291222032"
   },
   {
    "id": "acb49e165b19",
@@ -213,8 +301,8 @@
    ],
    "feed": "google_news",
    "incident_id": "HW-2026-050",
-   "dup_of": "57c892d20283",
-   "cluster_id": "C22d57fe1"
+   "cluster_id": "C22d57fe1",
+   "dup_of": "57c892d20283"
   },
   {
    "id": "a5f8f9c49c06",
@@ -231,6 +319,23 @@
    "feed": "publisher_rss",
    "incident_id": null,
    "cluster_id": "C44613652"
+  },
+  {
+   "id": "5cdfa34a6f16",
+   "title": "우리은행·SC제일은행 개인정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QV3dVaHhEUl90TnRGWDlGcGRWdGtMUHgxYkJzeGsxdzBJbW9PalBFUFhBbDJHNkhFNnVpT0FtMjJsMldYN1gwNVNwNDZiRkwteUNoNnlJQi1wNFHSAWBBVV95cUxPTlRKMlQ5V053NUtpeHo0TUQ1Rlp1QVMwT2NNeDFTakNGUHFfdDZEdkVfaUZremFkSG15blBHNC02d2ZTZkF4Yi0wTUtXcXhBbUh2N0NENktpUDVEdk9vaW4?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T15:31+09:00",
+   "companies": [
+    "SC제일은행",
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
   },
   {
    "id": "9742aabebd84",
@@ -301,8 +406,8 @@
    ],
    "feed": "google_news",
    "incident_id": "HW-2026-050",
-   "dup_of": "6c6e92663dfc",
-   "cluster_id": "C9e01ce34"
+   "cluster_id": "C9e01ce34",
+   "dup_of": "6c6e92663dfc"
   },
   {
    "id": "05c291222032",
@@ -437,8 +542,8 @@
    "figures": [],
    "feed": "google_news",
    "incident_id": "HW-2026-050",
-   "dup_of": "2ff540ff6ad5",
-   "cluster_id": "C22d57fe1"
+   "cluster_id": "C22d57fe1",
+   "dup_of": "2ff540ff6ad5"
   },
   {
    "id": "6c6e92663dfc",
@@ -496,8 +601,8 @@
    ],
    "feed": "publisher_rss",
    "incident_id": "HW-2026-051",
-   "dup_of": "24fca5e055ff",
-   "cluster_id": "C9e01ce34"
+   "cluster_id": "C9e01ce34",
+   "dup_of": "24fca5e055ff"
   },
   {
    "id": "0803f7927adc",
@@ -683,8 +788,8 @@
    ],
    "feed": "google_news",
    "incident_id": "HW-2026-050",
-   "dup_of": "cf35207dfc97",
-   "cluster_id": "C22d57fe1"
+   "cluster_id": "C22d57fe1",
+   "dup_of": "cf35207dfc97"
   },
   {
    "id": "9c5d59875387",
@@ -13244,8 +13349,63 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-18T00:53:50+09:00",
+ "updated": "2026-12-18T11:26:07+09:00",
  "clusters": [
+  {
+   "id": "Cf2a4a0f3",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "7c7d5f0972b5"
+   ],
+   "first": "2026-12-18T11:00+09:00",
+   "last": "2026-12-18T11:00+09:00",
+   "head_title": "금감원 \"금융권 해킹 일상화…예방 넘어 신속한 복구 중요\""
+  },
+  {
+   "id": "C01e78ca0",
+   "incident_id": "HW-2026-078",
+   "type": "신규 해킹 사고",
+   "members": [
+    "0a7b577ed171"
+   ],
+   "first": "2026-12-18T10:13+09:00",
+   "last": "2026-12-18T10:13+09:00"
+  },
+  {
+   "id": "C51d3fc3e",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "759ff8b09dc8"
+   ],
+   "first": "2026-12-18T08:18+09:00",
+   "last": "2026-12-18T08:18+09:00",
+   "head_title": "4대 은행 모두 해킹에 뚫렸다…금융위, 5대 금융지주·은행 소집"
+  },
+  {
+   "id": "C8f1dd440",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "bb1a03b0abf6"
+   ],
+   "first": "2026-12-18T06:00+09:00",
+   "last": "2026-12-18T06:00+09:00",
+   "head_title": "금융권 해킹發 블랙 옥토버는 시작일 뿐…\"AI 해킹 시대 기본 보안부터 지켜야\""
+  },
+  {
+   "id": "C799affa6",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "60ac9db2ffe4",
+    "ff41f6b24990"
+   ],
+   "first": "2026-12-17T18:31+09:00",
+   "last": "2026-12-17T21:10+09:00",
+   "head_title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다"
+  },
   {
    "id": "C18a4baf3",
    "incident_id": "HW-2026-050",
@@ -13255,17 +13415,6 @@
    ],
    "first": "2026-12-17T19:56+09:00",
    "last": "2026-12-17T19:56+09:00"
-  },
-  {
-   "id": "C799affa6",
-   "incident_id": null,
-   "type": "보안 정책",
-   "members": [
-    "60ac9db2ffe4"
-   ],
-   "first": "2026-12-17T18:31+09:00",
-   "last": "2026-12-17T18:31+09:00",
-   "head_title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다"
   },
   {
    "id": "C7b38706b",
@@ -13279,6 +13428,7 @@
     "0dae885fdb51",
     "401dce9e83ce",
     "f4d83bd4d42b",
+    "5cdfa34a6f16",
     "4a891508fd95"
    ],
    "first": "2026-12-17T14:27+09:00",
@@ -13307,6 +13457,21 @@
    "first": "2026-12-17T10:28+09:00",
    "last": "2026-12-17T16:33+09:00",
    "head_title": "'공주페이' 개인정보 유출 의심 정황…긴급 대응체계 운영"
+  },
+  {
+   "id": "C9e01ce34",
+   "incident_id": "HW-2026-051",
+   "type": "신규 해킹 사고",
+   "members": [
+    "7fe7d728dc0e",
+    "ca268a446bc1",
+    "24fca5e055ff",
+    "0803f7927adc",
+    "6c6e92663dfc",
+    "c80cb1cd2af4"
+   ],
+   "first": "2026-12-17T13:11+09:00",
+   "last": "2026-12-17T16:17+09:00"
   },
   {
    "id": "C5e69b175",
@@ -13358,20 +13523,6 @@
    ],
    "first": "2026-12-17T15:29+09:00",
    "last": "2026-12-17T15:29+09:00"
-  },
-  {
-   "id": "C9e01ce34",
-   "incident_id": "HW-2026-051",
-   "type": "신규 해킹 사고",
-   "members": [
-    "7fe7d728dc0e",
-    "ca268a446bc1",
-    "24fca5e055ff",
-    "0803f7927adc",
-    "6c6e92663dfc"
-   ],
-   "first": "2026-12-17T13:11+09:00",
-   "last": "2026-12-17T13:46+09:00"
   },
   {
    "id": "C9fce3c47",
