@@ -1,6 +1,166 @@
 {
  "runs": [
   {
+   "started": "2026-12-20T03:28:58+09:00",
+   "finished": "2026-12-20T03:45:07+09:00",
+   "mode": "regular",
+   "queries": 117,
+   "fetched": 3,
+   "added": 0,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:해킹 site:yna.co.kr when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:개인정보 유출 site:yna.co.kr when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:랜섬웨어 OR 침해사고 site:yna.co.kr when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:금융보안 site:yna.co.kr when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:해킹 site:newsis.com when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:개인정보 유출 site:newsis.com when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:랜섬웨어 OR 침해사고 site:newsis.com when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:금융보안 site:newsis.com when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:해킹 site:news1.kr when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:개인정보 유출 site:news1.kr when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:랜섬웨어 OR 침해사고 site:news1.kr when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:금융보안 site:news1.kr when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:해킹 site:joongang.co.kr when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:개인정보 유출 site:joongang.co.kr when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:랜섬웨어 OR 침해사고 site:joongang.co.kr when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:금융보안 site:joongang.co.kr when:3d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:AIG손해보험 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:BNK부산은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:BNP파리바카디프생명 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:DB저축은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:HWS보험중개 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:KB국민은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:KB라이프 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:KB캐피탈 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:KDB산업은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:KIS정보통신 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:KT알파 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:NHN KCP 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:NHN페이코 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    },
+    {
+     "level": "error",
+     "where": "google:NH투자증권 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 503: 'Service Unavailable'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-19T18:18:03+09:00",
    "finished": "2026-12-19T18:20:39+09:00",
    "mode": "regular",
