@@ -7,12 +7,14 @@
    "url": "https://www.newsis.com/view/NISX20261218_0003915677",
    "url_kind": "original",
    "published": "2026-12-18T19:28+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "저축은행중앙회"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C97bcb5d3"
+   "incident_id": "HW-2026-101",
+   "cluster_id": "C83e0f42f"
   },
   {
    "id": "986f7a188790",
@@ -21,12 +23,14 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KZ19XTDBiZjJ3VzdyTHYySWRpeTFGamxvTHFvTlkxd2xhWUNJeHJIZHo5LUtGenI0WEpycEEteGUtc0RnWTY4bnVTa1VGNHU1Mmc2X2R3?oc=5",
    "url_kind": "google_redirect",
    "published": "2026-12-18T19:07+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "상상인플러스저축은행"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C6b969137"
+   "incident_id": "HW-2026-100",
+   "cluster_id": "C6e836506"
   },
   {
    "id": "3ea7127acd6b",
@@ -35,12 +39,14 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mZzNhUkJZS3l1ZzBISjV1U1BUWjBEYkphVVJTd0lEbWtyb2MyNTRzcmozUWt2R3BDZG1FSlMzSE5zT0tTcVZhNDljbTlxRkVEek1VWlQtTVZfUFFMNFdoZmFB?oc=5",
    "url_kind": "google_redirect",
    "published": "2026-12-18T18:49+09:00",
-   "companies": [],
+   "companies": [
+    "저축은행중앙회"
+   ],
    "type": "금융당국 조사",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C97bcb5d3"
+   "incident_id": "HW-2026-101",
+   "cluster_id": "C5fd71b6c"
   },
   {
    "id": "91420736b901",
@@ -119,12 +125,14 @@
    "url": "https://www.yna.co.kr/view/AKR20261218119000002",
    "url_kind": "original",
    "published": "2026-12-18T15:15+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "상상인플러스저축은행"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "Cda17012d"
+   "incident_id": "HW-2026-100",
+   "cluster_id": "C6e836506"
   },
   {
    "id": "fa9eaacb480e",
@@ -133,12 +141,14 @@
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZX3VmVHI0b0RiU25iVk9aSkxtczJRTnBnV3h4eXNfRHNwSV9sRXI1RVh6SC1yeEI4LVdyUjN5TTFGV2tkd0VVa2NuVDcwaDJXSVRaVzIxSkF5RWfSAWBBVV95cUxPZDdsQWhUVVBtakVERVpLZEwtdE5ybEZZTE1GY0V2ZDVVVEZ6djR0cHNKMVdoZFlKQUxYaFNYXzRaQWtTeWNRLTRhanBQdjB6LXpIdktfdUtTYkdZejdBQ3U?oc=5",
    "url_kind": "google_redirect",
    "published": "2026-12-18T15:15+09:00",
-   "companies": [],
+   "companies": [
+    "상상인플러스저축은행"
+   ],
    "type": "추가 피해 발생",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "Cda17012d"
+   "incident_id": "HW-2026-100",
+   "cluster_id": "C158c9c1d"
   },
   {
    "id": "0a80054e9bfb",
@@ -147,12 +157,14 @@
    "url": "https://www.newsis.com/view/NISX20261218_0003915140",
    "url_kind": "original",
    "published": "2026-12-18T14:38+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "상상인플러스저축은행"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C6b969137"
+   "incident_id": "HW-2026-100",
+   "cluster_id": "C6e836506"
   },
   {
    "id": "82d38b877200",
@@ -161,12 +173,14 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKaVFleGk5aHdoUXQ2TFRMc2V5YlVDb09pbWdFUTFaMmtVRVVsbVpwOFNuYzNQODdjRlhVdXZUQXpmdXJuQUpqU3I2ZThqQzRQamtDSU02MnBzUFVrelFjWEFn?oc=5",
    "url_kind": "google_redirect",
    "published": "2026-12-18T13:55+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "상상인플러스저축은행"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [],
    "feed": "google_news",
-   "incident_id": null,
-   "cluster_id": "C5b147fb3"
+   "incident_id": "HW-2026-100",
+   "cluster_id": "C6e836506"
   },
   {
    "id": "7b9ff4e3fbf2",
@@ -352,7 +366,7 @@
    "url_kind": "google_redirect",
    "published": "2026-12-17T16:02+09:00",
    "companies": [
-    "티머니"
+    "티머니모빌리티"
    ],
    "type": "피해 규모 확인",
    "figures": [
@@ -363,8 +377,8 @@
     }
    ],
    "feed": "google_news",
-   "incident_id": "HW-2025-014",
-   "cluster_id": "C5e69b175"
+   "incident_id": "HW-2026-099",
+   "cluster_id": "C79a85765"
   },
   {
    "id": "dcd7098ba590",
@@ -527,13 +541,13 @@
    "url_kind": "original",
    "published": "2026-12-17T15:29+09:00",
    "companies": [
-    "티머니"
+    "티머니모빌리티"
    ],
    "type": "신규 해킹 사고",
    "figures": [],
    "feed": "publisher_rss",
-   "incident_id": "HW-2025-014",
-   "cluster_id": "Cea6e02a6"
+   "incident_id": "HW-2026-099",
+   "cluster_id": "C40b13cf9"
   },
   {
    "id": "04c6e861d83a",
@@ -13571,28 +13585,37 @@
  "updated": "2026-12-19T04:00:30+09:00",
  "clusters": [
   {
-   "id": "C97bcb5d3",
-   "incident_id": null,
-   "type": "금융당국 조사",
+   "id": "C83e0f42f",
+   "incident_id": "HW-2026-101",
+   "type": "신규 해킹 사고",
    "members": [
-    "3ea7127acd6b",
     "24ca9353d7ff"
    ],
-   "first": "2026-12-18T18:49+09:00",
-   "last": "2026-12-18T19:28+09:00",
-   "head_title": "저축은행중앙회 광고심의시스템도 해킹…유출 규모 조사 중"
+   "first": "2026-12-18T19:28+09:00",
+   "last": "2026-12-18T19:28+09:00"
   },
   {
-   "id": "C6b969137",
-   "incident_id": null,
-   "type": "보안 정책",
+   "id": "C6e836506",
+   "incident_id": "HW-2026-100",
+   "type": "신규 해킹 사고",
    "members": [
+    "82d38b877200",
     "0a80054e9bfb",
+    "35c2570cc28d",
     "986f7a188790"
    ],
-   "first": "2026-12-18T14:38+09:00",
-   "last": "2026-12-18T19:07+09:00",
-   "head_title": "상상인플러스저축은행, 해킹 피해…계좌·비밀번호 등 개인정보 유출"
+   "first": "2026-12-18T13:55+09:00",
+   "last": "2026-12-18T19:07+09:00"
+  },
+  {
+   "id": "C5fd71b6c",
+   "incident_id": "HW-2026-101",
+   "type": "금융당국 조사",
+   "members": [
+    "3ea7127acd6b"
+   ],
+   "first": "2026-12-18T18:49+09:00",
+   "last": "2026-12-18T18:49+09:00"
   },
   {
    "id": "C7670cea5",
@@ -13650,27 +13673,14 @@
    "head_title": "'북중러 배후' AI 사이버 공격에 美대형은행들 살얼음판"
   },
   {
-   "id": "Cda17012d",
-   "incident_id": null,
-   "type": "보안 정책",
+   "id": "C158c9c1d",
+   "incident_id": "HW-2026-100",
+   "type": "추가 피해 발생",
    "members": [
-    "35c2570cc28d",
     "fa9eaacb480e"
    ],
    "first": "2026-12-18T15:15+09:00",
-   "last": "2026-12-18T15:15+09:00",
-   "head_title": "상상인플러스저축은행도 해킹…통장 비밀번호까지 유출"
-  },
-  {
-   "id": "C5b147fb3",
-   "incident_id": null,
-   "type": "보안 정책",
-   "members": [
-    "82d38b877200"
-   ],
-   "first": "2026-12-18T13:55+09:00",
-   "last": "2026-12-18T13:55+09:00",
-   "head_title": "상상인플러스저축은행서 또 개인정보 유출…통장 비번까지 털렸다"
+   "last": "2026-12-18T15:15+09:00"
   },
   {
    "id": "C5266adcb",
@@ -13806,11 +13816,20 @@
    "last": "2026-12-17T16:17+09:00"
   },
   {
+   "id": "C79a85765",
+   "incident_id": "HW-2026-099",
+   "type": "피해 규모 확인",
+   "members": [
+    "ecbb5f984e2c"
+   ],
+   "first": "2026-12-17T16:02+09:00",
+   "last": "2026-12-17T16:02+09:00"
+  },
+  {
    "id": "C5e69b175",
    "incident_id": "HW-2025-014",
    "type": "피해 규모 확인",
    "members": [
-    "ecbb5f984e2c",
     "dcd7098ba590"
    ],
    "first": "2026-12-17T16:02+09:00",
@@ -13847,8 +13866,8 @@
    "head_title": "\"BNK금융, 경남은행 합병 철회해야…경남자금 역외유출 뻔해\""
   },
   {
-   "id": "Cea6e02a6",
-   "incident_id": "HW-2025-014",
+   "id": "C40b13cf9",
+   "incident_id": "HW-2026-099",
    "type": "신규 해킹 사고",
    "members": [
     "9742aabebd84"

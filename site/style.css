@@ -240,3 +240,20 @@ svg.chart .hit:hover + .bar, svg.chart .bar:hover { fill: var(--sel); }
   .frame { padding: 4px 10px 6px; margin-top: 40px; } .frame .size { display: none; } .sub { margin-top: 16px; }
 }
 @media (forced-colors: active) { .hb .f, svg.chart .bar { forced-color-adjust: none; background: CanvasText; fill: CanvasText; } .frame { border-color: CanvasText; } }
+
+/* 파란불 */
+.lg { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 10px 0 18px; font-size: 13px; color: var(--ink2); }
+.lt::before, .lf i { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.lt.blue::before, .lf.blue i { background: var(--sel); box-shadow: 0 0 0 3px var(--sel-soft); }
+.lt.yellow::before, .lf.yellow i { background: var(--yellow); box-shadow: 0 0 0 3px var(--yellow-soft); }
+.lt.red::before, .lf.red i { background: var(--accent); box-shadow: 0 0 0 3px rgba(242,78,30,.16); }
+.lgrp { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 14px 16px; margin-bottom: 10px; }
+.lhead { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 10px; }
+.lhead span { font-size: 12px; color: var(--ink3); }
+.lfirms { display: flex; flex-wrap: wrap; gap: 6px; }
+.lf { display: inline-flex; align-items: center; font-size: 13px; padding: 6px 11px; border-radius: 99px; border: 1px solid var(--line); background: var(--bg); }
+.lf.blue { border-color: var(--sel); background: var(--sel-soft); color: var(--ink); font-weight: 600; }
+.lf.red, .lf.yellow { color: var(--ink2); cursor: pointer; }
+.lf.yellow { cursor: default; }
+.lf[data-inc] { cursor: pointer; }
+.lf em { font-style: normal; font-size: 11px; color: var(--ink3); margin-left: 4px; }

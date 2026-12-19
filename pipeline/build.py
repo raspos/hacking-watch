@@ -275,6 +275,35 @@ def validate(db):
     return errs
 
 
+def lights(incs, supply, wl):
+    """주요 금융회사별 불: red(유출·피해 확인) / yellow(침해·장애만, 또는 위탁업체 사고 영향) / blue(공개된 사고 없음)."""
+    own = {}
+    for i in incs:
+        own.setdefault(i["company"], []).append(i)
+    via = {}
+    for v in supply:
+        for o in v.get("others", []):
+            via.setdefault(o, v["vendor"])
+    out = []
+    for sec in wl.get("sectors", []):
+        rows = []
+        for f in sec["firms"]:
+            its = sorted(own.get(f, []), key=lambda i: disclosed(i) or "", reverse=True)
+            leak = [i for i in its if not i.get("no_leak") and (i.get("data_types") or any(cur(i, k) for k in ("people", "records", "money_krw")))]
+            if leak:
+                st, note = "red", "유출·피해 확인"
+            elif its:
+                st, note = "yellow", "침해·장애(유출 미확인)"
+            elif f in via:
+                st, note = "yellow", via[f] + " 위탁 사고 영향"
+            else:
+                st, note = "blue", "공개된 사고 없음"
+            rows.append({"name": f, "light": st, "note": note,
+                         "incidents": [{"id": i["id"], "date": disclosed(i), "title": i["title"]} for i in its]})
+        out.append({"sector": sec["sector"], "firms": rows})
+    return out
+
+
 def main():
     db = read_json(DATA / "incidents.json")
     errs = validate(db)
@@ -290,6 +319,7 @@ def main():
         "kpi": kpis(incs, db.get("official_tallies", []), today),
         "tallies": db.get("official_tallies", []),
         "unnamed": db.get("unnamed", []),
+        "lights": lights(incs, db.get("supply_chain", []), read_json(DATA / "watchlist.json", {"sectors": []})),
         "supply_chain": [dict(v, linked=[{"id": x, "company": by_id[x]["company"], "sector": by_id[x]["sector"],
                                           "people": cur(by_id[x], "people"), "records": cur(by_id[x], "records")}
                                          for x in v["incidents"] if x in by_id]) for v in db.get("supply_chain", [])],

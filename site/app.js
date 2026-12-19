@@ -238,6 +238,23 @@
       return '<div class="grid2">' + breachBox() +
         box('업권별 뚫린 곳', '건', heat('업권', sectors, cols, function (r, c) { return D.breach.by_sector[r][c] || 0; })) + '</div>';
     },
+    lights: function () {
+      var L = D.lights || [];
+      if (!L.length) return '<p class="empty">자료가 없습니다.</p>';
+      var tot = { red: 0, yellow: 0, blue: 0 };
+      L.forEach(function (g) { g.firms.forEach(function (f) { tot[f.light]++; }); });
+      var legend = '<div class="lg"><span class="lt blue">파란불 ' + tot.blue + '곳 · 공개된 해킹 사고 없음</span><span class="lt yellow">노란불 ' + tot.yellow + '곳 · 침해·장애만 있었거나 위탁업체 사고 영향</span><span class="lt red">빨간불 ' + tot.red + '곳 · 정보 유출·피해 확인</span></div>';
+      return '<p class="unit">2025년 이후 주요 금융회사 ' + (tot.red + tot.yellow + tot.blue) + '곳을 사고 DB와 대조했습니다. 파란불은 공개된 사고가 없다는 뜻이며, 공격을 받지 않았다는 보증은 아닙니다.</p>' + legend +
+        L.map(function (g) {
+          var b = g.firms.filter(function (f) { return f.light === 'blue'; }).length;
+          return '<div class="lgrp"><div class="lhead"><b>' + esc(g.sector) + '</b><span>' + g.firms.length + '곳 중 파란불 ' + b + '곳</span></div><div class="lfirms">' +
+            g.firms.map(function (f) {
+              var link = f.incidents.length ? ' data-inc="' + f.incidents[0].id + '" role="button" tabindex="0"' : '';
+              var tip = f.incidents.length ? f.incidents.map(function (x) { return dShort(x.date) + ' ' + x.title; }).join('\n') : f.note;
+              return '<span class="lf ' + f.light + '"' + link + ' title="' + esc(tip) + '"><i></i>' + esc(f.name) + (f.incidents.length > 1 ? ' <em>' + f.incidents.length + '건</em>' : '') + '</span>';
+            }).join('') + '</div></div>';
+        }).join('');
+    },
     supply: function () {
       var L = D.supply_chain || [];
       if (!L.length) return '<p class="empty">연결된 사고가 없습니다.</p>';
