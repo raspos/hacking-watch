@@ -255,6 +255,23 @@
    "cluster_id": "C8f1dd440"
   },
   {
+   "id": "2b1953114719",
+   "title": "우리은행·SC제일은행서 해킹으로 정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YdHNvZk0yMEhnWmxjdFFENWNtTkF6dGRnZW41cVlHYnJBWl9vVkdCT0ZDWDZudF9kekVfYm1vcklKaDNManB1YnpKWDJnempobThMZTZmWjdnUUXSAWBBVV95cUxQVUxRSXhzU0xjMks0WkpHWklyUTNhdzM4b0NSenU1eHlwNmZLMWpPWDlrLThJdmNKMkNWdzRWOXZYNkFKQkVZaUtnWl8tcnM5MDRFczZBeTVteVZXMDJPalE?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-18T05:46+09:00",
+   "companies": [
+    "SC제일은행",
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
    "id": "ff41f6b24990",
    "title": "금융위, '잇단 해킹'에 5대 금융지주·은행 소집",
    "outlet": "연합뉴스",
@@ -13582,7 +13599,7 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-19T04:00:30+09:00",
+ "updated": "2026-12-19T11:18:30+09:00",
  "clusters": [
   {
    "id": "C83e0f42f",
@@ -13737,6 +13754,25 @@
    "head_title": "금융권 해킹發 블랙 옥토버는 시작일 뿐…\"AI 해킹 시대 기본 보안부터 지켜야\""
   },
   {
+   "id": "C7b38706b",
+   "incident_id": "HW-2026-050",
+   "type": "신규 해킹 사고",
+   "members": [
+    "b41ec7a66c0f",
+    "05c291222032",
+    "56bd0b918a23",
+    "6f04dd4c1e7b",
+    "0dae885fdb51",
+    "401dce9e83ce",
+    "f4d83bd4d42b",
+    "5cdfa34a6f16",
+    "4a891508fd95",
+    "2b1953114719"
+   ],
+   "first": "2026-12-17T14:27+09:00",
+   "last": "2026-12-18T05:46+09:00"
+  },
+  {
    "id": "C799affa6",
    "incident_id": null,
    "type": "보안 정책",
@@ -13757,24 +13793,6 @@
    ],
    "first": "2026-12-17T19:56+09:00",
    "last": "2026-12-17T19:56+09:00"
-  },
-  {
-   "id": "C7b38706b",
-   "incident_id": "HW-2026-050",
-   "type": "신규 해킹 사고",
-   "members": [
-    "b41ec7a66c0f",
-    "05c291222032",
-    "56bd0b918a23",
-    "6f04dd4c1e7b",
-    "0dae885fdb51",
-    "401dce9e83ce",
-    "f4d83bd4d42b",
-    "5cdfa34a6f16",
-    "4a891508fd95"
-   ],
-   "first": "2026-12-17T14:27+09:00",
-   "last": "2026-12-17T17:47+09:00"
   },
   {
    "id": "Cabf140c1",
