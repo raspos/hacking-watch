@@ -1,6 +1,21 @@
 {
  "runs": [
   {
+   "started": "2026-12-19T18:18:03+09:00",
+   "finished": "2026-12-19T18:20:39+09:00",
+   "mode": "regular",
+   "queries": 117,
+   "fetched": 266,
+   "added": 3,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:플라이빗 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-19T11:15:44+09:00",
    "finished": "2026-12-19T11:18:30+09:00",
    "mode": "regular",

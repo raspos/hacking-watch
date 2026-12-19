@@ -1,6 +1,49 @@
 {
  "articles": [
   {
+   "id": "cc6e1598e9f0",
+   "title": "서울대 텝스 개인정보 유출…홈페이지 일시 폐쇄, 시험 접수 연장",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BdFVSNGNBbGJMU1VORmpOdGxpbDBmelBnMnpqM0NQYjdmSHpRNmt6NHlvTDdhZU9NWEFkeHNqVFZ2RmoySDNXVjdvLXdybjlRSm53U2E1Z2paNGhnaFJCaNIBeEFVX3lxTE9Ea2JqRVZTOXp4Y2o3TnlGb3M3MDNxM29kUEIzdC0wbjFjQ0RpNWY2Z2ZIOWNVaURIbzBTWUJpZmJuaEtWZjdnZHVHRnYwOW52bWhCbGFNcGJHcVFKRkJNWDM4OVpwbC1MQ1BqVFFKRGZLdzI1UWx4Uw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-19T12:20+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Ccdb2b4c4"
+  },
+  {
+   "id": "b80d1a467b65",
+   "title": "영어시험 텝스 홈페이지 해킹…회원 생년월일·전화번호 등 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvazlrVWszSFczdmFEN1J6T0R2TWY3TDB6RUNUUEUzb2ZwV29sR3dvSkpzYlJyMzM1bG93RkJ6U05WckdvQ3pFcmJDa19hSVpNZGIyZ21PVFJqQ3V3TGpuSHYwWU4?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-19T12:14+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "dup_of": "a275f8df1925",
+   "cluster_id": "C139defed"
+  },
+  {
+   "id": "a275f8df1925",
+   "title": "영어시험 텝스 홈페이지 회원 개인정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261219036000004",
+   "url_kind": "original",
+   "published": "2026-12-19T11:48+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C139defed"
+  },
+  {
    "id": "24ca9353d7ff",
    "title": "저축은행중앙회 광고심의시스템도 해킹 피해…개인정보 유출",
    "outlet": "뉴시스",
@@ -13599,8 +13642,31 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-19T11:18:30+09:00",
+ "updated": "2026-12-19T18:20:39+09:00",
  "clusters": [
+  {
+   "id": "Ccdb2b4c4",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "cc6e1598e9f0"
+   ],
+   "first": "2026-12-19T12:20+09:00",
+   "last": "2026-12-19T12:20+09:00",
+   "head_title": "서울대 텝스 개인정보 유출…홈페이지 일시 폐쇄, 시험 접수 연장"
+  },
+  {
+   "id": "C139defed",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "bc24b5b4aa8d",
+    "a275f8df1925"
+   ],
+   "first": "2026-12-18T17:30+09:00",
+   "last": "2026-12-19T11:48+09:00",
+   "head_title": "포스코이앤씨 '더샵' 홈페이지 개인정보 유출…\"해킹 의심\""
+  },
   {
    "id": "C83e0f42f",
    "incident_id": "HW-2026-101",
@@ -13655,17 +13721,6 @@
    "first": "2026-12-18T18:02+09:00",
    "last": "2026-12-18T18:02+09:00",
    "head_title": "우리금융, 정보보호센터 신설…포용금융·AI 전환 강화"
-  },
-  {
-   "id": "C139defed",
-   "incident_id": null,
-   "type": "보안 정책",
-   "members": [
-    "bc24b5b4aa8d"
-   ],
-   "first": "2026-12-18T17:30+09:00",
-   "last": "2026-12-18T17:30+09:00",
-   "head_title": "포스코이앤씨 '더샵' 홈페이지 개인정보 유출…\"해킹 의심\""
   },
   {
    "id": "C0bab40ce",
