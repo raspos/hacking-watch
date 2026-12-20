@@ -1,6 +1,22 @@
 {
  "articles": [
   {
+   "id": "f554abc40137",
+   "title": "한국은행 지방 이전 이번주 결론…독립성 침해 우려",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261218_0003915639",
+   "url_kind": "original",
+   "published": "2026-12-20T06:00+09:00",
+   "companies": [
+    "한국은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-078",
+   "cluster_id": "C01e78ca0"
+  },
+  {
    "id": "cc6e1598e9f0",
    "title": "서울대 텝스 개인정보 유출…홈페이지 일시 폐쇄, 시험 접수 연장",
    "outlet": "뉴시스",
@@ -407,6 +423,22 @@
    "title": "SC제일은행도 해킹에 개인정보 유출",
    "outlet": "뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BZ0V4dGp5MEJCMmN6OE12YlRIazdhRVktbVJZSDZRYTRJZFJ6di0tcmFYVGJWbTFpR1JNODRJOUlOU0ItWndkNFZBMA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T16:17+09:00",
+   "companies": [
+    "SC제일은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-051",
+   "cluster_id": "C9e01ce34"
+  },
+  {
+   "id": "5bc833aad8e0",
+   "title": "SC제일은행도 해킹 피해…고객 개인정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96MGFKSWxHWnRVSmpQTjVvbEsxSkRCcUNmN1VOck52WUlTdnllVjhWbC1tcUpJZmZKckJzXy1oOUFhOHRhY094clMzOA?oc=5",
    "url_kind": "google_redirect",
    "published": "2026-12-17T16:17+09:00",
    "companies": [
@@ -13642,8 +13674,19 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-20T03:45:07+09:00",
+ "updated": "2026-12-20T10:59:56+09:00",
  "clusters": [
+  {
+   "id": "C01e78ca0",
+   "incident_id": "HW-2026-078",
+   "type": "신규 해킹 사고",
+   "members": [
+    "0a7b577ed171",
+    "f554abc40137"
+   ],
+   "first": "2026-12-18T10:13+09:00",
+   "last": "2026-12-20T06:00+09:00"
+  },
   {
    "id": "Ccdb2b4c4",
    "incident_id": null,
@@ -13777,16 +13820,6 @@
    "head_title": "금감원 \"금융권 해킹 일상화…예방 넘어 신속한 복구 중요\""
   },
   {
-   "id": "C01e78ca0",
-   "incident_id": "HW-2026-078",
-   "type": "신규 해킹 사고",
-   "members": [
-    "0a7b577ed171"
-   ],
-   "first": "2026-12-18T10:13+09:00",
-   "last": "2026-12-18T10:13+09:00"
-  },
-  {
    "id": "C51d3fc3e",
    "incident_id": null,
    "type": "보안 정책",
@@ -13883,7 +13916,8 @@
     "24fca5e055ff",
     "0803f7927adc",
     "6c6e92663dfc",
-    "c80cb1cd2af4"
+    "c80cb1cd2af4",
+    "5bc833aad8e0"
    ],
    "first": "2026-12-17T13:11+09:00",
    "last": "2026-12-17T16:17+09:00"
