@@ -1,6 +1,26 @@
 {
  "articles": [
   {
+   "id": "be9effc8cb0e",
+   "title": "산업인력공단, NCS·직무능력은행 누리집 8만839명 개인정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVOWxfR0huTV9JQTVfNkV0c05oSVBWdUlqbzBzTDZ3TVlHN3BTb3hsNlpleU9IbjhNTHBEV1dtck1mWDZIeDgxRXZpTjZxTW1sZGZ5R1hXaUktanlVLW4xNkV2VQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-20T21:36+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 839,
+     "unit": "명",
+     "text": "839명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C11c0df96"
+  },
+  {
    "id": "f554abc40137",
    "title": "한국은행 지방 이전 이번주 결론…독립성 침해 우려",
    "outlet": "뉴시스",
@@ -13674,8 +13694,19 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-20T18:30:07+09:00",
+ "updated": "2026-12-21T03:31:08+09:00",
  "clusters": [
+  {
+   "id": "C11c0df96",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "be9effc8cb0e"
+   ],
+   "first": "2026-12-20T21:36+09:00",
+   "last": "2026-12-20T21:36+09:00",
+   "head_title": "산업인력공단, NCS·직무능력은행 누리집 8만839명 개인정보 유출"
+  },
   {
    "id": "C01e78ca0",
    "incident_id": "HW-2026-078",
