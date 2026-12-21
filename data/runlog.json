@@ -1,6 +1,26 @@
 {
  "runs": [
   {
+   "started": "2026-12-21T19:41:35+09:00",
+   "finished": "2026-12-21T19:44:20+09:00",
+   "mode": "regular",
+   "queries": 117,
+   "fetched": 155,
+   "added": 13,
+   "errors": [
+    {
+     "level": "error",
+     "where": "https://www.yna.co.kr/rss/news.xml",
+     "msg": "ParseError('not well-formed (invalid token): line 307, column 80')"
+    },
+    {
+     "level": "error",
+     "where": "google:엘케이보험중개 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-21T11:45:54+09:00",
    "finished": "2026-12-21T11:48:37+09:00",
    "mode": "regular",

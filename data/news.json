@@ -1,6 +1,214 @@
 {
  "articles": [
   {
+   "id": "edeee68a6a79",
+   "title": "내년 금융권 'AI 해킹' 우려…홍콩 금융사, 보안 예산 늘린다",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261221_0003918001",
+   "url_kind": "original",
+   "published": "2026-12-21T18:22+09:00",
+   "companies": [],
+   "type": "해외 주요 해킹",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C1face86e"
+  },
+  {
+   "id": "c51c9264e20b",
+   "title": "해킹에 뚫린 금융권, ‘담보사기’에 또 뚫리나…‘테크메이트 사태’ 일파만파",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YMVdrbWJVVkljOEhkbTl3YmtuR1BucXE2aThlUTNHZVk4UnppNzJxNi1VU3o2UjB2T0dYdHZqczRlamQyZjBZUXlRb01faTdYdVpSLUN3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-21T18:01+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cf9d5e938"
+  },
+  {
+   "id": "0c641ea8639e",
+   "title": "“골드바는 해킹 못 하잖아” 다시 늘어난 은행 골드바 판매",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTMUVDbmFHOTNhckMxOXNDMVRpR01QdUszQnVpNHJNTVFyRkk4aGhEaGZ2VERlSUl4VG1WQTg2QXp3d2Q5MWFXanFrUGtVd0JjdkhrSnVn?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-21T16:49+09:00",
+   "companies": [],
+   "type": "추가 피해 발생",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C44706d23"
+  },
+  {
+   "id": "a0929341e0a9",
+   "title": "인도 국영은행에 사이버 공격…약 134억원 불법 인출",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NekRHQ05PaVM4Z0dnYnRWcXRGTEJZNGlLRlpubVRjdEFUOGxISFJ1d19YbGJkWURKQUlRTGtNcEVlOG1DdWJlSDFPVWlfNnBmZnZiSU5EMEZNTzlMazJjZdIBeEFVX3lxTE1IT1pHNV9tMUFOY3RQNU8zSXJMQ2VqZ3ZkaW41S2F0T3BTQWlDOGt4Q3FnUURJVlFwLXhqNEpPNGNJRlVVMzFpc2ZRWjQ5T3VIeUNTdEtFZjVkRnpQanpLVkxfQXo1Wnl3LWdIcXFwLTJSS2hoQWNYUw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-21T16:43+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 13400000000,
+     "unit": "원",
+     "text": "134억원"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cecd211b3"
+  },
+  {
+   "id": "ba312f691482",
+   "title": "日 은행 앱서 해킹 의심 부정 송금…\"구형 OS 취약점 악용 추정\"",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13eDlIR2QzZ3AtWUhnRk5PZVUtWUJvR25zT05oZnp0ajNfR2RKN0VnMFVtYkttRGp4TzgwLWxTTXYtTGE4Nlp2M1l2OXVVRXNicmhKZVViUlJ1dTjSAWBBVV95cUxQSHpuTVZZNmZGN21qQWp4LVQzSkZITkpfLW9HSmNBMWRBemZGYnp2Z2pJeENHRk5VMlk4MlZsZzdEMXlnLTJQc29GcGtVbWZlR1VIZFZDY3phRjl5aFl2dW0?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-21T16:15+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cb036b8c4"
+  },
+  {
+   "id": "d34cc45b03ab",
+   "title": "정진완 우리은행장, 해킹 사고에 고개 숙여…\"고객 보호 최우선\"",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261221_0003917954",
+   "url_kind": "original",
+   "published": "2026-12-21T16:14+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "ab61fdafab1d",
+   "title": "우리은행장 \"AX로 고객 금융혜택 확대\"…해킹에는 거듭 사과",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261221116500002",
+   "url_kind": "original",
+   "published": "2026-12-21T15:21+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "추가 피해 발생",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C23342b30"
+  },
+  {
+   "id": "3dbca52cbd16",
+   "title": "이찬진 \"금융권 해킹, 컨설팅 검사로 대응…반복 사고엔 제재\"[일문일답]",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261221_0003917726",
+   "url_kind": "original",
+   "published": "2026-12-21T15:00+09:00",
+   "companies": [],
+   "type": "과징금 및 제재",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Ce34198cf"
+  },
+  {
+   "id": "dfacf768d285",
+   "title": "해킹 사과하는 정진완 우리은행장",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50RnQyRk5fWTlfRHRKaEJKRzE1cGtqZE9KVU1KTVJXMlhGTGkzY2dUQjJLMXBSNlFQczVKQlR0V3pXR2ZxUEpHNHd6amRtTWhxSng5UGt3MDVzNmfSAWBBVV95cUxNWG9zeWRNNGdJODZfd3JMTnN2ZnFWZmhNY2NaNGJodzMyanBkNkxfNV9COTlZNGRWbHNQemRfMHhvdVFXVGpiVldwMTl0RTdWUDllUHQwNFZUWE0yVWZ3Nmc?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-21T15:00+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "12ed161ec639",
+   "title": "고개 숙인 정진완 우리은행장…\"해킹 사고로 심려, 진심으로 사과\"",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XbGgyMHZKRm9WQlhGMWxyYjgtaTJuR3VBSC0xSmVHZzVUajZzcXZmTTVrRWh0OEVNMTk1Zmg3WDFXY0x0NFBiX2t0OTVQWjdhVDJVMnB6bThjQ1E0cDkwbzRB?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-21T15:00+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "fea1b67992a7",
+   "title": "현대차증권 해킹 당해…계좌번호 등 1만 9225명 고객정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QRWJBZ3liOHVfM09DbWNmTkFfWXJqRFl6cWhfM2g1d2dsYklVX05IdlRKeFZ6bkV2T3I2alJNbDFMQl9BYTVMakgtX2N2NVhROHRnZllocVFlbElUb05V?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-21T14:26+09:00",
+   "companies": [
+    "현대차증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 9225,
+     "unit": "명",
+     "text": "9225명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cd7cf6447"
+  },
+  {
+   "id": "021b77c6c629",
+   "title": "현대차증권서 해킹 사고 발생…고객 1만9000여명 정보 유출(종합)",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261221_0003917610",
+   "url_kind": "original",
+   "published": "2026-12-21T14:14+09:00",
+   "companies": [
+    "현대차증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C0ce97023"
+  },
+  {
+   "id": "56167988575f",
+   "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261221084700008",
+   "url_kind": "original",
+   "published": "2026-12-21T13:28+09:00",
+   "companies": [
+    "현대차증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C0ce97023"
+  },
+  {
    "id": "5f0b7b97167b",
    "title": "은행권 연쇄 해킹에 보안주 급등…드림시큐리티 19%↑[핫종목]",
    "outlet": "뉴스1",
@@ -13724,8 +13932,130 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-21T11:48:37+09:00",
+ "updated": "2026-12-21T19:44:20+09:00",
  "clusters": [
+  {
+   "id": "C1face86e",
+   "incident_id": null,
+   "type": "해외 주요 해킹",
+   "members": [
+    "edeee68a6a79"
+   ],
+   "first": "2026-12-21T18:22+09:00",
+   "last": "2026-12-21T18:22+09:00",
+   "head_title": "내년 금융권 'AI 해킹' 우려…홍콩 금융사, 보안 예산 늘린다"
+  },
+  {
+   "id": "Cf9d5e938",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "c51c9264e20b"
+   ],
+   "first": "2026-12-21T18:01+09:00",
+   "last": "2026-12-21T18:01+09:00",
+   "head_title": "해킹에 뚫린 금융권, ‘담보사기’에 또 뚫리나…‘테크메이트 사태’ 일파만파"
+  },
+  {
+   "id": "C44706d23",
+   "incident_id": null,
+   "type": "추가 피해 발생",
+   "members": [
+    "0c641ea8639e"
+   ],
+   "first": "2026-12-21T16:49+09:00",
+   "last": "2026-12-21T16:49+09:00",
+   "head_title": "“골드바는 해킹 못 하잖아” 다시 늘어난 은행 골드바 판매"
+  },
+  {
+   "id": "Cecd211b3",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "a0929341e0a9"
+   ],
+   "first": "2026-12-21T16:43+09:00",
+   "last": "2026-12-21T16:43+09:00",
+   "head_title": "인도 국영은행에 사이버 공격…약 134억원 불법 인출"
+  },
+  {
+   "id": "Cb036b8c4",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "ba312f691482"
+   ],
+   "first": "2026-12-21T16:15+09:00",
+   "last": "2026-12-21T16:15+09:00",
+   "head_title": "日 은행 앱서 해킹 의심 부정 송금…\"구형 OS 취약점 악용 추정\""
+  },
+  {
+   "id": "C7b38706b",
+   "incident_id": "HW-2026-050",
+   "type": "신규 해킹 사고",
+   "members": [
+    "b41ec7a66c0f",
+    "4be43b3fd797",
+    "05c291222032",
+    "56bd0b918a23",
+    "6f04dd4c1e7b",
+    "0dae885fdb51",
+    "401dce9e83ce",
+    "f4d83bd4d42b",
+    "5cdfa34a6f16",
+    "4a891508fd95",
+    "2b1953114719",
+    "dfacf768d285",
+    "12ed161ec639",
+    "d34cc45b03ab"
+   ],
+   "first": "2026-12-17T14:27+09:00",
+   "last": "2026-12-21T16:14+09:00"
+  },
+  {
+   "id": "C23342b30",
+   "incident_id": "HW-2026-050",
+   "type": "추가 피해 발생",
+   "members": [
+    "ab61fdafab1d"
+   ],
+   "first": "2026-12-21T15:21+09:00",
+   "last": "2026-12-21T15:21+09:00"
+  },
+  {
+   "id": "Ce34198cf",
+   "incident_id": null,
+   "type": "과징금 및 제재",
+   "members": [
+    "3dbca52cbd16"
+   ],
+   "first": "2026-12-21T15:00+09:00",
+   "last": "2026-12-21T15:00+09:00",
+   "head_title": "이찬진 \"금융권 해킹, 컨설팅 검사로 대응…반복 사고엔 제재\"[일문일답]"
+  },
+  {
+   "id": "Cd7cf6447",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "fea1b67992a7"
+   ],
+   "first": "2026-12-21T14:26+09:00",
+   "last": "2026-12-21T14:26+09:00",
+   "head_title": "현대차증권 해킹 당해…계좌번호 등 1만 9225명 고객정보 유출"
+  },
+  {
+   "id": "C0ce97023",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "56167988575f",
+    "021b77c6c629"
+   ],
+   "first": "2026-12-21T13:28+09:00",
+   "last": "2026-12-21T14:14+09:00",
+   "head_title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출"
+  },
   {
    "id": "C16723e7d",
    "incident_id": null,
@@ -13912,26 +14242,6 @@
    "first": "2026-12-18T06:00+09:00",
    "last": "2026-12-18T06:00+09:00",
    "head_title": "금융권 해킹發 블랙 옥토버는 시작일 뿐…\"AI 해킹 시대 기본 보안부터 지켜야\""
-  },
-  {
-   "id": "C7b38706b",
-   "incident_id": "HW-2026-050",
-   "type": "신규 해킹 사고",
-   "members": [
-    "b41ec7a66c0f",
-    "4be43b3fd797",
-    "05c291222032",
-    "56bd0b918a23",
-    "6f04dd4c1e7b",
-    "0dae885fdb51",
-    "401dce9e83ce",
-    "f4d83bd4d42b",
-    "5cdfa34a6f16",
-    "4a891508fd95",
-    "2b1953114719"
-   ],
-   "first": "2026-12-17T14:27+09:00",
-   "last": "2026-12-18T05:46+09:00"
   },
   {
    "id": "C799affa6",

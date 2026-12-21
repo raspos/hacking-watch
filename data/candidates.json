@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "key": "new|현대차증권|2026-52",
+   "kind": "신규 사고 후보",
+   "company": "현대차증권",
+   "status": "pending",
+   "created": "2026-12-21T19:44+09:00",
+   "articles": [
+    {
+     "id": "fea1b67992a7",
+     "title": "현대차증권 해킹 당해…계좌번호 등 1만 9225명 고객정보 유출",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QRWJBZ3liOHVfM09DbWNmTkFfWXJqRFl6cWhfM2g1d2dsYklVX05IdlRKeFZ6bkV2T3I2alJNbDFMQl9BYTVMakgtX2N2NVhROHRnZllocVFlbElUb05V?oc=5",
+     "published": "2026-12-21T14:26+09:00"
+    },
+    {
+     "id": "021b77c6c629",
+     "title": "현대차증권서 해킹 사고 발생…고객 1만9000여명 정보 유출(종합)",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261221_0003917610",
+     "published": "2026-12-21T14:14+09:00"
+    },
+    {
+     "id": "56167988575f",
+     "title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261221084700008",
+     "published": "2026-12-21T13:28+09:00"
+    }
+   ]
+  },
+  {
    "key": "new|BNK경남은행|2026-51",
    "kind": "신규 사고 후보",
    "company": "BNK경남은행",
