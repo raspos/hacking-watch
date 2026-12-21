@@ -1,6 +1,34 @@
 {
  "articles": [
   {
+   "id": "5dd576b6ec25",
+   "title": "유럽 세무당국·은행 줄줄이 해킹…ECB \"현금 챙겨라\"(종합)",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261221163751082",
+   "url_kind": "original",
+   "published": "2026-12-21T22:03+09:00",
+   "companies": [],
+   "type": "해외 주요 해킹",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cafabddaa"
+  },
+  {
+   "id": "a5567abfd73a",
+   "title": "해킹 막으려 만든 '아르텍스'의 배신…국내 은행 개인정보까지 털렸다",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xSGRabFZOekhMOGJzdldKS2hwSDZDUVBDT1F5NzdqekhSZlJSU3c5SEpaSzl0M3lyaExRY2haU29QT2VhRVFMeUVPRmJRMUxkT2k5MkVVTi1Hb25zZXFmVtIBeEFVX3lxTE5uejlaWW9KT1M2WGhybTJVX3BjVUFBbGtQbmtOS0pmdndINnJreFRfd1FXSGVXOXJtUHN1NGJEdnlIdldISEplM3MxVl9lNjgyYVFkZWJSdTlfUlp4U2NlaHkzZTFGc0J4ekNoZkY5UUZYZ20waDhkcA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-21T20:32+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C53ef7270"
+  },
+  {
    "id": "edeee68a6a79",
    "title": "내년 금융권 'AI 해킹' 우려…홍콩 금융사, 보안 예산 늘린다",
    "outlet": "뉴시스",
@@ -17,6 +45,20 @@
   {
    "id": "c51c9264e20b",
    "title": "해킹에 뚫린 금융권, ‘담보사기’에 또 뚫리나…‘테크메이트 사태’ 일파만파",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YMVdrbWJVVkljOEhkbTl3YmtuR1BucXE2aThlUTNHZVk4UnppNzJxNi1VU3o2UjB2T0dYdHZqczRlamQyZjBZUXlRb01faTdYdVpSLUN3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-21T18:01+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cf9d5e938"
+  },
+  {
+   "id": "83c5fd2b83db",
+   "title": "해킹에 뚫린 금융권, ‘담보사기’에 또 뚫렸다…‘테크메이트 사태’ 일파만파",
    "outlet": "중앙일보",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YMVdrbWJVVkljOEhkbTl3YmtuR1BucXE2aThlUTNHZVk4UnppNzJxNi1VU3o2UjB2T0dYdHZqczRlamQyZjBZUXlRb01faTdYdVpSLUN3?oc=5",
    "url_kind": "google_redirect",
@@ -13932,8 +13974,30 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-21T19:44:20+09:00",
+ "updated": "2026-12-22T07:09:09+09:00",
  "clusters": [
+  {
+   "id": "Cafabddaa",
+   "incident_id": null,
+   "type": "해외 주요 해킹",
+   "members": [
+    "5dd576b6ec25"
+   ],
+   "first": "2026-12-21T22:03+09:00",
+   "last": "2026-12-21T22:03+09:00",
+   "head_title": "유럽 세무당국·은행 줄줄이 해킹…ECB \"현금 챙겨라\"(종합)"
+  },
+  {
+   "id": "C53ef7270",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "a5567abfd73a"
+   ],
+   "first": "2026-12-21T20:32+09:00",
+   "last": "2026-12-21T20:32+09:00",
+   "head_title": "해킹 막으려 만든 '아르텍스'의 배신…국내 은행 개인정보까지 털렸다"
+  },
   {
    "id": "C1face86e",
    "incident_id": null,
@@ -13950,7 +14014,8 @@
    "incident_id": null,
    "type": "보안 정책",
    "members": [
-    "c51c9264e20b"
+    "c51c9264e20b",
+    "83c5fd2b83db"
    ],
    "first": "2026-12-21T18:01+09:00",
    "last": "2026-12-21T18:01+09:00",
