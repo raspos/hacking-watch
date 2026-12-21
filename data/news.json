@@ -1,6 +1,20 @@
 {
  "articles": [
   {
+   "id": "5f0b7b97167b",
+   "title": "은행권 연쇄 해킹에 보안주 급등…드림시큐리티 19%↑[핫종목]",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sdnZRYlRFbjctNFpGcjlUbHp5MldRQ3hpazIwakdEanZqWHJkQlFmZ3lWMGk0UXphWGM0eWZKeC1BWG5nb1lxSTdhOHlES1J4SVQ1R0tlNGxMWTA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-21T10:19+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C16723e7d"
+  },
+  {
    "id": "be9effc8cb0e",
    "title": "산업인력공단, NCS·직무능력은행 누리집 8만839명 개인정보 유출",
    "outlet": "뉴스1",
@@ -823,6 +837,22 @@
   {
    "id": "b41ec7a66c0f",
    "title": "정진완 우리은행장 \"고개 숙여 사과\"…해킹 피해 은행 8곳으로",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PUU5hdjl6LWlzWEVuMFU0cEhka3FLRjRvcEo3M2R0eHVHZzhIUzFjTy1FVFJGTzdiOU5WWmpGQVoyM2psN3M2VW5Fb003RlBJMzdUb1Z1U2pucF9SbGxGMFR3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T14:27+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C7b38706b"
+  },
+  {
+   "id": "4be43b3fd797",
+   "title": "정진완 우리은행장 \"고개 숙여 사과\"…해킹 피해 은행 10곳으로",
    "outlet": "뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PUU5hdjl6LWlzWEVuMFU0cEhka3FLRjRvcEo3M2R0eHVHZzhIUzFjTy1FVFJGTzdiOU5WWmpGQVoyM2psN3M2VW5Fb003RlBJMzdUb1Z1U2pucF9SbGxGMFR3?oc=5",
    "url_kind": "google_redirect",
@@ -13694,8 +13724,19 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-21T03:31:08+09:00",
+ "updated": "2026-12-21T11:13:43+09:00",
  "clusters": [
+  {
+   "id": "C16723e7d",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "5f0b7b97167b"
+   ],
+   "first": "2026-12-21T10:19+09:00",
+   "last": "2026-12-21T10:19+09:00",
+   "head_title": "은행권 연쇄 해킹에 보안주 급등…드림시큐리티 19%↑[핫종목]"
+  },
   {
    "id": "C11c0df96",
    "incident_id": null,
@@ -13878,6 +13919,7 @@
    "type": "신규 해킹 사고",
    "members": [
     "b41ec7a66c0f",
+    "4be43b3fd797",
     "05c291222032",
     "56bd0b918a23",
     "6f04dd4c1e7b",
