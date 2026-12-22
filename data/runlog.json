@@ -1,6 +1,26 @@
 {
  "runs": [
   {
+   "started": "2026-12-22T12:57:25+09:00",
+   "finished": "2026-12-22T12:59:58+09:00",
+   "mode": "regular",
+   "queries": 117,
+   "fetched": 166,
+   "added": 9,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:OK저축은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:엠피솔루션스(망고페이) 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-22T07:06:27+09:00",
    "finished": "2026-12-22T07:09:09+09:00",
    "mode": "regular",

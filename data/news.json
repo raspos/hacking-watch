@@ -1,6 +1,152 @@
 {
  "articles": [
   {
+   "id": "9e6b85ec445f",
+   "title": "[올댓차이나] 홍콩 증권사 13곳서 계좌 탈취 의심 불법거래…61억원 상당 무단 매도",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261222_0003919263",
+   "url_kind": "original",
+   "published": "2026-12-22T12:37+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 6100000000,
+     "unit": "원",
+     "text": "61억원"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cf7130c74"
+  },
+  {
+   "id": "d3d8b8ef7799",
+   "title": "[단독]SC제일은행 해커, 유출 주민번호로 계좌정보 빼내…출금까지 시도",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhTU16MWRrNmRieWZqZkt6d1MyUWpMTUJoYlJUMUlsNFUtWGF4bUZaU1VORHBtcVZfTUs3SmVCZGN3YUpiLXEzMElUYndic3M0TFliWkNvZ2hrak43aDVuSDFB?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T11:34+09:00",
+   "companies": [
+    "SC제일은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-051",
+   "cluster_id": "C22187eaf"
+  },
+  {
+   "id": "edb982863aa1",
+   "title": "정태영 현대카드 부회장, 해킹 사고에 사과…\"보안 체계 제로 세팅\"",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261222_0003919126",
+   "url_kind": "original",
+   "published": "2026-12-22T11:11+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd3659242"
+  },
+  {
+   "id": "d30025aaa7c4",
+   "title": "현대카드 정태영 \"여전히 부족했다\"…해킹 2주 만에 사과글",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTNHNaU2FHd3BFM1h1UzVqY2ctVjltb1hyUm5xa1AxSGhVY0kxTHFObjJ6ZWpwRk53dS1NZzRKQUNDQnAtWnJMYlVRM3JZVVE2UkFmMnZNb2lDVEtSYTJSOXRB?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T10:54+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd3659242"
+  },
+  {
+   "id": "e9b30d1b60de",
+   "title": "유럽 세무당국·은행 줄줄이 해킹…ECB \"현금 챙겨라\"",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261222_0003918619",
+   "url_kind": "original",
+   "published": "2026-12-22T10:03+09:00",
+   "companies": [],
+   "type": "해외 주요 해킹",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cafabddaa"
+  },
+  {
+   "id": "16880f9f24ea",
+   "title": "S2W·한국MS, AI 기반 금융사 보안 취약점 분석 '맞손'",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82V3ZLTTF4Ni1QeXI3R3JpOXU5NUdkaTBaYWF4NVZBMVZ0dlpLMFVjT3VMOTZfNjJiV1FnRkRwaDNnNjhlSERXT2NRTTFoNEVLdU1HakJweGk3Mjhob0NhRw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T09:48+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C6a486062"
+  },
+  {
+   "id": "4c7e4dda9c26",
+   "title": "업스테이지 개발자 포털 해킹…개인정보 및 일부 카드번호 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NOVowWWZCZl8wYnZBa29pSzZIR2VTZVNiVmtFdWZTV0V2bk1CSmRDMGZFUjFYalRId2RHcFBMYkp3SW5aM1lQanlCTVYyMDN2R1VMVEM0LW5TOHEzTFYzYUlXUU1tU1Ff?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T09:21+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cab5a44f9"
+  },
+  {
+   "id": "fe3ecdd10188",
+   "title": "[라이프 트렌드&] 금융사 AML 비상 … 사고수습 넘어 취약점 미리 찾아낸다",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmRTJac284SDZ3RkRyYU9JdHF1ME8tcUthcGtLSkVLRDNJQkFiVWZpSnNWYnlTa3lWT3VybVpPeXVjdWo3SUxRRnNoel9GanhaYm1LYlZ3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T05:32+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C4f4a94ae"
+  },
+  {
+   "id": "4a61d02b6807",
+   "title": "현대차증권도 해킹…고객 1.9만명 정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jQi1TUjlwS2xGN0p5cl9NVVRQeUI0a1M1QnVnOXE5bEpCQUZRMFQteU5Oak1VMWE2VHlHRFF3UmFsLXZBTVlISU5kVUxienVIcVlOUjhVODM4UjDSAWBBVV95cUxOdGJiRHFacHJpSGQ1SUtYQTRLajU5aVkxckFubTZaQlpwTDZHYmtIUWpuZXhOOWl2UEI1bS00QXRud0FVSlMzbXdsV0NBQjRnUzVvbFhDNzZ3cEFkbkU3ZUE?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-21T23:04+09:00",
+   "companies": [
+    "현대차증권"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 19000,
+     "unit": "명",
+     "text": "1.9만명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C0ce97023"
+  },
+  {
    "id": "5dd576b6ec25",
    "title": "유럽 세무당국·은행 줄줄이 해킹…ECB \"현금 챙겨라\"(종합)",
    "outlet": "연합뉴스",
@@ -13974,18 +14120,97 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-22T07:09:09+09:00",
+ "updated": "2026-12-22T12:59:58+09:00",
  "clusters": [
+  {
+   "id": "Cf7130c74",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "9e6b85ec445f"
+   ],
+   "first": "2026-12-22T12:37+09:00",
+   "last": "2026-12-22T12:37+09:00",
+   "head_title": "[올댓차이나] 홍콩 증권사 13곳서 계좌 탈취 의심 불법거래…61억원 상당 무단 매도"
+  },
+  {
+   "id": "C22187eaf",
+   "incident_id": "HW-2026-051",
+   "type": "신규 해킹 사고",
+   "members": [
+    "d3d8b8ef7799"
+   ],
+   "first": "2026-12-22T11:34+09:00",
+   "last": "2026-12-22T11:34+09:00"
+  },
+  {
+   "id": "Cd3659242",
+   "incident_id": "HW-2026-046",
+   "type": "신규 해킹 사고",
+   "members": [
+    "d30025aaa7c4",
+    "edb982863aa1"
+   ],
+   "first": "2026-12-22T10:54+09:00",
+   "last": "2026-12-22T11:11+09:00"
+  },
   {
    "id": "Cafabddaa",
    "incident_id": null,
    "type": "해외 주요 해킹",
    "members": [
-    "5dd576b6ec25"
+    "5dd576b6ec25",
+    "e9b30d1b60de"
    ],
    "first": "2026-12-21T22:03+09:00",
-   "last": "2026-12-21T22:03+09:00",
+   "last": "2026-12-22T10:03+09:00",
    "head_title": "유럽 세무당국·은행 줄줄이 해킹…ECB \"현금 챙겨라\"(종합)"
+  },
+  {
+   "id": "C6a486062",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "16880f9f24ea"
+   ],
+   "first": "2026-12-22T09:48+09:00",
+   "last": "2026-12-22T09:48+09:00",
+   "head_title": "S2W·한국MS, AI 기반 금융사 보안 취약점 분석 '맞손'"
+  },
+  {
+   "id": "Cab5a44f9",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "4c7e4dda9c26"
+   ],
+   "first": "2026-12-22T09:21+09:00",
+   "last": "2026-12-22T09:21+09:00",
+   "head_title": "업스테이지 개발자 포털 해킹…개인정보 및 일부 카드번호 유출"
+  },
+  {
+   "id": "C4f4a94ae",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "fe3ecdd10188"
+   ],
+   "first": "2026-12-22T05:32+09:00",
+   "last": "2026-12-22T05:32+09:00",
+   "head_title": "[라이프 트렌드&] 금융사 AML 비상 … 사고수습 넘어 취약점 미리 찾아낸다"
+  },
+  {
+   "id": "C0ce97023",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "56167988575f",
+    "021b77c6c629",
+    "4a61d02b6807"
+   ],
+   "first": "2026-12-21T13:28+09:00",
+   "last": "2026-12-21T23:04+09:00",
+   "head_title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출"
   },
   {
    "id": "C53ef7270",
@@ -14108,18 +14333,6 @@
    "first": "2026-12-21T14:26+09:00",
    "last": "2026-12-21T14:26+09:00",
    "head_title": "현대차증권 해킹 당해…계좌번호 등 1만 9225명 고객정보 유출"
-  },
-  {
-   "id": "C0ce97023",
-   "incident_id": null,
-   "type": "신규 해킹 사고",
-   "members": [
-    "56167988575f",
-    "021b77c6c629"
-   ],
-   "first": "2026-12-21T13:28+09:00",
-   "last": "2026-12-21T14:14+09:00",
-   "head_title": "현대차증권도 해킹 피해…고객 1만9천여명 정보 유출"
   },
   {
    "id": "C16723e7d",
