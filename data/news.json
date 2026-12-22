@@ -1,6 +1,74 @@
 {
  "articles": [
   {
+   "id": "3a8107e6f69d",
+   "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261222179000030",
+   "url_kind": "original",
+   "published": "2026-12-22T19:34+09:00",
+   "companies": [
+    "섹타나인"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-083",
+   "cluster_id": "Cf36a1700"
+  },
+  {
+   "id": "630de62a690d",
+   "title": "S2W, 한국MS와 금융사 AI 해킹 대응 위해 맞손…위험도 평가 지원",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TZ1ZPLVVZTWlGcXpWalZTblBkWUs5QW5hSVBEanNWckQxU3dKZUN4YVpuRjY5cFdwdjYxbWREMzRKYm5CS1ptSlhoVEJDd3RKSTJua2VQcEhNUVNRVW1rcHBYNm9fVzg?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T15:16+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C0b76269e"
+  },
+  {
+   "id": "5088302c71e5",
+   "title": "통장에 돈 있어도 못 쓴다?…美 신협 한 곳에 하루 160만건 사이버 공격",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sc29BTDlYTzF1QXNITS1yVzhfNDJsdXNFczBYdEcycXFKQWF6ZlY4SmlvUkI3aWNxdGs3dUdFRmkzdlRzNTF0YzBvdnZMSWJOMGlSNHFKdlZjbGY5RjhULQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T14:46+09:00",
+   "companies": [
+    "신협"
+   ],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 1600000,
+     "unit": "건",
+     "text": "160만건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C03c9df43"
+  },
+  {
+   "id": "3c84a58f648f",
+   "title": "정태영, 현대카드 해킹 사고 사과…\"여전히 부족했다\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261222119400002",
+   "url_kind": "original",
+   "published": "2026-12-22T14:31+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-046",
+   "cluster_id": "Cd3659242"
+  },
+  {
    "id": "9e6b85ec445f",
    "title": "[올댓차이나] 홍콩 증권사 13곳서 계좌 탈취 의심 불법거래…61억원 상당 무단 매도",
    "outlet": "뉴시스",
@@ -1301,6 +1369,22 @@
    "incident_id": "HW-2026-050",
    "cluster_id": "C22d57fe1",
    "dup_of": "2ff540ff6ad5"
+  },
+  {
+   "id": "e6911cbdb867",
+   "title": "우리은행, AI 해킹에 임직원 정보 1만3천여 건 유출…외부 제휴서비스 보안 사각지대",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3MmZKOHR3elJ1TnRncmhocUFMWGt6SzlyQkMtRVZVMm1iOGNleEdkQnVJYzh6NjQwS2h1U2pmRUhuMzZ5a0lVYTc2QmdjRGNmVDA3Y0RNby05UDQyRkF2RHBBejJ6bnFiY0VCNFZCbEg?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-17T14:10+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C22d57fe1"
   },
   {
    "id": "6c6e92663dfc",
@@ -14120,8 +14204,52 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-22T12:59:58+09:00",
+ "updated": "2026-12-23T01:53:38+09:00",
  "clusters": [
+  {
+   "id": "Cf36a1700",
+   "incident_id": "HW-2026-083",
+   "type": "피해 규모 확인",
+   "members": [
+    "3a8107e6f69d"
+   ],
+   "first": "2026-12-22T19:34+09:00",
+   "last": "2026-12-22T19:34+09:00"
+  },
+  {
+   "id": "C0b76269e",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "630de62a690d"
+   ],
+   "first": "2026-12-22T15:16+09:00",
+   "last": "2026-12-22T15:16+09:00",
+   "head_title": "S2W, 한국MS와 금융사 AI 해킹 대응 위해 맞손…위험도 평가 지원"
+  },
+  {
+   "id": "C03c9df43",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "5088302c71e5"
+   ],
+   "first": "2026-12-22T14:46+09:00",
+   "last": "2026-12-22T14:46+09:00",
+   "head_title": "통장에 돈 있어도 못 쓴다?…美 신협 한 곳에 하루 160만건 사이버 공격"
+  },
+  {
+   "id": "Cd3659242",
+   "incident_id": "HW-2026-046",
+   "type": "신규 해킹 사고",
+   "members": [
+    "d30025aaa7c4",
+    "edb982863aa1",
+    "3c84a58f648f"
+   ],
+   "first": "2026-12-22T10:54+09:00",
+   "last": "2026-12-22T14:31+09:00"
+  },
   {
    "id": "Cf7130c74",
    "incident_id": null,
@@ -14142,17 +14270,6 @@
    ],
    "first": "2026-12-22T11:34+09:00",
    "last": "2026-12-22T11:34+09:00"
-  },
-  {
-   "id": "Cd3659242",
-   "incident_id": "HW-2026-046",
-   "type": "신규 해킹 사고",
-   "members": [
-    "d30025aaa7c4",
-    "edb982863aa1"
-   ],
-   "first": "2026-12-22T10:54+09:00",
-   "last": "2026-12-22T11:11+09:00"
   },
   {
    "id": "Cafabddaa",
@@ -14614,6 +14731,7 @@
     "57c892d20283",
     "7d4ed78284e1",
     "c18db44b8f1a",
+    "e6911cbdb867",
     "62d08fc7305b",
     "97f61f60aca6",
     "5b6fefd0090c",
