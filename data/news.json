@@ -1,6 +1,80 @@
 {
  "articles": [
   {
+   "id": "6a77f864e4c9",
+   "title": "한국신용카드결제 해킹으로 고객 카드번호 유출…병원도 피해",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261223165100017",
+   "url_kind": "original",
+   "published": "2026-12-23T18:23+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C5764666c"
+  },
+  {
+   "id": "f4538c2be5bb",
+   "title": "신한금융, 자본시장·정보보호 힘준다…KB증권·안랩 출신 전격 발탁",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ERWpNZ3k0bHVmT3Jab3JSc1J0Ri1Oa2R6U3NSbUlfalJKS2xiSWxyR2RNcFE1TTU2ZGJXQ0QxZWxmS3Z4SER5NExhZm1vVmVyUU5jcEJpOUo0cTRFYnhtSm5n?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-23T17:27+09:00",
+   "companies": [
+    "KB증권"
+   ],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cc87aa918"
+  },
+  {
+   "id": "78bb72ecb345",
+   "title": "해외 거래소 해킹에 입출금 막히자…칠리즈, 업비트서 27% 급등[특징코인]",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLbnNuQVNGSGZqVDdBUUQyemk0OERuNTFIRHhrZ0NPdERQNER6YmpNWHpOS3h5bWhiVW4wNHh5YVMyUlhCNFotX0RVbHRLWnpyVTZYN1VjSllfMG05ZDIyQUJlWndUdw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-23T16:13+09:00",
+   "companies": [
+    "업비트(두나무)"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2025-010",
+   "cluster_id": "Cf94f783b"
+  },
+  {
+   "id": "6d29a4e8232c",
+   "title": "이세돌 \"사이버공격, 먼나라 일 아냐…금융 넘어 전력망도 위협\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261223134100017",
+   "url_kind": "original",
+   "published": "2026-12-23T15:51+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Ccd50b62e"
+  },
+  {
+   "id": "54d32194a91e",
+   "title": "싱가포르, 은행들에 사이버 공격 경계 강화 요청｜Global Money Club",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMeEVHOEJ1Tk9uU3ZpaWNZOE5SX3FVdUU4R2o0VGJXOU1Ld210c29nVE1zd2Q3eXdRY21kbnQ5RGV1ODAyUGdVSkljQkFDQjRkMjVYYmxtekluSTg?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-23T13:56+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cea9cd9e9"
+  },
+  {
    "id": "221fd65a914b",
    "title": "\"금융권 AI 해킹 위협 급부상…공동 비상계획 세워야\"[금안보고서]",
    "outlet": "뉴시스",
@@ -193,6 +267,20 @@
    "feed": "google_news",
    "incident_id": null,
    "cluster_id": "C6a486062"
+  },
+  {
+   "id": "f5583e6a31d7",
+   "title": "이억원 금융위원장, 민생침해 불법대응 업무협약식 발언",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13ZW15aDlqNkwzRE9IVWFjRThwdE9mdHR1aEFxdUl3a0JVclhsbDBsMDExcWM5dVlpcEJaSk5sYjhXWXZHYnV6X2hUVQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T09:48+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C388a74cd"
   },
   {
    "id": "3a1e4c87bcd2",
@@ -14248,8 +14336,62 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-23T12:24:11+09:00",
+ "updated": "2026-12-24T01:42:51+09:00",
  "clusters": [
+  {
+   "id": "C5764666c",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "6a77f864e4c9"
+   ],
+   "first": "2026-12-23T18:23+09:00",
+   "last": "2026-12-23T18:23+09:00",
+   "head_title": "한국신용카드결제 해킹으로 고객 카드번호 유출…병원도 피해"
+  },
+  {
+   "id": "Cc87aa918",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "f4538c2be5bb"
+   ],
+   "first": "2026-12-23T17:27+09:00",
+   "last": "2026-12-23T17:27+09:00",
+   "head_title": "신한금융, 자본시장·정보보호 힘준다…KB증권·안랩 출신 전격 발탁"
+  },
+  {
+   "id": "Cf94f783b",
+   "incident_id": "HW-2025-010",
+   "type": "신규 해킹 사고",
+   "members": [
+    "78bb72ecb345"
+   ],
+   "first": "2026-12-23T16:13+09:00",
+   "last": "2026-12-23T16:13+09:00"
+  },
+  {
+   "id": "Ccd50b62e",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "6d29a4e8232c"
+   ],
+   "first": "2026-12-23T15:51+09:00",
+   "last": "2026-12-23T15:51+09:00",
+   "head_title": "이세돌 \"사이버공격, 먼나라 일 아냐…금융 넘어 전력망도 위협\""
+  },
+  {
+   "id": "Cea9cd9e9",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "54d32194a91e"
+   ],
+   "first": "2026-12-23T13:56+09:00",
+   "last": "2026-12-23T13:56+09:00",
+   "head_title": "싱가포르, 은행들에 사이버 공격 경계 강화 요청｜Global Money Club"
+  },
   {
    "id": "C47e33178",
    "incident_id": null,
@@ -14349,6 +14491,17 @@
    "first": "2026-12-22T09:48+09:00",
    "last": "2026-12-22T09:48+09:00",
    "head_title": "S2W·한국MS, AI 기반 금융사 보안 취약점 분석 '맞손'"
+  },
+  {
+   "id": "C388a74cd",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "f5583e6a31d7"
+   ],
+   "first": "2026-12-22T09:48+09:00",
+   "last": "2026-12-22T09:48+09:00",
+   "head_title": "이억원 금융위원장, 민생침해 불법대응 업무협약식 발언"
   },
   {
    "id": "Cb48606aa",
