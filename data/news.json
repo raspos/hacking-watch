@@ -1,6 +1,36 @@
 {
  "articles": [
   {
+   "id": "221fd65a914b",
+   "title": "\"금융권 AI 해킹 위협 급부상…공동 비상계획 세워야\"[금안보고서]",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261223_0003920323",
+   "url_kind": "original",
+   "published": "2026-12-23T11:00+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C47e33178"
+  },
+  {
+   "id": "96f0d6fa31ea",
+   "title": "섹타나인, 개인정보 유출 확인…주민번호 등 포함",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hRTA3MGpaZFFJZDFRLVRYZTRMSU52c3ZyTkI5eFdISkwxWWc4NkJSS1hkcThRNkhRckhFcGhNQ3hKc3NOVzZhZTMtQWtUZ3U4bms0LXZoUTFINHfSAWBBVV95cUxQV0JpWnVCWEZWemxDeklTdE8wN0RwYzZBM1ZTZTdfcWxfbVBtU0xCRmU0SGpxQS1nalk1U3l2QWw2U1FkYnhtV25YNEdtWHdFenRTUzBtb0hpVVA1aWNLSW8?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T23:09+09:00",
+   "companies": [
+    "섹타나인"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-083",
+   "cluster_id": "Cf36a1700"
+  },
+  {
    "id": "3a8107e6f69d",
    "title": "섹타나인, 개인정보 유출 확인…주민번호·카드번호 등 포함",
    "outlet": "연합뉴스",
@@ -163,6 +193,20 @@
    "feed": "google_news",
    "incident_id": null,
    "cluster_id": "C6a486062"
+  },
+  {
+   "id": "3a1e4c87bcd2",
+   "title": "경제·금융분야 4개 기관 민생침해 불법대응 업무협약",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FTTR6WHE5d0lfSWNZeVgyUzU0bTA3Q0hzR2M0Unk3c0tGRnFuNUFfSWEwRVNmNnoxN3lXV0hDNEYwSTZTM0hIcnNWOA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T09:28+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cb48606aa"
   },
   {
    "id": "4c7e4dda9c26",
@@ -14204,17 +14248,29 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-23T01:53:38+09:00",
+ "updated": "2026-12-23T12:24:11+09:00",
  "clusters": [
+  {
+   "id": "C47e33178",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "221fd65a914b"
+   ],
+   "first": "2026-12-23T11:00+09:00",
+   "last": "2026-12-23T11:00+09:00",
+   "head_title": "\"금융권 AI 해킹 위협 급부상…공동 비상계획 세워야\"[금안보고서]"
+  },
   {
    "id": "Cf36a1700",
    "incident_id": "HW-2026-083",
    "type": "피해 규모 확인",
    "members": [
-    "3a8107e6f69d"
+    "3a8107e6f69d",
+    "96f0d6fa31ea"
    ],
    "first": "2026-12-22T19:34+09:00",
-   "last": "2026-12-22T19:34+09:00"
+   "last": "2026-12-22T23:09+09:00"
   },
   {
    "id": "C0b76269e",
@@ -14293,6 +14349,17 @@
    "first": "2026-12-22T09:48+09:00",
    "last": "2026-12-22T09:48+09:00",
    "head_title": "S2W·한국MS, AI 기반 금융사 보안 취약점 분석 '맞손'"
+  },
+  {
+   "id": "Cb48606aa",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "3a1e4c87bcd2"
+   ],
+   "first": "2026-12-22T09:28+09:00",
+   "last": "2026-12-22T09:28+09:00",
+   "head_title": "경제·금융분야 4개 기관 민생침해 불법대응 업무협약"
   },
   {
    "id": "Cab5a44f9",

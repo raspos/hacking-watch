@@ -1,6 +1,36 @@
 {
  "runs": [
   {
+   "started": "2026-12-23T12:21:30+09:00",
+   "finished": "2026-12-23T12:24:11+09:00",
+   "mode": "regular",
+   "queries": 117,
+   "fetched": 167,
+   "added": 3,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:해킹 site:joongang.co.kr when:3d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:DB저축은행 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:하이퍼리즘 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    },
+    {
+     "level": "error",
+     "where": "google:한패스 해킹 OR 유출 when:7d",
+     "msg": "<HTTPError 429: 'Too Many Requests'>"
+    }
+   ]
+  },
+  {
    "started": "2026-12-23T01:50:56+09:00",
    "finished": "2026-12-23T01:53:38+09:00",
    "mode": "regular",
