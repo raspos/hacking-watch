@@ -7,18 +7,20 @@
    "url": "https://www.newsis.com/view/NISX20261224_0003922819",
    "url_kind": "original",
    "published": "2026-12-24T11:32+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 9000,
+     "value": 59000,
      "unit": "명",
-     "text": "9000명"
+     "text": "5만9000명"
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "Cc5c94b5a"
+   "incident_id": "HW-2026-102",
+   "cluster_id": "C0a5ca71f"
   },
   {
    "id": "f85b1e6704b7",
@@ -27,18 +29,20 @@
    "url": "https://www.yna.co.kr/view/AKR20261224070551002",
    "url_kind": "original",
    "published": "2026-12-24T11:30+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 9000,
+     "value": 59000,
      "unit": "명",
-     "text": "9천명"
+     "text": "5만9천명"
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C75b7a2f1"
+   "incident_id": "HW-2026-102",
+   "cluster_id": "C0a5ca71f"
   },
   {
    "id": "05c6d5cc7639",
@@ -47,18 +51,20 @@
    "url": "https://www.newsis.com/view/NISX20261224_0003922778",
    "url_kind": "original",
    "published": "2026-12-24T11:16+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 9000,
+     "value": 59000,
      "unit": "명",
-     "text": "9000명"
+     "text": "5만9000명"
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C75b7a2f1"
+   "incident_id": "HW-2026-102",
+   "cluster_id": "C0a5ca71f"
   },
   {
    "id": "a7a3360d4bda",
@@ -67,18 +73,20 @@
    "url": "https://www.yna.co.kr/view/AKR20261224070500002",
    "url_kind": "original",
    "published": "2026-12-24T11:11+09:00",
-   "companies": [],
-   "type": "보안 정책",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 9000,
+     "value": 59000,
      "unit": "명",
-     "text": "9천명"
+     "text": "5만9천명"
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": null,
-   "cluster_id": "C75b7a2f1"
+   "incident_id": "HW-2026-102",
+   "cluster_id": "C0a5ca71f"
   },
   {
    "id": "319c1b3ee37b",
@@ -674,9 +682,9 @@
    "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 9225,
+     "value": 19225,
      "unit": "명",
-     "text": "9225명"
+     "text": "1만 9225명"
     }
    ],
    "feed": "google_news",
@@ -694,7 +702,13 @@
     "현대차증권"
    ],
    "type": "신규 해킹 사고",
-   "figures": [],
+   "figures": [
+    {
+     "value": 19000,
+     "unit": "명",
+     "text": "1만9000여명"
+    }
+   ],
    "feed": "publisher_rss",
    "incident_id": null,
    "cluster_id": "C0ce97023"
@@ -710,7 +724,13 @@
     "현대차증권"
    ],
    "type": "신규 해킹 사고",
-   "figures": [],
+   "figures": [
+    {
+     "value": 19000,
+     "unit": "명",
+     "text": "1만9천여명"
+    }
+   ],
    "feed": "publisher_rss",
    "incident_id": null,
    "cluster_id": "C0ce97023"
@@ -740,9 +760,9 @@
    "type": "보안 정책",
    "figures": [
     {
-     "value": 839,
+     "value": 80839,
      "unit": "명",
-     "text": "839명"
+     "text": "8만839명"
     }
    ],
    "feed": "google_news",
@@ -1270,9 +1290,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 3437,
+     "value": 13437,
      "unit": "건",
-     "text": "3437건"
+     "text": "1만 3437건"
     }
    ],
    "feed": "google_news",
@@ -1292,9 +1312,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 4175,
+     "value": 14175,
      "unit": "건",
-     "text": "4175건"
+     "text": "1만4175건"
     }
    ],
    "feed": "google_news",
@@ -1331,9 +1351,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 4175,
+     "value": 14175,
      "unit": "건",
-     "text": "4175건"
+     "text": "1만4175건"
     }
    ],
    "feed": "google_news",
@@ -1385,7 +1405,13 @@
     "티머니모빌리티"
    ],
    "type": "신규 해킹 사고",
-   "figures": [],
+   "figures": [
+    {
+     "value": 86000,
+     "unit": "건",
+     "text": "8만6천여건"
+    }
+   ],
    "feed": "publisher_rss",
    "incident_id": "HW-2026-099",
    "cluster_id": "C40b13cf9"
@@ -1512,7 +1538,13 @@
     "우리은행"
    ],
    "type": "피해 규모 확인",
-   "figures": [],
+   "figures": [
+    {
+     "value": 14000,
+     "unit": "건",
+     "text": "1만4000여 건"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-050",
    "cluster_id": "C22d57fe1"
@@ -1595,9 +1627,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 4000,
+     "value": 14000,
      "unit": "건",
-     "text": "4천건"
+     "text": "1만4천건"
     }
    ],
    "feed": "publisher_rss",
@@ -1615,7 +1647,13 @@
     "우리은행"
    ],
    "type": "피해 규모 확인",
-   "figures": [],
+   "figures": [
+    {
+     "value": 14000,
+     "unit": "건",
+     "text": "1만4천여 건"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-050",
    "cluster_id": "C22d57fe1",
@@ -1632,7 +1670,13 @@
     "우리은행"
    ],
    "type": "피해 규모 확인",
-   "figures": [],
+   "figures": [
+    {
+     "value": 13000,
+     "unit": "건",
+     "text": "1만3천여 건"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-050",
    "cluster_id": "C22d57fe1"
@@ -1723,7 +1767,13 @@
     "우리은행"
    ],
    "type": "피해 규모 확인",
-   "figures": [],
+   "figures": [
+    {
+     "value": 14000,
+     "unit": "건",
+     "text": "1만4000여 건"
+    }
+   ],
    "feed": "publisher_rss",
    "incident_id": "HW-2026-050",
    "cluster_id": "C22d57fe1"
@@ -1785,9 +1835,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 4175,
+     "value": 14175,
      "unit": "건",
-     "text": "4175건"
+     "text": "1만 4175건"
     }
    ],
    "feed": "google_news",
@@ -1807,9 +1857,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 4000,
+     "value": 14000,
      "unit": "건",
-     "text": "4000건"
+     "text": "1만4000건"
     }
    ],
    "feed": "publisher_rss",
@@ -1873,9 +1923,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 4000,
+     "value": 14000,
      "unit": "건",
-     "text": "4000건"
+     "text": "1만4000건"
     }
    ],
    "feed": "google_news",
@@ -1896,9 +1946,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 4000,
+     "value": 14000,
      "unit": "건",
-     "text": "4천건"
+     "text": "1만4천건"
     }
    ],
    "feed": "publisher_rss",
@@ -1918,9 +1968,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 4000,
+     "value": 14000,
      "unit": "건",
-     "text": "4천건"
+     "text": "1만4천건"
     }
    ],
    "feed": "publisher_rss",
@@ -2030,9 +2080,9 @@
    "type": "보안 정책",
    "figures": [
     {
-     "value": 2259,
+     "value": 12259,
      "unit": "명",
-     "text": "2259명"
+     "text": "1만2259명"
     }
    ],
    "feed": "publisher_rss",
@@ -2300,9 +2350,9 @@
    "type": "보안 정책",
    "figures": [
     {
-     "value": 2000,
+     "value": 12000,
      "unit": "명",
-     "text": "2000명"
+     "text": "1만2000명"
     }
    ],
    "feed": "google_news",
@@ -2320,9 +2370,9 @@
    "type": "보안 정책",
    "figures": [
     {
-     "value": 2000,
+     "value": 12000,
      "unit": "명",
-     "text": "2000명"
+     "text": "1만2000명"
     }
    ],
    "feed": "publisher_rss",
@@ -2904,7 +2954,13 @@
    "published": "2026-12-09T16:41+09:00",
    "companies": [],
    "type": "해외 주요 해킹",
-   "figures": [],
+   "figures": [
+    {
+     "value": 540000,
+     "unit": "건",
+     "text": "54만여건"
+    }
+   ],
    "feed": "google_news",
    "incident_id": null,
    "cluster_id": "Cf1f1af4f"
@@ -4278,9 +4334,9 @@
    "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 3895,
+     "value": 13895,
      "unit": "명",
-     "text": "3895명"
+     "text": "1만 3895명"
     },
     {
      "value": 30000,
@@ -4458,7 +4514,13 @@
    "published": "2026-12-04T16:42+09:00",
    "companies": [],
    "type": "추가 피해 발생",
-   "figures": [],
+   "figures": [
+    {
+     "value": 800,
+     "unit": "명",
+     "text": "800여명"
+    }
+   ],
    "feed": "publisher_rss",
    "incident_id": null,
    "cluster_id": "Cd2e418c3"
@@ -4476,9 +4538,9 @@
    "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 3895,
+     "value": 13895,
      "unit": "명",
-     "text": "3895명"
+     "text": "1만 3895명"
     },
     {
      "value": 30000,
@@ -4892,7 +4954,13 @@
     "NH투자증권"
    ],
    "type": "신규 해킹 사고",
-   "figures": [],
+   "figures": [
+    {
+     "value": 5000,
+     "unit": "명",
+     "text": "5000여명"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-043",
    "cluster_id": "Cf1a81b5d"
@@ -5247,6 +5315,11 @@
    ],
    "type": "신규 해킹 사고",
    "figures": [
+    {
+     "value": 240,
+     "unit": "명",
+     "text": "240여명"
+    },
     {
      "value": 16,
      "unit": "명",
@@ -6340,7 +6413,13 @@
     "금융보안원"
    ],
    "type": "피해 규모 확인",
-   "figures": [],
+   "figures": [
+    {
+     "value": 300,
+     "unit": "건",
+     "text": "300여건"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-032",
    "cluster_id": "C12b45788"
@@ -6584,7 +6663,13 @@
     "미래에셋증권"
    ],
    "type": "신규 해킹 사고",
-   "figures": [],
+   "figures": [
+    {
+     "value": 39000,
+     "unit": "명",
+     "text": "3만9천여명"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-031",
    "cluster_id": "Cd74b2340"
@@ -6600,7 +6685,13 @@
     "미래에셋증권"
    ],
    "type": "보안 정책",
-   "figures": [],
+   "figures": [
+    {
+     "value": 39000,
+     "unit": "명",
+     "text": "3만9천여명"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-031",
    "cluster_id": "Cbbfc22fc"
@@ -6616,7 +6707,18 @@
     "미래에셋증권"
    ],
    "type": "신규 해킹 사고",
-   "figures": [],
+   "figures": [
+    {
+     "value": 800,
+     "unit": "명",
+     "text": "800여명"
+    },
+    {
+     "value": 35000,
+     "unit": "명",
+     "text": "3만5천여명"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-031",
    "cluster_id": "Cd74b2340"
@@ -6689,7 +6791,13 @@
     "미래에셋증권"
    ],
    "type": "신규 해킹 사고",
-   "figures": [],
+   "figures": [
+    {
+     "value": 39000,
+     "unit": "명",
+     "text": "3만9000여명"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-031",
    "cluster_id": "Cd74b2340"
@@ -6712,9 +6820,9 @@
      "text": "3800명"
     },
     {
-     "value": 5000,
+     "value": 35000,
      "unit": "명",
-     "text": "5000명"
+     "text": "3만 5000명"
     }
    ],
    "feed": "google_news",
@@ -7744,9 +7852,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 8000,
+     "value": 38000,
      "unit": "건",
-     "text": "8000건"
+     "text": "3만8000건"
     }
    ],
    "feed": "google_news",
@@ -7788,9 +7896,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 8000,
+     "value": 38000,
      "unit": "명",
-     "text": "8000명"
+     "text": "3만8000명"
     }
    ],
    "feed": "google_news",
@@ -8187,7 +8295,13 @@
     "대신증권"
    ],
    "type": "피해 규모 확인",
-   "figures": [],
+   "figures": [
+    {
+     "value": 38000,
+     "unit": "건",
+     "text": "3만8천여건"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-026",
    "cluster_id": "C02a1ed9c"
@@ -9141,7 +9255,13 @@
     "새마을금고중앙회"
    ],
    "type": "신규 해킹 사고",
-   "figures": [],
+   "figures": [
+    {
+     "value": 400,
+     "unit": "명",
+     "text": "400여명"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-019",
    "cluster_id": "C94dd6f30"
@@ -11741,9 +11861,9 @@
    "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 5000,
+     "value": 25000,
      "unit": "명",
-     "text": "5000명"
+     "text": "2만5000명"
     }
    ],
    "feed": "google_news",
@@ -11821,9 +11941,9 @@
    "type": "금융당국 조사",
    "figures": [
     {
-     "value": 5000,
+     "value": 25000,
      "unit": "명",
-     "text": "5천명"
+     "text": "2만5천명"
     }
    ],
    "feed": "google_news",
@@ -11919,9 +12039,9 @@
    "type": "금융당국 조사",
    "figures": [
     {
-     "value": 5000,
+     "value": 25000,
      "unit": "명",
-     "text": "5천명"
+     "text": "2만5천명"
     }
    ],
    "feed": "google_news",
@@ -11979,7 +12099,13 @@
     "KB국민은행"
    ],
    "type": "피해 규모 확인",
-   "figures": [],
+   "figures": [
+    {
+     "value": 100,
+     "unit": "명",
+     "text": "100여명"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-011",
    "cluster_id": "Cef8b3bc8"
@@ -11997,9 +12123,9 @@
    "type": "고객 보상",
    "figures": [
     {
-     "value": 5000,
+     "value": 25000,
      "unit": "명",
-     "text": "5000명"
+     "text": "2만5000명"
     }
    ],
    "feed": "google_news",
@@ -12251,7 +12377,13 @@
    "published": "2026-08-09T16:00+09:00",
    "companies": [],
    "type": "피해 규모 확인",
-   "figures": [],
+   "figures": [
+    {
+     "value": 460000,
+     "unit": "건",
+     "text": "46만여건"
+    }
+   ],
    "feed": "google_news",
    "incident_id": null,
    "cluster_id": "Cf2f2de43"
@@ -12497,7 +12629,13 @@
     "우리은행"
    ],
    "type": "피해 규모 확인",
-   "figures": [],
+   "figures": [
+    {
+     "value": 17000,
+     "unit": "건",
+     "text": "1만7천여건"
+    }
+   ],
    "feed": "google_news",
    "incident_id": "HW-2026-001",
    "cluster_id": "C56b94aca"
@@ -12515,9 +12653,9 @@
    "type": "고객 보상",
    "figures": [
     {
-     "value": 7551,
+     "value": 17551,
      "unit": "건",
-     "text": "7551건"
+     "text": "1만7551건"
     }
    ],
    "feed": "google_news",
@@ -12537,9 +12675,9 @@
    "type": "피해 규모 확인",
    "figures": [
     {
-     "value": 7551,
+     "value": 17551,
      "unit": "건",
-     "text": "7551건"
+     "text": "1만7551건"
     }
    ],
    "feed": "google_news",
@@ -13613,7 +13751,13 @@
    "published": "2025-09-25T16:00+09:00",
    "companies": [],
    "type": "보안 정책",
-   "figures": [],
+   "figures": [
+    {
+     "value": 340,
+     "unit": "건",
+     "text": "340여건"
+    }
+   ],
    "feed": "google_news",
    "incident_id": null,
    "cluster_id": "Cae115101"
@@ -14169,7 +14313,13 @@
    "published": "2025-05-20T16:00+09:00",
    "companies": [],
    "type": "보안 정책",
-   "figures": [],
+   "figures": [
+    {
+     "value": 1000,
+     "unit": "명",
+     "text": "1천여명"
+    }
+   ],
    "feed": "google_news",
    "incident_id": null,
    "cluster_id": "C6c965384"
@@ -14458,28 +14608,17 @@
  "updated": "2026-12-24T12:20:30+09:00",
  "clusters": [
   {
-   "id": "Cc5c94b5a",
-   "incident_id": null,
-   "type": "보안 정책",
-   "members": [
-    "b804bbd570c9"
-   ],
-   "first": "2026-12-24T11:32+09:00",
-   "last": "2026-12-24T11:32+09:00",
-   "head_title": "은행연합회도 해킹에 뚫려…주민번호 등 대출모집인 5만9000명 정보유출"
-  },
-  {
-   "id": "C75b7a2f1",
-   "incident_id": null,
-   "type": "보안 정책",
+   "id": "C0a5ca71f",
+   "incident_id": "HW-2026-102",
+   "type": "신규 해킹 사고",
    "members": [
     "a7a3360d4bda",
     "05c6d5cc7639",
-    "f85b1e6704b7"
+    "f85b1e6704b7",
+    "b804bbd570c9"
    ],
    "first": "2026-12-24T11:11+09:00",
-   "last": "2026-12-24T11:30+09:00",
-   "head_title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출"
+   "last": "2026-12-24T11:32+09:00"
   },
   {
    "id": "C87feb4fa",

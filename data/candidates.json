@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "key": "chg|HW-2026-040|240",
+   "kind": "피해 규모 변경 후보",
+   "company": "금융투자협회",
+   "incident_id": "HW-2026-040",
+   "current": 16,
+   "reported": 240,
+   "status": "pending",
+   "created": "2026-12-24T13:43+09:00",
+   "articles": [
+    {
+     "id": "94872c784676",
+     "title": "거래소·금투협 잇단 해킹…각각 240여명·16명 정보 유출(종합 2보)",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFN3hZQTllUlVsajBUNUY2d1ZXU01sNWlEQVJUS0RjaWx2VWk2YUZMa3JLVnBsbG5nbHB0TmlNbXJTUnFwcTJmOFVDYnJ5N3R5LTRrMFpaNVhDbVRaaGxz?oc=5",
+     "published": "2026-11-30T18:35+09:00"
+    }
+   ]
+  },
+  {
    "key": "new|토스증권|2026-52",
    "kind": "신규 사고 후보",
    "company": "토스증권",
