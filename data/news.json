@@ -2607,14 +2607,14 @@
    "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 600,
+     "value": 1600,
      "unit": "명",
-     "text": "600명"
+     "text": "1천600명"
     }
    ],
    "feed": "publisher_rss",
-   "incident_id": "HW-2026-078",
-   "cluster_id": "Ccc9fba77"
+   "incident_id": null,
+   "cluster_id": "Cb3148830"
   },
   {
    "id": "177ad04c4757",
@@ -4516,9 +4516,9 @@
    "type": "추가 피해 발생",
    "figures": [
     {
-     "value": 800,
+     "value": 2800,
      "unit": "명",
-     "text": "800여명"
+     "text": "2천800여명"
     }
    ],
    "feed": "publisher_rss",
@@ -5179,9 +5179,9 @@
    "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 102,
+     "value": 5102,
      "unit": "명",
-     "text": "102명"
+     "text": "5천102명"
     }
    ],
    "feed": "google_news",
@@ -5224,9 +5224,9 @@
    "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 102,
+     "value": 5102,
      "unit": "명",
-     "text": "102명"
+     "text": "5천102명"
     }
    ],
    "feed": "google_news",
@@ -5246,9 +5246,9 @@
    "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 102,
+     "value": 5102,
      "unit": "명",
-     "text": "102명"
+     "text": "5천102명"
     }
    ],
    "feed": "google_news",
@@ -6709,9 +6709,9 @@
    "type": "신규 해킹 사고",
    "figures": [
     {
-     "value": 800,
+     "value": 3800,
      "unit": "명",
-     "text": "800여명"
+     "text": "3천800여명"
     },
     {
      "value": 35000,
@@ -12755,6 +12755,11 @@
      "value": 2500000000,
      "unit": "원",
      "text": "25억원"
+    },
+    {
+     "value": 790000000,
+     "unit": "원",
+     "text": "7억9천만원"
     }
    ],
    "feed": "google_news",
@@ -13675,9 +13680,9 @@
    "type": "과징금 및 제재",
    "figures": [
     {
-     "value": 20000000,
+     "value": 120000000,
      "unit": "원",
-     "text": "2000만원"
+     "text": "1억2000만원"
     }
    ],
    "feed": "google_news",
@@ -13785,9 +13790,9 @@
      "text": "24건"
     },
     {
-     "value": 1900000,
+     "value": 11900000,
      "unit": "원",
-     "text": "190만원"
+     "text": "1천190만원"
     }
    ],
    "feed": "google_news",
@@ -15611,14 +15616,15 @@
    "head_title": "전자금융·온투업 해킹 47건에 60억 탈취…보안 강화"
   },
   {
-   "id": "Ccc9fba77",
-   "incident_id": "HW-2026-078",
+   "id": "Cb3148830",
+   "incident_id": null,
    "type": "신규 해킹 사고",
    "members": [
     "d29b41958825"
    ],
    "first": "2026-12-10T17:00+09:00",
-   "last": "2026-12-10T17:00+09:00"
+   "last": "2026-12-10T17:00+09:00",
+   "head_title": "한국은행 \"충남 20대 인구 연평균 1천600명 수도권 등으로 유출\""
   },
   {
    "id": "Cd811d2d1",

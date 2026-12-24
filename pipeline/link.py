@@ -19,8 +19,17 @@ def _date(s):
     return dt.date.fromisoformat(s[:10]) if s else None
 
 
+def population_flow(title):
+    """지역 인구의 순유출은 금융회사 정보 유출 피해가 아니다."""
+    return ("인구" in title and "유출" in title
+            and any(w in title for w in ("수도권", "지방", "지역", "순유출"))
+            and not any(w in title for w in ("정보", "해킹", "침해", "탈취", "랜섬웨어")))
+
+
 def incident_for(article, incidents):
     """기사에 나온 회사의 사고 중, 기사 날짜 이전(공개 3일 전부터)에 공개된 가장 최근 사고."""
+    if population_flow(article.get("title", "")):
+        return None
     d = _date(article.get("published"))
     best = None
     for inc in incidents:
@@ -91,7 +100,7 @@ def make_candidates(articles, incidents, store):
     inc_by_id = {i["id"]: i for i in incidents}
     cutoff = (now_kst() - dt.timedelta(days=60)).date().isoformat()
     for a in articles:
-        if (a.get("published") or "") < cutoff or a.get("dup_of"):
+        if (a.get("published") or "") < cutoff or a.get("dup_of") or population_flow(a.get("title", "")):
             continue
         cand = None
         if not a.get("incident_id") and a.get("companies") and a["type"] in ("신규 해킹 사고", "피해 규모 확인", "추가 피해 발생", "금융당국 조사"):
@@ -100,8 +109,13 @@ def make_candidates(articles, incidents, store):
         elif a.get("incident_id"):
             inc = inc_by_id[a["incident_id"]]
             cur = (inc["damage"].get("people") or {}).get("current")
-            for f in a.get("figures", []):
-                if f["unit"] == "명" and cur and f["value"] > cur * 1.05 and f["value"] >= 100:
+            # 기관별 수치가 섞인 제목을 단일 기관의 피해로 제안하지 않는다.
+            title = a.get("title", "")
+            figures = [f for f in a.get("figures", []) if f["unit"] == "명"]
+            if len(figures) > 1 and ("각각" in title or len(a.get("companies", [])) > 1):
+                continue
+            for f in figures:
+                if cur and f["value"] > cur * 1.05 and f["value"] >= 100:
                     cand = {"key": f"chg|{inc['id']}|{f['value']}", "kind": "피해 규모 변경 후보", "company": inc["company"],
                             "incident_id": inc["id"], "current": cur, "reported": f["value"]}
                     break

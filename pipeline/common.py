@@ -11,6 +11,7 @@ import json
 import pathlib
 import re
 import urllib.request
+from decimal import Decimal
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -327,25 +328,46 @@ def is_relevant(title: str) -> bool:
     return any(w in title for w in FIN_WORDS)
 
 
-_NUM_RE = re.compile(r"(?:(\d[\d,.]*)\s*만\s*)?(\d[\d,.]*)\s*(만|천|억)?\s*(?:여\s*)?(명|건|원)")
+_DIGITS = r"(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?"
+_NUM_RE = re.compile(
+    rf"(?<![\d.])({_DIGITS}(?:\s*[억만천백십](?:\s*{_DIGITS})?)*)\s*여?\s*(명|건|원)"
+)
+_MAJOR = {"억": 10**8, "만": 10**4}
+_MINOR = {"천": 1000, "백": 100, "십": 10}
+
+
+def _amount(raw: str) -> int | None:
+    """큰 단위 사이의 수를 먼저 계산한다. 5만9천 = 50000 + 9000, 3천만원 = 3000 × 10000원."""
+    total = group = 0
+    last_major, last_minor = 10**16, 10000
+    n = None
+    for word in re.findall(r"\d+(?:\.\d+)?|[억만천백십]", raw.replace(",", "")):
+        if word in _MINOR:
+            scale = _MINOR[word]
+            if scale >= last_minor:
+                return None
+            group += (1 if n is None else n) * scale
+            last_minor, n = scale, None
+        elif word in _MAJOR:
+            scale = _MAJOR[word]
+            if scale >= last_major or (not group and n is None):
+                return None
+            total += (group + (n or 0)) * scale
+            group, n, last_minor, last_major = 0, None, 10000, scale
+        else:
+            n = Decimal(word)
+    total += group + (n or 0)
+    return int(total) if total == int(total) else None
 
 
 def extract_figures(title: str) -> list[dict]:
     """제목 속 수치(명·건·원)를 뽑는다. 후보 판단용일 뿐 확정값으로 쓰지 않는다."""
     out = []
-    for m in _NUM_RE.finditer(title.replace(" 만", "만")):
-        high, raw, mul, unit = m.groups()
-        try:
-            v = float(raw.replace(",", ""))
-        except ValueError:
-            continue
-        v *= {"만": 1e4, "천": 1e3, "억": 1e8, None: 1}[mul]
-        if high:
-            try:
-                v += float(high.replace(",", "")) * 1e4
-            except ValueError:
-                continue
-        out.append({"value": int(v), "unit": unit, "text": m.group(0)})
+    for m in _NUM_RE.finditer(title):
+        raw, unit = m.groups()
+        value = _amount(raw)
+        if value is not None:
+            out.append({"value": value, "unit": unit, "text": m.group(0)})
     return out
 
 
