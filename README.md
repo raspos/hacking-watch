@@ -10,6 +10,12 @@ databrew WATCH 시리즈 — 대한민국 금융권 해킹·정보유출 사고 
 
 ## 자동 갱신
 `.github/workflows/update.yml` — 한국시간 08:17·12:17·18:17·23:17 수집 → 연결 → 빌드 → 수집 자료 커밋 → Pages 배포. 화면용 산출물(site/data, site/downloads, rss.xml, sitemap.xml)은 저장소에 두지 않고 매번 Actions에서 만든다. 푸시는 빌드·배포만.
+정기 Google 뉴스 검색은 1회 최대 36개를 2초 간격으로 조회한다. 3일 매체 검색 9개와 7일 기업 후속 검색 27개를 순환한다. 매체 검색 16개는 정상 실행 2회에, 기업 101개는 4회에 한 바퀴 돈다. 실행 지연이나 제한으로 관측 공백이 생길 수 있다. 이전에 확인한 기사와 검토 기록은 유지한다.
+
+HTTP 429·401·403 또는 Retry-After를 받거나 같은 원천의 요청이 연속 2회 실패하면 그 원천의 남은 요청을 중단한다. 다른 원천은 별도로 처리한다. 같은 실행 안에서는 재시도하지 않는다. 다음 예약도 최초 6시간, 반복 12시간, 이후 24시간과 서버가 지정한 시간 중 더 긴 대기 시간을 준수한다. 재개 후 정상 수집하면 해당 원천의 보류를 해제한다. 인증 오류는 운영자가 권한을 확인한다.
+
+`data/runlog.json`의 `queries`는 계획한 Google 검색 수, `attempts`는 원천별 실제 시도 수, `holds`는 원천별 보류 사유와 재개 하한, `google_cursor`는 다음 순환 위치다. 보류 중에도 `errors`에 기록해 전체 성공으로 판정하지 않는다.
+
 사고 DB(incidents.json)는 자동으로 고치지 않는다. 새 사고·피해 규모 변화로 보이는 기사는 검토 대기에 올라간다.
 
 GitHub Actions는 예약 실행이 지연되거나 누락될 수 있어 정각을 피해서 예약한다([공식 안내](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)). 예약 시각은 실행 보장 시각이 아니다.
