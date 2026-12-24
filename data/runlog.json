@@ -1,6 +1,34 @@
 {
  "runs": [
   {
+   "started": "2026-12-24T12:19:41+09:00",
+   "finished": "2026-12-24T12:20:30+09:00",
+   "mode": "regular",
+   "queries": 36,
+   "google_cursor": 20,
+   "attempts": {
+    "www.yna.co.kr": 3,
+    "www.newsis.com": 3,
+    "news.google.com": 20
+   },
+   "holds": {
+    "news.google.com": {
+     "until": "2026-12-24T18:20:30.142609+09:00",
+     "streak": 1,
+     "reason": "HTTP 429"
+    }
+   },
+   "fetched": 68,
+   "added": 6,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:OK저축은행 해킹 OR 유출 when:7d",
+     "msg": "HTTPError 429"
+    }
+   ]
+  },
+  {
    "started": "2026-12-24T01:40:12+09:00",
    "finished": "2026-12-24T01:42:51+09:00",
    "mode": "regular",

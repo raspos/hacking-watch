@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "key": "new|토스증권|2026-52",
+   "kind": "신규 사고 후보",
+   "company": "토스증권",
+   "status": "pending",
+   "created": "2026-12-24T12:20+09:00",
+   "articles": [
+    {
+     "id": "319c1b3ee37b",
+     "title": "토스증권 보안기술팀, 해킹방어 대회 상금 600만원 전액 기부",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261224_0003922642",
+     "published": "2026-12-24T10:40+09:00"
+    }
+   ]
+  },
+  {
    "key": "new|현대차증권|2026-52",
    "kind": "신규 사고 후보",
    "company": "현대차증권",

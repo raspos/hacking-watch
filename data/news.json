@@ -1,6 +1,125 @@
 {
  "articles": [
   {
+   "id": "b804bbd570c9",
+   "title": "은행연합회도 해킹에 뚫려…주민번호 등 대출모집인 5만9000명 정보유출",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261224_0003922819",
+   "url_kind": "original",
+   "published": "2026-12-24T11:32+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 9000,
+     "unit": "명",
+     "text": "9000명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cc5c94b5a"
+  },
+  {
+   "id": "f85b1e6704b7",
+   "title": "은행연합회 해킹에 5만9천명 정보 유출…주민번호 포함(종합)",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261224070551002",
+   "url_kind": "original",
+   "published": "2026-12-24T11:30+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 9000,
+     "unit": "명",
+     "text": "9천명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C75b7a2f1"
+  },
+  {
+   "id": "05c6d5cc7639",
+   "title": "[속보]은행연합회도 해킹에 뚫려…대출모집인 5만9000명 정보 유출",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261224_0003922778",
+   "url_kind": "original",
+   "published": "2026-12-24T11:16+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 9000,
+     "unit": "명",
+     "text": "9000명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C75b7a2f1"
+  },
+  {
+   "id": "a7a3360d4bda",
+   "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261224070500002",
+   "url_kind": "original",
+   "published": "2026-12-24T11:11+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 9000,
+     "unit": "명",
+     "text": "9천명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C75b7a2f1"
+  },
+  {
+   "id": "319c1b3ee37b",
+   "title": "토스증권 보안기술팀, 해킹방어 대회 상금 600만원 전액 기부",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261224_0003922642",
+   "url_kind": "original",
+   "published": "2026-12-24T10:40+09:00",
+   "companies": [
+    "토스증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 6000000,
+     "unit": "원",
+     "text": "600만원"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C87feb4fa"
+  },
+  {
+   "id": "61c6e8ce9877",
+   "title": "[게시판] 토스증권, 금융보안원 해킹방어 대회 상금 전액 아동시설에 기부",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261224055800008",
+   "url_kind": "original",
+   "published": "2026-12-24T10:19+09:00",
+   "companies": [
+    "금융보안원",
+    "토스증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-032",
+   "cluster_id": "C71ad5053"
+  },
+  {
    "id": "6a77f864e4c9",
    "title": "한국신용카드결제 해킹으로 고객 카드번호 유출…병원도 피해",
    "outlet": "연합뉴스",
@@ -14336,8 +14455,53 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-24T01:42:51+09:00",
+ "updated": "2026-12-24T12:20:30+09:00",
  "clusters": [
+  {
+   "id": "Cc5c94b5a",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "b804bbd570c9"
+   ],
+   "first": "2026-12-24T11:32+09:00",
+   "last": "2026-12-24T11:32+09:00",
+   "head_title": "은행연합회도 해킹에 뚫려…주민번호 등 대출모집인 5만9000명 정보유출"
+  },
+  {
+   "id": "C75b7a2f1",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "a7a3360d4bda",
+    "05c6d5cc7639",
+    "f85b1e6704b7"
+   ],
+   "first": "2026-12-24T11:11+09:00",
+   "last": "2026-12-24T11:30+09:00",
+   "head_title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출"
+  },
+  {
+   "id": "C87feb4fa",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "319c1b3ee37b"
+   ],
+   "first": "2026-12-24T10:40+09:00",
+   "last": "2026-12-24T10:40+09:00",
+   "head_title": "토스증권 보안기술팀, 해킹방어 대회 상금 600만원 전액 기부"
+  },
+  {
+   "id": "C71ad5053",
+   "incident_id": "HW-2026-032",
+   "type": "신규 해킹 사고",
+   "members": [
+    "61c6e8ce9877"
+   ],
+   "first": "2026-12-24T10:19+09:00",
+   "last": "2026-12-24T10:19+09:00"
+  },
   {
    "id": "C5764666c",
    "incident_id": null,
