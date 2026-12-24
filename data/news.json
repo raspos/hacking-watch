@@ -1,6 +1,136 @@
 {
  "articles": [
   {
+   "id": "84f5ba9cdbdd",
+   "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261224170700002",
+   "url_kind": "original",
+   "published": "2026-12-24T20:15+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C5e31edce"
+  },
+  {
+   "id": "0005600574ca",
+   "title": "KB금융, 최고포용금융책임자 지정…정보보호 조직도 강화",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261224150100002",
+   "url_kind": "original",
+   "published": "2026-12-24T17:16+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cd7dea4ed"
+  },
+  {
+   "id": "a802d85574e0",
+   "title": "지방이전 상호금융, 반대 투쟁 \"민간조합 자율성 침해\"(종합)",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261224081151002",
+   "url_kind": "original",
+   "published": "2026-12-24T15:14+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C0f2d334a"
+  },
+  {
+   "id": "a3982a67beb1",
+   "title": "은행연합회 해킹에 대출모집인 5만9000여명 정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sTExyemhZUEpwRVRBd0YtQTZ4dEFjQTRZRVNYMVhEVHNpN0tkVzVqekh2cG1CZ0NhNzAtVE1OR3hwd3hGTjBUdmhMMA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-24T14:43+09:00",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 59000,
+     "unit": "명",
+     "text": "5만9000여명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-102",
+   "cluster_id": "C0a5ca71f"
+  },
+  {
+   "id": "179354c74c29",
+   "title": "은행연합회도 개인정보 유출…대출모집인 5만9000여명",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83aHhEMXRVVzFQUzhhdzFQdC1jQlVTb0J6d1FJUGhlMUVvVWhUTDR3Y3Y2VXNVX0VlNDZVNVByYTU1SzlpaE8zazFFVQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-24T14:43+09:00",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 59000,
+     "unit": "명",
+     "text": "5만9000여명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-102",
+   "cluster_id": "C0a5ca71f"
+  },
+  {
+   "id": "c22f7ee71a73",
+   "title": "현대카드 84만건 유출, 10년 전 외주 '개발 오류'가 불렀다",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4aEQ1N0V0My1jN1FCVmFLeUplS1Nwd2NwaGxvUy03Q0E1aE1vaUliYW5iQ1R3ODUwTDgxRF9RYThQVFVRRXpwa3pRanFJM1VVVUtVRzlOWFJOT3FmTmtLWTFn?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-24T13:15+09:00",
+   "companies": [
+    "현대카드"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 840000,
+     "unit": "건",
+     "text": "84만건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-046",
+   "cluster_id": "C2cc8bf70"
+  },
+  {
+   "id": "ed965e3904dc",
+   "title": "협회도 줄줄이 해킹…금융권 '맏형' 은행연합회서 5.9만명 정보 유출(종합)",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUd0ZVZXA0WGFIWVVOdkthMTVITXFhbTNPMXZrcEJyWU1iSDZNRGRkSmxfdEFWMHdyZDVObVdBRmFzOS1zR2VUejF5Y0NPSmM5bmo2REEzOTRqaGdGNExwZTB3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-24T11:50+09:00",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 59000,
+     "unit": "명",
+     "text": "5.9만명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-102",
+   "cluster_id": "C9dea81e1"
+  },
+  {
    "id": "b804bbd570c9",
    "title": "은행연합회도 해킹에 뚫려…주민번호 등 대출모집인 5만9000명 정보유출",
    "outlet": "뉴시스",
@@ -41,6 +171,51 @@
     }
    ],
    "feed": "publisher_rss",
+   "incident_id": "HW-2026-102",
+   "cluster_id": "C9dea81e1",
+   "dup_of": "ed4af240bb24"
+  },
+  {
+   "id": "ed4af240bb24",
+   "title": "은행연합회 해킹에 대출모집인 5.9만명 정보 유출…주민번호 포함",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxYUxramRYWjJwXzNQOVBxRkdBZEhneWZGTEsyaVo3Yk9Tcl9IaXZ5aHVBM0NOUnRGVGpCVHgzRmNJd2trcmhZakN6TUhsa0tBaWk1V2JUZWNjRnNBdTZWanZB?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-24T11:18+09:00",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 59000,
+     "unit": "명",
+     "text": "5.9만명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-102",
+   "cluster_id": "C9dea81e1"
+  },
+  {
+   "id": "412970b429bc",
+   "title": "주민번호·휴대전화번호까지…은행연합회 해킹에 5만9000명 정보 유출",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SNUdEdXdYdHhEUXRaVHQ2UUQtVjNXS1d4OGltSU9BRjJNOFZEOU53YWxIbWE3eUN0YWl3aU85TEVFZ1JPamtpZVJfVzhYeVhybnNwYmpn?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-24T11:18+09:00",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 59000,
+     "unit": "명",
+     "text": "5만9000명"
+    }
+   ],
+   "feed": "google_news",
    "incident_id": "HW-2026-102",
    "cluster_id": "C0a5ca71f"
   },
@@ -89,6 +264,28 @@
    "cluster_id": "C0a5ca71f"
   },
   {
+   "id": "3a6da951ea3d",
+   "title": "[속보] 은행연합회도 털렸다…대출모집인 5만 9000여명 정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4ZHVTeV9Yajc0Q3VQMUJQbWh0amQ0dlF2STV5emstazQxcmMwWWp3bTZvTXpwT2o5WFlBZ1laOGliYUZpVWZIV1RPZE5sVE81ekZWSGp0enc5bVRTeG1mZFp3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-24T11:11+09:00",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 59000,
+     "unit": "명",
+     "text": "5만 9000여명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-102",
+   "cluster_id": "C0a5ca71f"
+  },
+  {
    "id": "319c1b3ee37b",
    "title": "토스증권 보안기술팀, 해킹방어 대회 상금 600만원 전액 기부",
    "outlet": "뉴시스",
@@ -107,6 +304,28 @@
     }
    ],
    "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C87feb4fa"
+  },
+  {
+   "id": "4e0bac7817d2",
+   "title": "토스증권 보안팀, 해킹방어 대회 상금 600만 원 전액 기부",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EanNFOHdDOHNQUHlWeVk0V19lX0xOX3FYMHF6QmtVRjNxUkQxSWpEQ181c2trZFR6d3g1Ni1EYWVZRjRqN0tvQnRpWFluTGE1U0d1V3VDQUI5SEJPaGRz?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-24T10:40+09:00",
+   "companies": [
+    "토스증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 6000000,
+     "unit": "원",
+     "text": "600만 원"
+    }
+   ],
+   "feed": "google_news",
    "incident_id": null,
    "cluster_id": "C87feb4fa"
   },
@@ -410,10 +629,38 @@
    "cluster_id": "C388a74cd"
   },
   {
+   "id": "fb5282e1433d",
+   "title": "이찬진 금융감독원장, 민생침해 불법대응 업무협약식 발언",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Hem5YNWtLUFF3NGpKejJuUTZVaVdtVS1mMGt4X0xXM043Nk84dnE3QXJRdFNsZWtXdi15LU54MUt3T0NqVC1tYlBMUQ?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T09:48+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C388a74cd"
+  },
+  {
    "id": "3a1e4c87bcd2",
    "title": "경제·금융분야 4개 기관 민생침해 불법대응 업무협약",
    "outlet": "뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FTTR6WHE5d0lfSWNZeVgyUzU0bTA3Q0hzR2M0Unk3c0tGRnFuNUFfSWEwRVNmNnoxN3lXV0hDNEYwSTZTM0hIcnNWOA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-22T09:28+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cb48606aa"
+  },
+  {
+   "id": "7335b6026ac2",
+   "title": "경제·금융분야 4개 기관 민생침해 불법대응 MOU",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FNEsyanFzTFVaWENmM3R4SzJ2Nm9UczdaeENTczVNOVlRbFhGaFhqUUxwOWUtTDl3cVk1UzlOa1RWUng1ZmpncFhaNA?oc=5",
    "url_kind": "google_redirect",
    "published": "2026-12-22T09:28+09:00",
    "companies": [],
@@ -14610,27 +14857,85 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-24T12:20:30+09:00",
+ "updated": "2026-12-25T01:34:32+09:00",
  "clusters": [
+  {
+   "id": "C5e31edce",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "84f5ba9cdbdd"
+   ],
+   "first": "2026-12-24T20:15+09:00",
+   "last": "2026-12-24T20:15+09:00",
+   "head_title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹"
+  },
+  {
+   "id": "Cd7dea4ed",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "0005600574ca"
+   ],
+   "first": "2026-12-24T17:16+09:00",
+   "last": "2026-12-24T17:16+09:00",
+   "head_title": "KB금융, 최고포용금융책임자 지정…정보보호 조직도 강화"
+  },
+  {
+   "id": "C0f2d334a",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "a802d85574e0"
+   ],
+   "first": "2026-12-24T15:14+09:00",
+   "last": "2026-12-24T15:14+09:00",
+   "head_title": "지방이전 상호금융, 반대 투쟁 \"민간조합 자율성 침해\"(종합)"
+  },
   {
    "id": "C0a5ca71f",
    "incident_id": "HW-2026-102",
    "type": "신규 해킹 사고",
    "members": [
     "a7a3360d4bda",
+    "3a6da951ea3d",
     "05c6d5cc7639",
-    "f85b1e6704b7",
-    "b804bbd570c9"
+    "412970b429bc",
+    "b804bbd570c9",
+    "a3982a67beb1",
+    "179354c74c29"
    ],
    "first": "2026-12-24T11:11+09:00",
-   "last": "2026-12-24T11:32+09:00"
+   "last": "2026-12-24T14:43+09:00"
+  },
+  {
+   "id": "C2cc8bf70",
+   "incident_id": "HW-2026-046",
+   "type": "피해 규모 확인",
+   "members": [
+    "c22f7ee71a73"
+   ],
+   "first": "2026-12-24T13:15+09:00",
+   "last": "2026-12-24T13:15+09:00"
+  },
+  {
+   "id": "C9dea81e1",
+   "incident_id": "HW-2026-102",
+   "type": "피해 규모 확인",
+   "members": [
+    "ed4af240bb24",
+    "ed965e3904dc"
+   ],
+   "first": "2026-12-24T11:18+09:00",
+   "last": "2026-12-24T11:50+09:00"
   },
   {
    "id": "C87feb4fa",
    "incident_id": null,
    "type": "신규 해킹 사고",
    "members": [
-    "319c1b3ee37b"
+    "319c1b3ee37b",
+    "4e0bac7817d2"
    ],
    "first": "2026-12-24T10:40+09:00",
    "last": "2026-12-24T10:40+09:00",
@@ -14805,7 +15110,8 @@
    "incident_id": null,
    "type": "보안 정책",
    "members": [
-    "f5583e6a31d7"
+    "f5583e6a31d7",
+    "fb5282e1433d"
    ],
    "first": "2026-12-22T09:48+09:00",
    "last": "2026-12-22T09:48+09:00",
@@ -14816,7 +15122,8 @@
    "incident_id": null,
    "type": "보안 정책",
    "members": [
-    "3a1e4c87bcd2"
+    "3a1e4c87bcd2",
+    "7335b6026ac2"
    ],
    "first": "2026-12-22T09:28+09:00",
    "last": "2026-12-22T09:28+09:00",
