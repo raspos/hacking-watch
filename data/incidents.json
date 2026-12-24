@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-24",
  "schema": 1,
  "incidents": [
   {
@@ -7807,6 +7807,85 @@
    "notes": "",
    "legal_note": null,
    "breach_point": "공개 안 됨",
+   "no_leak": false
+  },
+  {
+   "id": "HW-2026-102",
+   "company": "은행연합회",
+   "sector": "금융인프라",
+   "group": "은행연합회",
+   "aliases": [
+    "전국은행연합회"
+   ],
+   "title": "대출모집인 조회 시스템 침해로 개인정보 유출",
+   "summary": "은행연합회는 12월 22일 이상 징후를 발견한 뒤 대출모집인 조회 시스템의 외부 침해로 약 5만9000명의 개인정보가 유출됐다고 24일 밝혔다. 유출 대상은 대출모집인이며 일반 은행 고객 수가 아니다. 일부 등록 심사 자료의 내용도 유출됐으며, 발표 당시 추가 피해는 확인되지 않았다.",
+   "dates": {
+    "occurred": null,
+    "intrusion_est": null,
+    "detected": "2026-12-22",
+    "reported": null,
+    "disclosed": "2026-12-24"
+   },
+   "damage": {
+    "people": {
+     "current": 59000,
+     "history": [
+      {
+       "date": "2026-12-24",
+       "value": 59000,
+       "kind": "최초 발표",
+       "note": "은행연합회 발표를 인용한 복수 보도: 대출모집인 5만9000여 명(근삿값).",
+       "approx": true
+      }
+     ]
+    },
+    "records": null,
+    "money_krw": null,
+    "downtime_hours": null
+   },
+   "data_types": [
+    "성명",
+    "주민등록번호",
+    "휴대전화번호",
+    "대출모집인 등록번호",
+    "계약 금융회사",
+    "일부 등록심사 증빙서류 기재사항"
+   ],
+   "attack_type": "미확인",
+   "attack_path": "대출모집인 조회 시스템",
+   "attacker": null,
+   "response": [
+    "관계기관 신고",
+    "대출모집인 개별 통지",
+    "추가 접근 차단"
+   ],
+   "authority": [],
+   "status": "피해 확인",
+   "verification": "공식 확인",
+   "sources": [
+    {
+     "title": "은행연합회 해킹사고…대출모집인 5만9천명 정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261224070500002",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "은행연합회, 해킹에 대출모집인 5만9000명 개인정보 유출",
+     "outlet": "인더스트리뉴스",
+     "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92208",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "은행연합회마저…해킹사고로 대출모집인 5만9000명 개인정보 유출",
+     "outlet": "아시아경제",
+     "url": "https://n.news.naver.com/article/277/0005860799?sid=101",
+     "date": "2026-12-24"
+    }
+   ],
+   "last_checked": "2026-12-24",
+   "notes": "회사 발표 인용 복수 언론 보도 기준. 회사 공지 원문 및 정확한 침입·신고일, 유출 건수는 확인하지 못함. 피해 인원은 약 5만9000명.",
+   "legal_note": null,
+   "breach_point": "부가·연계 서비스",
    "no_leak": false
   }
  ],

@@ -180,6 +180,7 @@ COMPANIES = [
     ("한국예탁결제원", "금융인프라", "예탁결제원", ["예탁결제원"]),
     ("금융결제원", "금융인프라", "금융결제원", []),
     ("금융보안원", "금융인프라", "금융보안원", []),
+    ("은행연합회", "금융인프라", "은행연합회", ["전국은행연합회"]),
     ("금융투자협회", "금융인프라", "금융투자협회", ["금투협"]),
     ("에프앤가이드", "금융인프라", "에프앤가이드", []),
     # 연쇄 침해로 새로 등장한 회사들
@@ -326,19 +327,24 @@ def is_relevant(title: str) -> bool:
     return any(w in title for w in FIN_WORDS)
 
 
-_NUM_RE = re.compile(r"(\d[\d,\.]*)\s*(만|천|억)?\s*(명|건|원)")
+_NUM_RE = re.compile(r"(?:(\d[\d,.]*)\s*만\s*)?(\d[\d,.]*)\s*(만|천|억)?\s*(?:여\s*)?(명|건|원)")
 
 
 def extract_figures(title: str) -> list[dict]:
     """제목 속 수치(명·건·원)를 뽑는다. 후보 판단용일 뿐 확정값으로 쓰지 않는다."""
     out = []
     for m in _NUM_RE.finditer(title.replace(" 만", "만")):
-        raw, mul, unit = m.groups()
+        high, raw, mul, unit = m.groups()
         try:
             v = float(raw.replace(",", ""))
         except ValueError:
             continue
         v *= {"만": 1e4, "천": 1e3, "억": 1e8, None: 1}[mul]
+        if high:
+            try:
+                v += float(high.replace(",", "")) * 1e4
+            except ValueError:
+                continue
         out.append({"value": int(v), "unit": unit, "text": m.group(0)})
     return out
 

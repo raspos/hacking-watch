@@ -32,7 +32,10 @@ class Companies(unittest.TestCase):
     def test_figures(self):
         f = extract_figures("롯데카드 297만명 유출…28만명은 CVC")
         self.assertEqual([x["value"] for x in f], [2970000, 280000])
-        self.assertEqual(extract_figures("우리은행 1만7551건")[0]["unit"], "건")
+        self.assertEqual(extract_figures("우리은행 1만7551건")[0], {"value":17551,"unit":"건","text":"1만7551건"})
+        for title in ("은행연합회 5만9000명 유출", "은행연합회 5만9천명 유출", "은행연합회 5만 9천여 명 유출"):
+            self.assertEqual(extract_figures(title)[0]["value"],59000)
+            self.assertEqual(find_companies(title),["은행연합회"])
 
 
 def fx_inc(iid, company, disclosed, people=None, money=None, verification="공식 확인", hist=None):
