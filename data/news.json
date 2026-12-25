@@ -101,6 +101,51 @@
    "cluster_id": "C0a5ca71f"
   },
   {
+   "id": "894cc331aedf",
+   "title": "은행연합회 해킹으로 5만9천명 정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MeU1YZWJ2elFjTjlMc0VtZ2QycUE5c1JKclA3ck1tSVVtcVhrdlNya2pCY1VjUGpJb2Nwc25VakJYYUFnZHpMUmJmRk84emFuX3pYOXlnalY2blXSAWBBVV95cUxPNVNyTzdmRGpyT29oMUVpU2JzN2VITDF4SE9rUlZRblp4NVQ2cGhDdE1SMjFDYmNFZ25VOExBTDlUZDRfU3lHT0JGcUNMOFVBNnZVeVJ2Q3BseDFwN1ExUTA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-24T14:14+09:00",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 59000,
+     "unit": "명",
+     "text": "5만9천명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-102",
+   "cluster_id": "C0a5ca71f"
+  },
+  {
+   "id": "60e671a8746b",
+   "title": "은행연합회 해킹에 5만9천명 정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90YlFYV0dCTmZjZDktM0U4bUk2ODY1VHQyeWdhTkpZY0kyVW0wV05FUlpPdWwtRGhjcHNxVl9vWTV5dzJUaXJyY294VUgzUkI5MEJpRXJ2SnE0QVpITjlVY9IBYEFVX3lxTE90YlFYV0dCTmZjZDktM0U4bUk2ODY1VHQyeWdhTkpZY0kyVW0wV05FUlpPdWwtRGhjcHNxVl9vWTV5dzJUaXJyY294VUgzUkI5MEJpRXJ2SnE0QVpITjlVYw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-24T14:13+09:00",
+   "companies": [
+    "은행연합회"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 59000,
+     "unit": "명",
+     "text": "5만9천명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": "HW-2026-102",
+   "dup_of": "ed4af240bb24",
+   "cluster_id": "C9dea81e1"
+  },
+  {
    "id": "c22f7ee71a73",
    "title": "현대카드 84만건 유출, 10년 전 외주 '개발 오류'가 불렀다",
    "outlet": "뉴스1",
@@ -14871,7 +14916,7 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-25T12:11:01+09:00",
+ "updated": "2026-12-25T19:40:50+09:00",
  "clusters": [
   {
    "id": "Cedafa960",
@@ -14927,6 +14972,7 @@
     "05c6d5cc7639",
     "412970b429bc",
     "b804bbd570c9",
+    "894cc331aedf",
     "a3982a67beb1",
     "179354c74c29"
    ],

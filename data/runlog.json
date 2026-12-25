@@ -1,6 +1,34 @@
 {
  "runs": [
   {
+   "started": "2026-12-25T19:40:00+09:00",
+   "finished": "2026-12-25T19:40:50+09:00",
+   "mode": "regular",
+   "queries": 36,
+   "google_cursor": 77,
+   "attempts": {
+    "www.yna.co.kr": 3,
+    "www.newsis.com": 3,
+    "news.google.com": 19
+   },
+   "holds": {
+    "news.google.com": {
+     "until": "2026-12-26T07:40:50.816363+09:00",
+     "streak": 2,
+     "reason": "HTTP 429"
+    }
+   },
+   "fetched": 35,
+   "added": 2,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:금융보안 site:yna.co.kr when:3d",
+     "msg": "HTTPError 429"
+    }
+   ]
+  },
+  {
    "started": "2026-12-25T12:10:54+09:00",
    "finished": "2026-12-25T12:11:01+09:00",
    "mode": "regular",
