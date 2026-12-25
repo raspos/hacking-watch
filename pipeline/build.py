@@ -249,6 +249,7 @@ def rss(incs, news_items):
 def sitemap(today):
     return ("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">"
             f"<url><loc>{BASE}</loc><lastmod>{today}</lastmod><changefreq>hourly</changefreq></url>"
+            f"<url><loc>{BASE}bank-federation.html</loc></url>"
             f"<url><loc>{BASE}rss.xml</loc><lastmod>{today}</lastmod></url></urlset>\n")
 
 
