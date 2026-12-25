@@ -142,8 +142,8 @@
    ],
    "feed": "google_news",
    "incident_id": "HW-2026-102",
-   "dup_of": "ed4af240bb24",
-   "cluster_id": "C9dea81e1"
+   "cluster_id": "C9dea81e1",
+   "dup_of": "ed4af240bb24"
   },
   {
    "id": "c22f7ee71a73",
@@ -14916,7 +14916,7 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-25T19:40:50+09:00",
+ "updated": "2026-12-26T04:53:30+09:00",
  "clusters": [
   {
    "id": "Cedafa960",
