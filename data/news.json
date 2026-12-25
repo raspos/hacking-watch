@@ -1,6 +1,20 @@
 {
  "articles": [
   {
+   "id": "991cda55a13d",
+   "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261224157700002",
+   "url_kind": "original",
+   "published": "2026-12-25T08:05+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cedafa960"
+  },
+  {
    "id": "84f5ba9cdbdd",
    "title": "서울대병원 환자 개인정보 유출…카드결제 위탁업체 해킹",
    "outlet": "연합뉴스",
@@ -14857,8 +14871,19 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-25T01:34:32+09:00",
+ "updated": "2026-12-25T12:11:01+09:00",
  "clusters": [
+  {
+   "id": "Cedafa960",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "991cda55a13d"
+   ],
+   "first": "2026-12-25T08:05+09:00",
+   "last": "2026-12-25T08:05+09:00",
+   "head_title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월"
+  },
   {
    "id": "C5e31edce",
    "incident_id": null,
