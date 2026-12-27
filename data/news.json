@@ -1,6 +1,98 @@
 {
  "articles": [
   {
+   "id": "3b7c0bd5ca0f",
+   "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261227055700017",
+   "url_kind": "original",
+   "published": "2026-12-27T19:01+09:00",
+   "companies": [
+    "비바리퍼블리카(토스)"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cddc78dfc"
+  },
+  {
+   "id": "81c28c498e58",
+   "title": "중수청, 법무부·한국거래소 등 5개 기관 해킹 사건 수사 착수",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yS1pfME1qaFVyQjJDQTJLcl9rTmFRc3Z5bnp5YklnNG9mdllyZnB2LUVXWE4xaGQtWFF2Q0dhMW4zU0h4eG1hMkY1a3o1V0ktUDNUeWJ3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-27T17:52+09:00",
+   "companies": [
+    "한국거래소"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-039",
+   "cluster_id": "Cd1b5a1df"
+  },
+  {
+   "id": "16da9f90b8d3",
+   "title": "토스, 美 보안업체 해킹에 2차 침해…임직원·제휴사 개인정보 유출",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VeFNtTlBDSkllaVQzdlFPdGtzNDRuU01RaThydnZzd1lPT3B3TXVXN3hVM2JPRm51QVVDTzY1UXVqdmdwNlNndkZ6Y1NGU3Vza2k1Y2xpcjlCVlRZR3kzalln?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-27T15:13+09:00",
+   "companies": [
+    "비바리퍼블리카(토스)"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C38af354a"
+  },
+  {
+   "id": "b5ec5cc68172",
+   "title": "보안 솔루션 업체 해킹에 토스도 '불똥'…임직원 개인정보 유출",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261227_0003924805",
+   "url_kind": "original",
+   "published": "2026-12-27T14:35+09:00",
+   "companies": [
+    "비바리퍼블리카(토스)"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cddc78dfc"
+  },
+  {
+   "id": "89e3a873e6cd",
+   "title": "美 최대 거래소 코인베이스, 성탄절 해킹으로 1천억대 자금 유출 추정",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NYVo0bkdvVUd2SFQ1NEc2b0liUU5mTEQ1MDRzd1lBSlJtOEMyUWRnVTI0eUx4QjUzcmlqUUZNY1RobHdDZDJsWWE0UVkxUGFYQjRzVUJGRG53Y0hzSE5HNmtR?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-27T13:47+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cde395346"
+  },
+  {
+   "id": "b825797a510f",
+   "title": "금융권 연쇄 해킹에…유럽도 미국도 '속수무책'",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RV0NOUERvRFV5UFVQU2pYNFg3VTBhV3lRVWIxZ1ozZXRKTnEzdDJrTjFZNUp4Y3Rrc0tkQUhTS201NmVKZVA1cGQySHE3TGg4anBjNnk2eDhka2fSAWBBVV95cUxNeXZ0NlJ1LTI1Ti1nbkpjZFlNTGFpU2RoV2x4Z3dOUzZYdllWQzkyTWZCdHhKVXNSaS1uRzV0T1FZUVM1eGpkeXY0Tks2cUtwNzZPbW1uQ3poeXVneDFSZDA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-26T08:36+09:00",
+   "companies": [],
+   "type": "해외 주요 해킹",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C721b1532"
+  },
+  {
    "id": "991cda55a13d",
    "title": "잇단 해킹에 달라진 기업들…사이버보험료 작년 연간 추월",
    "outlet": "연합뉴스",
@@ -14916,8 +15008,63 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-27T11:37:33+09:00",
+ "updated": "2026-12-27T19:24:22+09:00",
  "clusters": [
+  {
+   "id": "Cddc78dfc",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "b5ec5cc68172",
+    "3b7c0bd5ca0f"
+   ],
+   "first": "2026-12-27T14:35+09:00",
+   "last": "2026-12-27T19:01+09:00",
+   "head_title": "보안 솔루션 업체 해킹에 토스도 '불똥'…임직원 개인정보 유출"
+  },
+  {
+   "id": "Cd1b5a1df",
+   "incident_id": "HW-2026-039",
+   "type": "신규 해킹 사고",
+   "members": [
+    "81c28c498e58"
+   ],
+   "first": "2026-12-27T17:52+09:00",
+   "last": "2026-12-27T17:52+09:00"
+  },
+  {
+   "id": "C38af354a",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "16da9f90b8d3"
+   ],
+   "first": "2026-12-27T15:13+09:00",
+   "last": "2026-12-27T15:13+09:00",
+   "head_title": "토스, 美 보안업체 해킹에 2차 침해…임직원·제휴사 개인정보 유출"
+  },
+  {
+   "id": "Cde395346",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "89e3a873e6cd"
+   ],
+   "first": "2026-12-27T13:47+09:00",
+   "last": "2026-12-27T13:47+09:00",
+   "head_title": "美 최대 거래소 코인베이스, 성탄절 해킹으로 1천억대 자금 유출 추정"
+  },
+  {
+   "id": "C721b1532",
+   "incident_id": null,
+   "type": "해외 주요 해킹",
+   "members": [
+    "b825797a510f"
+   ],
+   "first": "2026-12-26T08:36+09:00",
+   "last": "2026-12-26T08:36+09:00",
+   "head_title": "금융권 연쇄 해킹에…유럽도 미국도 '속수무책'"
+  },
   {
    "id": "Cedafa960",
    "incident_id": null,

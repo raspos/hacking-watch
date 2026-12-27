@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "key": "new|비바리퍼블리카(토스)|2026-52",
+   "kind": "신규 사고 후보",
+   "company": "비바리퍼블리카(토스)",
+   "status": "pending",
+   "created": "2026-12-27T19:24+09:00",
+   "articles": [
+    {
+     "id": "3b7c0bd5ca0f",
+     "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261227055700017",
+     "published": "2026-12-27T19:01+09:00"
+    },
+    {
+     "id": "16da9f90b8d3",
+     "title": "토스, 美 보안업체 해킹에 2차 침해…임직원·제휴사 개인정보 유출",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9VeFNtTlBDSkllaVQzdlFPdGtzNDRuU01RaThydnZzd1lPT3B3TXVXN3hVM2JPRm51QVVDTzY1UXVqdmdwNlNndkZ6Y1NGU3Vza2k1Y2xpcjlCVlRZR3kzalln?oc=5",
+     "published": "2026-12-27T15:13+09:00"
+    },
+    {
+     "id": "b5ec5cc68172",
+     "title": "보안 솔루션 업체 해킹에 토스도 '불똥'…임직원 개인정보 유출",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261227_0003924805",
+     "published": "2026-12-27T14:35+09:00"
+    }
+   ]
+  },
+  {
    "key": "chg|HW-2026-040|240",
    "kind": "피해 규모 변경 후보",
    "company": "금융투자협회",
