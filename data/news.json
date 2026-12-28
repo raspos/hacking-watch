@@ -1,6 +1,169 @@
 {
  "articles": [
   {
+   "id": "6591ae2456f4",
+   "title": "교보증권, 992명 개인정보 유출…긴급 보안 조치",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261228_0003926613",
+   "url_kind": "original",
+   "published": "2026-12-28T20:07+09:00",
+   "companies": [
+    "교보증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 992,
+     "unit": "명",
+     "text": "992명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cdeee63e1"
+  },
+  {
+   "id": "768cae37ca79",
+   "title": "[단독] AI 해킹에 중국 은행권 비상…기업 자금 수백만 위안 털렸다｜Global Money Club",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKM3ZMUXBIeFd6cHM5M3czVmxYNG9rUXhFclJDTEtNZ1h3SUZuS0JwaTRJbjNfUnRfbWJrLTl3NTI0SVpyRHZ5U213M0VDN0VhdnhCSHlFeFdUM1k?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-28T19:27+09:00",
+   "companies": [],
+   "type": "해외 주요 해킹",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C4f63d2e3"
+  },
+  {
+   "id": "b9a6339a6555",
+   "title": "이번엔 교보증권…해킹으로 고객·임직원 992명 정보 털렸다",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYmxjR3FwT3l2WmdScnJ4N0ZfOG8wdGcxdXpfYUFQYUNlX181NVp5V3dCREo5S2Item1RQ2R0b29TTm84b2xKQmVMTkZjajBia25nUUo2SjQ5b1E4dkY4?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-28T18:43+09:00",
+   "companies": [
+    "교보증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 992,
+     "unit": "명",
+     "text": "992명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C566100f6"
+  },
+  {
+   "id": "f9994df68aa3",
+   "title": "금융권 해킹 피해 또 터졌다…교보증권 고객·임직원 992명 개인정보 유출",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jRXNaOTdYTEhlcEs1VWF1VkVkS2xhNC0zRGZfUGU3QXJtQlFrY2NLLUdtLVdpNzJwVEJnMVZIekI3LUV0WFpxQzFzMGk2VmRkMEhYLUpn?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-28T17:29+09:00",
+   "companies": [
+    "교보증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 992,
+     "unit": "명",
+     "text": "992명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C566100f6"
+  },
+  {
+   "id": "ef68de7e5ba9",
+   "title": "교보증권도 해킹 피해…고객·임직원 992명 정보 유출",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261228116500008",
+   "url_kind": "original",
+   "published": "2026-12-28T15:29+09:00",
+   "companies": [
+    "교보증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 992,
+     "unit": "명",
+     "text": "992명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C566100f6"
+  },
+  {
+   "id": "f6dc53b9e226",
+   "title": "금융당국, 코인 상장심사에 '양자 해킹' 대응력 반영…법제화 추진",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xU1E1aWVkVXpGYTNmNHRhSzBFdURZaWZ6cjRfQU02bzFkb1N0VE1uSHE0QVE0MTUwVDFYaERXaE4yVlVZclFSMU1qaFpKcTNuZ04ycTdIdWxKbGpoWDlJb1B3?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-28T15:00+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C7f9518c9"
+  },
+  {
+   "id": "eba3803c335b",
+   "title": "토스도 해킹 피해…토스뱅크 등 인터넷은행 3사 보안 괜찮나",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261228_0003925793",
+   "url_kind": "original",
+   "published": "2026-12-28T13:34+09:00",
+   "companies": [
+    "토스뱅크",
+    "비바리퍼블리카(토스)"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C903f50ae"
+  },
+  {
+   "id": "4956780454f9",
+   "title": "해킹 협박에 멈췄던 고팍스, 입출금 한달반 만에 재개…매매 일정은 미정",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84OUJGMHdMNXlVaWZKVkJyOTB6ZWpVWk5Bb0gzaVVLcDB1cFd0bng0MFR1b1NvOXpUMHpBQ2c2czV3aVpva19kcUppbkFzZW9xUjNqbWxpYWg4N1FlRlRzYVhrWU9nZw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-28T12:56+09:00",
+   "companies": [
+    "고팍스"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-023",
+   "cluster_id": "C5c8f4ef8"
+  },
+  {
+   "id": "f718037e5ad9",
+   "title": "AI 대부' 힌턴 \"내년엔 체르노빌급 사고 날 수도\"…7월 해킹은 '초기 경고'",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxeklsZEZOenM2NFNKZ1d4Z0R2ZEpaSk1obXFtZ1U3a0g2YU82ei1HTmtmYkdtdERGWWR2Rk1IM1NmR2JkNmZoQ0oxZ3NTZ1NnU2Y4UklkeTVQUlI1Z1ppU9IBeEFVX3lxTFBNV2ZDalNXMENDclktY1NuOC1TZjRjcGViVVI5WGVadnVQcHc3RVBHMURaQnFaMmNQbE9yNlJ2a3JzWnJEVGIxUDBRYndaaXk5SDJZT25WTlVkOUtVN2ppODF2OVdjNWZZalByc2JIVHl2Z2p6MHZseA?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-28T11:55+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Ca261eb8c"
+  },
+  {
    "id": "9da229b9d2dd",
    "title": "금융보안원, 침해사고 대응 조직 확대…AI 위협 대응 강화",
    "outlet": "연합뉴스",
@@ -71,6 +234,20 @@
    "feed": "publisher_rss",
    "incident_id": null,
    "cluster_id": "Cee8f214d"
+  },
+  {
+   "id": "7c93efb341f5",
+   "title": "금융권 줄줄이 해킹당하는데…'매출 3% 과징금' 입법은 해 넘기나",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JZjRmdkF6UlQ1SThGV3JLUWZxNUhUbHJyWVFUOXZDQlFGQUExNmdmSndUWE1zUWpTSmNaVExVTzFBdmxFY1FFNjQzTi0xaUFxdjY0U2lSSUM5ckNMYWhhTDJB?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-28T05:00+09:00",
+   "companies": [],
+   "type": "과징금 및 제재",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C659b2ed9"
   },
   {
    "id": "3b7c0bd5ca0f",
@@ -15080,8 +15257,86 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-28T11:53:58+09:00",
+ "updated": "2026-12-28T20:39:50+09:00",
  "clusters": [
+  {
+   "id": "Cdeee63e1",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "6591ae2456f4"
+   ],
+   "first": "2026-12-28T20:07+09:00",
+   "last": "2026-12-28T20:07+09:00",
+   "head_title": "교보증권, 992명 개인정보 유출…긴급 보안 조치"
+  },
+  {
+   "id": "C4f63d2e3",
+   "incident_id": null,
+   "type": "해외 주요 해킹",
+   "members": [
+    "768cae37ca79"
+   ],
+   "first": "2026-12-28T19:27+09:00",
+   "last": "2026-12-28T19:27+09:00",
+   "head_title": "[단독] AI 해킹에 중국 은행권 비상…기업 자금 수백만 위안 털렸다｜Global Money Club"
+  },
+  {
+   "id": "C566100f6",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "ef68de7e5ba9",
+    "f9994df68aa3",
+    "b9a6339a6555"
+   ],
+   "first": "2026-12-28T15:29+09:00",
+   "last": "2026-12-28T18:43+09:00",
+   "head_title": "교보증권도 해킹 피해…고객·임직원 992명 정보 유출"
+  },
+  {
+   "id": "C7f9518c9",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "f6dc53b9e226"
+   ],
+   "first": "2026-12-28T15:00+09:00",
+   "last": "2026-12-28T15:00+09:00",
+   "head_title": "금융당국, 코인 상장심사에 '양자 해킹' 대응력 반영…법제화 추진"
+  },
+  {
+   "id": "C903f50ae",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "eba3803c335b"
+   ],
+   "first": "2026-12-28T13:34+09:00",
+   "last": "2026-12-28T13:34+09:00",
+   "head_title": "토스도 해킹 피해…토스뱅크 등 인터넷은행 3사 보안 괜찮나"
+  },
+  {
+   "id": "C5c8f4ef8",
+   "incident_id": "HW-2026-023",
+   "type": "신규 해킹 사고",
+   "members": [
+    "4956780454f9"
+   ],
+   "first": "2026-12-28T12:56+09:00",
+   "last": "2026-12-28T12:56+09:00"
+  },
+  {
+   "id": "Ca261eb8c",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "f718037e5ad9"
+   ],
+   "first": "2026-12-28T11:55+09:00",
+   "last": "2026-12-28T11:55+09:00",
+   "head_title": "AI 대부' 힌턴 \"내년엔 체르노빌급 사고 날 수도\"…7월 해킹은 '초기 경고'"
+  },
   {
    "id": "C54d5bba3",
    "incident_id": "HW-2026-032",
@@ -15123,6 +15378,17 @@
    "first": "2026-12-28T06:45+09:00",
    "last": "2026-12-28T06:45+09:00",
    "head_title": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축"
+  },
+  {
+   "id": "C659b2ed9",
+   "incident_id": null,
+   "type": "과징금 및 제재",
+   "members": [
+    "7c93efb341f5"
+   ],
+   "first": "2026-12-28T05:00+09:00",
+   "last": "2026-12-28T05:00+09:00",
+   "head_title": "금융권 줄줄이 해킹당하는데…'매출 3% 과징금' 입법은 해 넘기나"
   },
   {
    "id": "Cddc78dfc",

@@ -1,6 +1,59 @@
 {
  "items": [
   {
+   "key": "new|토스뱅크|2026-53",
+   "kind": "신규 사고 후보",
+   "company": "토스뱅크",
+   "status": "pending",
+   "created": "2026-12-28T20:39+09:00",
+   "articles": [
+    {
+     "id": "eba3803c335b",
+     "title": "토스도 해킹 피해…토스뱅크 등 인터넷은행 3사 보안 괜찮나",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261228_0003925793",
+     "published": "2026-12-28T13:34+09:00"
+    }
+   ]
+  },
+  {
+   "key": "new|교보증권|2026-53",
+   "kind": "신규 사고 후보",
+   "company": "교보증권",
+   "status": "pending",
+   "created": "2026-12-28T20:39+09:00",
+   "articles": [
+    {
+     "id": "6591ae2456f4",
+     "title": "교보증권, 992명 개인정보 유출…긴급 보안 조치",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261228_0003926613",
+     "published": "2026-12-28T20:07+09:00"
+    },
+    {
+     "id": "b9a6339a6555",
+     "title": "이번엔 교보증권…해킹으로 고객·임직원 992명 정보 털렸다",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNYmxjR3FwT3l2WmdScnJ4N0ZfOG8wdGcxdXpfYUFQYUNlX181NVp5V3dCREo5S2Item1RQ2R0b29TTm84b2xKQmVMTkZjajBia25nUUo2SjQ5b1E4dkY4?oc=5",
+     "published": "2026-12-28T18:43+09:00"
+    },
+    {
+     "id": "f9994df68aa3",
+     "title": "금융권 해킹 피해 또 터졌다…교보증권 고객·임직원 992명 개인정보 유출",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jRXNaOTdYTEhlcEs1VWF1VkVkS2xhNC0zRGZfUGU3QXJtQlFrY2NLLUdtLVdpNzJwVEJnMVZIekI3LUV0WFpxQzFzMGk2VmRkMEhYLUpn?oc=5",
+     "published": "2026-12-28T17:29+09:00"
+    },
+    {
+     "id": "ef68de7e5ba9",
+     "title": "교보증권도 해킹 피해…고객·임직원 992명 정보 유출",
+     "outlet": "연합뉴스",
+     "url": "https://www.yna.co.kr/view/AKR20261228116500008",
+     "published": "2026-12-28T15:29+09:00"
+    }
+   ]
+  },
+  {
    "key": "new|비바리퍼블리카(토스)|2026-52",
    "kind": "신규 사고 후보",
    "company": "비바리퍼블리카(토스)",
