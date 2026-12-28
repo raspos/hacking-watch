@@ -1,6 +1,78 @@
 {
  "articles": [
   {
+   "id": "9da229b9d2dd",
+   "title": "금융보안원, 침해사고 대응 조직 확대…AI 위협 대응 강화",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261228073300002",
+   "url_kind": "original",
+   "published": "2026-12-28T11:21+09:00",
+   "companies": [
+    "금융보안원"
+   ],
+   "type": "추가 피해 발생",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-032",
+   "cluster_id": "C54d5bba3"
+  },
+  {
+   "id": "3c43092a9a1c",
+   "title": "금융보안원, AI 보안 대응 조직 개편…정보보호 조직 독립",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261228_0003925655",
+   "url_kind": "original",
+   "published": "2026-12-28T11:16+09:00",
+   "companies": [
+    "금융보안원"
+   ],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-032",
+   "cluster_id": "C5dc35afd"
+  },
+  {
+   "id": "e593db37a0e8",
+   "title": "단돈 4만원에 금융기관 25곳 노렸다…해킹 의사결정까지 AI가 한다",
+   "outlet": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zWjdHZG5MMzJPOHlINll0QzRIdEhlRjdFaWxUTkNfTXRXOENsNWtMaldSOGlpekRYS1dKOWlxX25hckNoNWY3amRfZVBXTWdMeW1kQzE2eDQ5dHRaakJOeNIBeEFVX3lxTE1PcUVqUS1ZWkdnNDkzd1RDZE1DYnRXR0lQQkF4RjUyMGpMa2dxVEhOOFJodGdDV2VDaEEwLUt2X1Y2SWdCbDZKeDNUa1d2dVVVaDNRUkVkX0ttZW45Y2xEazltT29jUng2X29hLUVjR3h0Mm1ieHFsRw?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-28T10:09+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 40000,
+     "unit": "원",
+     "text": "4만원"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C94f0cdab"
+  },
+  {
+   "id": "c4615100132d",
+   "title": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261224146500002",
+   "url_kind": "original",
+   "published": "2026-12-28T06:45+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 8,
+     "unit": "건",
+     "text": "8건"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cee8f214d"
+  },
+  {
    "id": "3b7c0bd5ca0f",
    "title": "토스도 해킹 피해…계열사·제휴업체 임직원 개인정보 유출",
    "outlet": "연합뉴스",
@@ -15008,8 +15080,50 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-28T03:55:35+09:00",
+ "updated": "2026-12-28T11:53:58+09:00",
  "clusters": [
+  {
+   "id": "C54d5bba3",
+   "incident_id": "HW-2026-032",
+   "type": "추가 피해 발생",
+   "members": [
+    "9da229b9d2dd"
+   ],
+   "first": "2026-12-28T11:21+09:00",
+   "last": "2026-12-28T11:21+09:00"
+  },
+  {
+   "id": "C5dc35afd",
+   "incident_id": "HW-2026-032",
+   "type": "보안 정책",
+   "members": [
+    "3c43092a9a1c"
+   ],
+   "first": "2026-12-28T11:16+09:00",
+   "last": "2026-12-28T11:16+09:00"
+  },
+  {
+   "id": "C94f0cdab",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "e593db37a0e8"
+   ],
+   "first": "2026-12-28T10:09+09:00",
+   "last": "2026-12-28T10:09+09:00",
+   "head_title": "단돈 4만원에 금융기관 25곳 노렸다…해킹 의사결정까지 AI가 한다"
+  },
+  {
+   "id": "Cee8f214d",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "c4615100132d"
+   ],
+   "first": "2026-12-28T06:45+09:00",
+   "last": "2026-12-28T06:45+09:00",
+   "head_title": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축"
+  },
   {
    "id": "Cddc78dfc",
    "incident_id": null,
