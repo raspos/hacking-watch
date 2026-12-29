@@ -1,6 +1,29 @@
 {
  "items": [
   {
+   "key": "new|토스증권|2026-53",
+   "kind": "신규 사고 후보",
+   "company": "토스증권",
+   "status": "pending",
+   "created": "2026-12-29T20:06+09:00",
+   "articles": [
+    {
+     "id": "bbfe3b89e2ba",
+     "title": "토스증권, 임직원 등 997명 개인정보 유출…이름·계좌번호 포함",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBabnhhMXZnaFEyRlFSaFZMQ2lBWWxyWWdVakxmWE11c0RPUlNHYXk4RHA5aml1UG9vcGVOMnVRLURyaXdpU2o4U2J3V3JJUUI0WmUtYXo4dVhweVVsU3E0?oc=5",
+     "published": "2026-12-29T17:23+09:00"
+    },
+    {
+     "id": "b817d024ac78",
+     "title": "토스증권, 임직원 등 997명 개인정보 유출…관계기관 신고",
+     "outlet": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261229_0003927951",
+     "published": "2026-12-29T15:44+09:00"
+    }
+   ]
+  },
+  {
    "key": "new|토스뱅크|2026-53",
    "kind": "신규 사고 후보",
    "company": "토스뱅크",

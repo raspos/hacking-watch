@@ -1,6 +1,146 @@
 {
  "articles": [
   {
+   "id": "18221c571a54",
+   "title": "대한의사협회, 홈페이지 해킹으로 회원 이름·면허번호 등 유출",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261229176200530",
+   "url_kind": "original",
+   "published": "2026-12-29T19:37+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C066d07da"
+  },
+  {
+   "id": "739578415983",
+   "title": "법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261229170300004",
+   "url_kind": "original",
+   "published": "2026-12-29T18:30+09:00",
+   "companies": [],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 398000,
+     "unit": "건",
+     "text": "39만8천건"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cef77fe17"
+  },
+  {
+   "id": "e5bf70c44a70",
+   "title": "법무부 출입국 홈페이지서 개인정보 40만건 유출 추정…\"경찰 수사 적극 협조\"",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85MTd2Wl9OdDVWTk1aZzJteWRTYlJtR21GXzZVZWtYNDZ4R2NfV3hnQWtUbXpIdS0xdjBvUlk0VjVZZ3hkdV9EdDE5bXU4MmNjdFRHZVowTEZxSHkwYV9lLURZa3g?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-29T18:23+09:00",
+   "companies": [],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 400000,
+     "unit": "건",
+     "text": "40만건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C1edcc556"
+  },
+  {
+   "id": "bbfe3b89e2ba",
+   "title": "토스증권, 임직원 등 997명 개인정보 유출…이름·계좌번호 포함",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBabnhhMXZnaFEyRlFSaFZMQ2lBWWxyWWdVakxmWE11c0RPUlNHYXk4RHA5aml1UG9vcGVOMnVRLURyaXdpU2o4U2J3V3JJUUI0WmUtYXo4dVhweVVsU3E0?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-29T17:23+09:00",
+   "companies": [
+    "토스증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 997,
+     "unit": "명",
+     "text": "997명"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C434be3a7"
+  },
+  {
+   "id": "b817d024ac78",
+   "title": "토스증권, 임직원 등 997명 개인정보 유출…관계기관 신고",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261229_0003927951",
+   "url_kind": "original",
+   "published": "2026-12-29T15:44+09:00",
+   "companies": [
+    "토스증권"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [
+    {
+     "value": 997,
+     "unit": "명",
+     "text": "997명"
+    }
+   ],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C434be3a7"
+  },
+  {
+   "id": "171125c04f00",
+   "title": "금융사 한곳서 탐지한 해킹정보, 전 금융권 실시간 공유",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261229083500002",
+   "url_kind": "original",
+   "published": "2026-12-29T12:00+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cfac53687"
+  },
+  {
+   "id": "beacd0456814",
+   "title": "해킹 정보 실시간 공유…금감원, '위협정보 공유 플랫폼' 가동",
+   "outlet": "뉴시스",
+   "url": "https://www.newsis.com/view/NISX20261229_0003927244",
+   "url_kind": "original",
+   "published": "2026-12-29T12:00+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Ce1ff8242"
+  },
+  {
+   "id": "b5fef1432a05",
+   "title": "해킹에 뚫린 금융권, 공격정보 '실시간 공유'…대형사 52곳부터",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuMmRYcHcyUUNBVkVWejNfSFlQMXNqVWVWUVdQdGlLSF9hM0J3dTJkY0Z3Y3pOY3JCSHlUQ1ZaMWg3dlY1a2VqdEJsVktmNGpMQnNaMjRUTlYyREpBczR3NDVB?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-29T12:00+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cb43994ab"
+  },
+  {
    "id": "6591ae2456f4",
    "title": "교보증권, 992명 개인정보 유출…긴급 보안 조치",
    "outlet": "뉴시스",
@@ -15257,8 +15397,86 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-29T08:52:01+09:00",
+ "updated": "2026-12-29T20:06:57+09:00",
  "clusters": [
+  {
+   "id": "C066d07da",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "18221c571a54"
+   ],
+   "first": "2026-12-29T19:37+09:00",
+   "last": "2026-12-29T19:37+09:00",
+   "head_title": "대한의사협회, 홈페이지 해킹으로 회원 이름·면허번호 등 유출"
+  },
+  {
+   "id": "Cef77fe17",
+   "incident_id": null,
+   "type": "피해 규모 확인",
+   "members": [
+    "739578415983"
+   ],
+   "first": "2026-12-29T18:30+09:00",
+   "last": "2026-12-29T18:30+09:00",
+   "head_title": "법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출"
+  },
+  {
+   "id": "C1edcc556",
+   "incident_id": null,
+   "type": "피해 규모 확인",
+   "members": [
+    "e5bf70c44a70"
+   ],
+   "first": "2026-12-29T18:23+09:00",
+   "last": "2026-12-29T18:23+09:00",
+   "head_title": "법무부 출입국 홈페이지서 개인정보 40만건 유출 추정…\"경찰 수사 적극 협조\""
+  },
+  {
+   "id": "C434be3a7",
+   "incident_id": null,
+   "type": "신규 해킹 사고",
+   "members": [
+    "b817d024ac78",
+    "bbfe3b89e2ba"
+   ],
+   "first": "2026-12-29T15:44+09:00",
+   "last": "2026-12-29T17:23+09:00",
+   "head_title": "토스증권, 임직원 등 997명 개인정보 유출…관계기관 신고"
+  },
+  {
+   "id": "Cfac53687",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "171125c04f00"
+   ],
+   "first": "2026-12-29T12:00+09:00",
+   "last": "2026-12-29T12:00+09:00",
+   "head_title": "금융사 한곳서 탐지한 해킹정보, 전 금융권 실시간 공유"
+  },
+  {
+   "id": "Ce1ff8242",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "beacd0456814"
+   ],
+   "first": "2026-12-29T12:00+09:00",
+   "last": "2026-12-29T12:00+09:00",
+   "head_title": "해킹 정보 실시간 공유…금감원, '위협정보 공유 플랫폼' 가동"
+  },
+  {
+   "id": "Cb43994ab",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "b5fef1432a05"
+   ],
+   "first": "2026-12-29T12:00+09:00",
+   "last": "2026-12-29T12:00+09:00",
+   "head_title": "해킹에 뚫린 금융권, 공격정보 '실시간 공유'…대형사 52곳부터"
+  },
   {
    "id": "Cdeee63e1",
    "incident_id": null,
