@@ -1,6 +1,36 @@
 {
  "articles": [
   {
+   "id": "136d567832c7",
+   "title": "우리은행, 정보 유출 12시간 전 공격 탐지…서비스 중단까지는 '40시간'",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YUVdudlJ3SWdCQV9PLUU3eXBpT2VMTHA5NlFFSzh1dHBMZ3JVa2NyMVhwaFdOWEh1eHJuNlUyc2N0eWlUUzdRTWVhOFI2cW1fSDJqQ2dJd2ZGUGpUZHNQX29B?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-30T10:20+09:00",
+   "companies": [
+    "우리은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-050",
+   "cluster_id": "C30586a24"
+  },
+  {
+   "id": "5dca24998f5d",
+   "title": "'정보보호·포용금융·AX'…4대 금융지주 조직개편으로 본 2027년 경영 전략",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52ckZRbkQyUXBpNDBGUWtCMTR1M1lYYnB3OTlBZk9NNEY1bmZTRDlzYXpVZDBzcmRseUdVbzlhZjhOVmVYY3FwRXNzMHphM2Q1Y3VMRmdzNjJ5aUJsMVEyUjNR?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-30T06:10+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C37aaca6e"
+  },
+  {
    "id": "2c8140208e5c",
    "title": "법무부 출입국 홈페이지 해킹…외국인 개인정보 39만8000건 유출 추정",
    "outlet": "중앙일보",
@@ -15431,8 +15461,29 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-30T06:16:48+09:00",
+ "updated": "2026-12-30T12:34:05+09:00",
  "clusters": [
+  {
+   "id": "C30586a24",
+   "incident_id": "HW-2026-050",
+   "type": "신규 해킹 사고",
+   "members": [
+    "136d567832c7"
+   ],
+   "first": "2026-12-30T10:20+09:00",
+   "last": "2026-12-30T10:20+09:00"
+  },
+  {
+   "id": "C37aaca6e",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "5dca24998f5d"
+   ],
+   "first": "2026-12-30T06:10+09:00",
+   "last": "2026-12-30T06:10+09:00",
+   "head_title": "'정보보호·포용금융·AX'…4대 금융지주 조직개편으로 본 2027년 경영 전략"
+  },
   {
    "id": "Cef77fe17",
    "incident_id": null,
