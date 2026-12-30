@@ -1,6 +1,67 @@
 {
  "articles": [
   {
+   "id": "9fb2107acd97",
+   "title": "하나은행 인니지점서 14억 비정상 자금이체…해킹 가능성",
+   "outlet": "중앙일보",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TOUF0R1N2OUh4bGJzalpWeWM2a2pKcFNwcFhBaklUc0xVOUYzUGVNWFpEUkkycmRVTDJ0ZFFGR0VNelA3TWJydnY2WWJIc2otUUNFNnhB?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-30T20:53+09:00",
+   "companies": [
+    "하나은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": "HW-2026-012",
+   "dup_of": "dfe195a02a4e",
+   "cluster_id": "C794a6c34"
+  },
+  {
+   "id": "1514cf5f9ba1",
+   "title": "법무부, 출입국 홈페이지 사이버공격에 \"시스템 전면 개편\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261230169800004",
+   "url_kind": "original",
+   "published": "2026-12-30T18:46+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C0f9737ac"
+  },
+  {
+   "id": "dfe195a02a4e",
+   "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261230166300002",
+   "url_kind": "original",
+   "published": "2026-12-30T18:08+09:00",
+   "companies": [
+    "하나은행"
+   ],
+   "type": "신규 해킹 사고",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": "HW-2026-012",
+   "cluster_id": "C794a6c34"
+  },
+  {
+   "id": "228f3a30db53",
+   "title": "中공안 \"은행-기업 직결망 해킹 피해 다수…예방조치 취해야\"",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uVW03YjczVG05bkdraTRrMWRnZUtYMFY3VzBWaHpwRkRUaVFWS1RRbldaS3RScW9Yb1RNVWJIMk9HRGdKc1Z6amlUOFltVFBSRmF3MDEwTWNtSE3SAWBBVV95cUxNRXRZaGFheG1NUGdwWmJFNnFNNEh0eWRabk1PZ1VLOUlGWW1GVS10N21BWWd4T2ZFN2pNcV9WNEtlWDRzczB2VHVuNlFjd2lMbUtrNks5M2wxZk0yN052RXk?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-30T10:58+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cf2442016"
+  },
+  {
    "id": "136d567832c7",
    "title": "우리은행, 정보 유출 12시간 전 공격 탐지…서비스 중단까지는 '40시간'",
    "outlet": "뉴스1",
@@ -15461,8 +15522,40 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-30T12:34:05+09:00",
+ "updated": "2026-12-31T02:04:47+09:00",
  "clusters": [
+  {
+   "id": "C0f9737ac",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "1514cf5f9ba1"
+   ],
+   "first": "2026-12-30T18:46+09:00",
+   "last": "2026-12-30T18:46+09:00",
+   "head_title": "법무부, 출입국 홈페이지 사이버공격에 \"시스템 전면 개편\""
+  },
+  {
+   "id": "C794a6c34",
+   "incident_id": "HW-2026-012",
+   "type": "신규 해킹 사고",
+   "members": [
+    "dfe195a02a4e"
+   ],
+   "first": "2026-12-30T18:08+09:00",
+   "last": "2026-12-30T18:08+09:00"
+  },
+  {
+   "id": "Cf2442016",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "228f3a30db53"
+   ],
+   "first": "2026-12-30T10:58+09:00",
+   "last": "2026-12-30T10:58+09:00",
+   "head_title": "中공안 \"은행-기업 직결망 해킹 피해 다수…예방조치 취해야\""
+  },
   {
    "id": "C30586a24",
    "incident_id": "HW-2026-050",

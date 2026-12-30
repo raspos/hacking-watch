@@ -1,6 +1,22 @@
 {
  "runs": [
   {
+   "started": "2026-12-31T02:03:20+09:00",
+   "finished": "2026-12-31T02:04:48+09:00",
+   "mode": "regular",
+   "queries": 36,
+   "google_cursor": 403,
+   "attempts": {
+    "www.yna.co.kr": 3,
+    "www.newsis.com": 3,
+    "news.google.com": 36
+   },
+   "holds": {},
+   "fetched": 43,
+   "added": 4,
+   "errors": []
+  },
+  {
    "started": "2026-12-30T12:32:39+09:00",
    "finished": "2026-12-30T12:34:05+09:00",
    "mode": "regular",
