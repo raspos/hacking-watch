@@ -1,6 +1,20 @@
 {
  "articles": [
   {
+   "id": "6b9a3b363e25",
+   "title": "금융권은 AI 해킹, 클라우드는 연쇄 유출…공장까지 멈춘 2026년",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OcXlOQ2s2enQ0Nl9PT1JkNEpEV3pjOXd0QXNIXzFSUXVtUTBHV05sbUVNVDVDV20xRk9TQ1EzRWtUWHNEMGpsNFZ1T0ZENWdFRVYwdmVsUEsxc0NnS1Y1ZW1UTHZkQ1U?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-31T06:01+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C86adbc84"
+  },
+  {
    "id": "9fb2107acd97",
    "title": "하나은행 인니지점서 14억 비정상 자금이체…해킹 가능성",
    "outlet": "중앙일보",
@@ -14,8 +28,8 @@
    "figures": [],
    "feed": "google_news",
    "incident_id": "HW-2026-012",
-   "dup_of": "dfe195a02a4e",
-   "cluster_id": "C794a6c34"
+   "cluster_id": "C794a6c34",
+   "dup_of": "dfe195a02a4e"
   },
   {
    "id": "1514cf5f9ba1",
@@ -32,6 +46,26 @@
    "cluster_id": "C0f9737ac"
   },
   {
+   "id": "b08402ec256f",
+   "title": "법무부, 개인정보 40만 건 유출에…출입국 홈페이지 재구축",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4ZlNESWFpVHljRGIyeVQxWWxEampTNjc5X0xWWXpsWmY4SklobTlFbThhNlg5YWRVUDEtelFhTjFsXzNDZjZIWDBsaDdSdkFzNkh4X1Rra29FVXVySFNoMFpFMEk?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-30T18:16+09:00",
+   "companies": [],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 400000,
+     "unit": "건",
+     "text": "40만 건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cef77fe17"
+  },
+  {
    "id": "dfe195a02a4e",
    "title": "하나은행 인니지점서 14억 비정상이체…해킹 가능성",
    "outlet": "연합뉴스",
@@ -46,6 +80,20 @@
    "feed": "publisher_rss",
    "incident_id": "HW-2026-012",
    "cluster_id": "C794a6c34"
+  },
+  {
+   "id": "e5b4bee5833a",
+   "title": "佛 하원 홈페이지 접속하니 분홍 머리 캐릭터가…해킹에 마비",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95Uk1iUVBXOW5IVnV0Y3JXVkhGV1hTQ1JNaENpVkhCbVZYYUo2NU1lOFlFdF9qNm0tNzNyYThUbHJ3MmpTc2RzUW9WS1JGU09oTXhr?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-30T17:06+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C80546d6c"
   },
   {
    "id": "228f3a30db53",
@@ -148,6 +196,26 @@
   {
    "id": "e5bf70c44a70",
    "title": "법무부 출입국 홈페이지서 개인정보 40만건 유출 추정…\"경찰 수사 적극 협조\"",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85MTd2Wl9OdDVWTk1aZzJteWRTYlJtR21GXzZVZWtYNDZ4R2NfV3hnQWtUbXpIdS0xdjBvUlk0VjVZZ3hkdV9EdDE5bXU4MmNjdFRHZVowTEZxSHkwYV9lLURZa3g?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-29T18:23+09:00",
+   "companies": [],
+   "type": "피해 규모 확인",
+   "figures": [
+    {
+     "value": 400000,
+     "unit": "건",
+     "text": "40만건"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C1edcc556"
+  },
+  {
+   "id": "d3819f1d8586",
+   "title": "법무부 출입국 홈페이지서 개인정보 40만건 유출 추정…국적·여권번호 등 피해",
    "outlet": "뉴스1",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85MTd2Wl9OdDVWTk1aZzJteWRTYlJtR21GXzZVZWtYNDZ4R2NfV3hnQWtUbXpIdS0xdjBvUlk0VjVZZ3hkdV9EdDE5bXU4MmNjdFRHZVowTEZxSHkwYV9lLURZa3g?oc=5",
    "url_kind": "google_redirect",
@@ -15522,8 +15590,19 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-31T02:04:47+09:00",
+ "updated": "2026-12-31T12:44:56+09:00",
  "clusters": [
+  {
+   "id": "C86adbc84",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "6b9a3b363e25"
+   ],
+   "first": "2026-12-31T06:01+09:00",
+   "last": "2026-12-31T06:01+09:00",
+   "head_title": "금융권은 AI 해킹, 클라우드는 연쇄 유출…공장까지 멈춘 2026년"
+  },
   {
    "id": "C0f9737ac",
    "incident_id": null,
@@ -15536,6 +15615,19 @@
    "head_title": "법무부, 출입국 홈페이지 사이버공격에 \"시스템 전면 개편\""
   },
   {
+   "id": "Cef77fe17",
+   "incident_id": null,
+   "type": "피해 규모 확인",
+   "members": [
+    "739578415983",
+    "2c8140208e5c",
+    "b08402ec256f"
+   ],
+   "first": "2026-12-29T18:30+09:00",
+   "last": "2026-12-30T18:16+09:00",
+   "head_title": "법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출"
+  },
+  {
    "id": "C794a6c34",
    "incident_id": "HW-2026-012",
    "type": "신규 해킹 사고",
@@ -15544,6 +15636,17 @@
    ],
    "first": "2026-12-30T18:08+09:00",
    "last": "2026-12-30T18:08+09:00"
+  },
+  {
+   "id": "C80546d6c",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "e5b4bee5833a"
+   ],
+   "first": "2026-12-30T17:06+09:00",
+   "last": "2026-12-30T17:06+09:00",
+   "head_title": "佛 하원 홈페이지 접속하니 분홍 머리 캐릭터가…해킹에 마비"
   },
   {
    "id": "Cf2442016",
@@ -15578,18 +15681,6 @@
    "head_title": "'정보보호·포용금융·AX'…4대 금융지주 조직개편으로 본 2027년 경영 전략"
   },
   {
-   "id": "Cef77fe17",
-   "incident_id": null,
-   "type": "피해 규모 확인",
-   "members": [
-    "739578415983",
-    "2c8140208e5c"
-   ],
-   "first": "2026-12-29T18:30+09:00",
-   "last": "2026-12-29T19:57+09:00",
-   "head_title": "법무부 출입국 관련 홈페이지 해킹…외국인 개인정보 39만8천건 유출"
-  },
-  {
    "id": "C066d07da",
    "incident_id": null,
    "type": "보안 정책",
@@ -15605,7 +15696,8 @@
    "incident_id": null,
    "type": "피해 규모 확인",
    "members": [
-    "e5bf70c44a70"
+    "e5bf70c44a70",
+    "d3819f1d8586"
    ],
    "first": "2026-12-29T18:23+09:00",
    "last": "2026-12-29T18:23+09:00",
