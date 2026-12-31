@@ -1,6 +1,40 @@
 {
  "articles": [
   {
+   "id": "dd4e562a1fc8",
+   "title": "연말연시 해킹 경계령…금감원, 전 금융권 대비태세 강화 주문",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261231131200002",
+   "url_kind": "original",
+   "published": "2026-12-31T16:28+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cd1672174"
+  },
+  {
+   "id": "ca90657267dc",
+   "title": "올해 아시아 은행 4곳서 해킹에 266억원 털려",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Kc1ctakdCQ3ZELW9zUjk1amk0WDZkNzN0QWlIaE8zdVhqWHJPX1pzalpBakV6NXRYSWNFbUpLTEtDdnhQSUJyMlNKa2RZd0tzNG1XV2gzWE5ucHfSAWBBVV95cUxONkp2N2VueTJ3bmViaWF1X0FTOEhLbEhyQm9qZVhtZDdLRjQ4VktyUlhQZjRjUkxIVFRRaktRd0xNVUxJQU9VSkZWX1Z1V3U3anE1UFM2WElKWXNhRFBKd1I?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2026-12-31T15:23+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [
+    {
+     "value": 26600000000,
+     "unit": "원",
+     "text": "266억원"
+    }
+   ],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C23a2c292"
+  },
+  {
    "id": "6b9a3b363e25",
    "title": "금융권은 AI 해킹, 클라우드는 연쇄 유출…공장까지 멈춘 2026년",
    "outlet": "뉴스1",
@@ -15590,8 +15624,30 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2026-12-31T12:44:56+09:00",
+ "updated": "2027-01-01T02:16:02+09:00",
  "clusters": [
+  {
+   "id": "Cd1672174",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "dd4e562a1fc8"
+   ],
+   "first": "2026-12-31T16:28+09:00",
+   "last": "2026-12-31T16:28+09:00",
+   "head_title": "연말연시 해킹 경계령…금감원, 전 금융권 대비태세 강화 주문"
+  },
+  {
+   "id": "C23a2c292",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "ca90657267dc"
+   ],
+   "first": "2026-12-31T15:23+09:00",
+   "last": "2026-12-31T15:23+09:00",
+   "head_title": "올해 아시아 은행 4곳서 해킹에 266억원 털려"
+  },
   {
    "id": "C86adbc84",
    "incident_id": null,
