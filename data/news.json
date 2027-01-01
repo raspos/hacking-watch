@@ -1,6 +1,62 @@
 {
  "articles": [
   {
+   "id": "f44bd7ccff24",
+   "title": "日 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20270101038200073",
+   "url_kind": "original",
+   "published": "2027-01-01T11:50+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "C246196e9"
+  },
+  {
+   "id": "c47514ce168f",
+   "title": "[5대 금융회장 전망] ④ AI 해킹의 진화…\"고객 금융자산 피해 우려\"",
+   "outlet": "연합뉴스",
+   "url": "https://www.yna.co.kr/view/AKR20261231163200002",
+   "url_kind": "original",
+   "published": "2027-01-01T06:01+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "publisher_rss",
+   "incident_id": null,
+   "cluster_id": "Cba80846c"
+  },
+  {
+   "id": "62e036fcc5c7",
+   "title": "이재근 KB금융 회장 \"올해 'ONE KB·리딩 플랫폼' 대전환…AI해킹 선제 대응\"",
+   "outlet": "뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wOTJ0SjA4OTRrU05tRk9BMERrTXlyS2xKS3pDTmQ1TzVmMUx0WjJLbXJhWTJIUzBjMzllaVhicDFmNFI4cmxqdXhZNngtX2c4TEJTc2w1cjBRQmlpQTYzNWNR?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2027-01-01T05:00+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "Cdecb7c7c"
+  },
+  {
+   "id": "9d9638f84e37",
+   "title": "네덜란드 은행들도 해킹 우려에 비상…서비스 제한 잇따라",
+   "outlet": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfeHc1RlR0NUlmQ2RNSDdoSEZaVzRVazNNWXVGSXpPcGJPd2xwRkR5bWZOWWpOeTlTNnl0c2NrRUJnYTVwUU0tUXdqU2tLMjFtQ21mLUU3UTJQMXPSAWBBVV95cUxNTVFEYTdOaF9lOGVJWEkzQXJQa2l3bHBKb1VVVjJVMldJb3B2WXBNRF9sbEczbTgwbXdDU2RsTF9yVktVOEpKZ3RzZUl0bEFWNWN3NUFkd1FqeWI5bi1Jc0s?oc=5",
+   "url_kind": "google_redirect",
+   "published": "2027-01-01T02:57+09:00",
+   "companies": [],
+   "type": "보안 정책",
+   "figures": [],
+   "feed": "google_news",
+   "incident_id": null,
+   "cluster_id": "C22592ca5"
+  },
+  {
    "id": "dd4e562a1fc8",
    "title": "연말연시 해킹 경계령…금감원, 전 금융권 대비태세 강화 주문",
    "outlet": "연합뉴스",
@@ -15624,8 +15680,52 @@
    "cluster_id": "Ca716fd38"
   }
  ],
- "updated": "2027-01-01T02:16:02+09:00",
+ "updated": "2027-01-01T12:51:14+09:00",
  "clusters": [
+  {
+   "id": "C246196e9",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "f44bd7ccff24"
+   ],
+   "first": "2027-01-01T11:50+09:00",
+   "last": "2027-01-01T11:50+09:00",
+   "head_title": "日 대형은행들, AI 해킹 대응해 필요없는 고객정보 폐기하기로"
+  },
+  {
+   "id": "Cba80846c",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "c47514ce168f"
+   ],
+   "first": "2027-01-01T06:01+09:00",
+   "last": "2027-01-01T06:01+09:00",
+   "head_title": "[5대 금융회장 전망] ④ AI 해킹의 진화…\"고객 금융자산 피해 우려\""
+  },
+  {
+   "id": "Cdecb7c7c",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "62e036fcc5c7"
+   ],
+   "first": "2027-01-01T05:00+09:00",
+   "last": "2027-01-01T05:00+09:00",
+   "head_title": "이재근 KB금융 회장 \"올해 'ONE KB·리딩 플랫폼' 대전환…AI해킹 선제 대응\""
+  },
+  {
+   "id": "C22592ca5",
+   "incident_id": null,
+   "type": "보안 정책",
+   "members": [
+    "9d9638f84e37"
+   ],
+   "first": "2027-01-01T02:57+09:00",
+   "last": "2027-01-01T02:57+09:00",
+   "head_title": "네덜란드 은행들도 해킹 우려에 비상…서비스 제한 잇따라"
+  },
   {
    "id": "Cd1672174",
    "incident_id": null,
