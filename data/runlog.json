@@ -1,6 +1,39 @@
 {
  "runs": [
   {
+   "started": "2027-01-02T02:29:30+09:00",
+   "finished": "2027-01-02T02:29:51+09:00",
+   "mode": "regular",
+   "queries": 36,
+   "google_cursor": 486,
+   "attempts": {
+    "www.yna.co.kr": 3,
+    "www.newsis.com": 3,
+    "news.google.com": 2
+   },
+   "holds": {
+    "news.google.com": {
+     "until": "2027-01-03T02:29:51.245591+09:00",
+     "streak": 3,
+     "reason": "HTTP 503"
+    }
+   },
+   "fetched": 4,
+   "added": 0,
+   "errors": [
+    {
+     "level": "error",
+     "where": "google:개인정보 유출 site:news1.kr when:3d",
+     "msg": "HTTPError 503"
+    },
+    {
+     "level": "error",
+     "where": "google:엘케이보험중개 해킹 OR 유출 when:7d",
+     "msg": "HTTPError 503"
+    }
+   ]
+  },
+  {
    "started": "2027-01-01T12:50:06+09:00",
    "finished": "2027-01-01T12:51:14+09:00",
    "mode": "regular",
