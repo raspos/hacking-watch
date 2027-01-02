@@ -1,6 +1,34 @@
 {
  "runs": [
   {
+   "started": "2027-01-02T12:31:30+09:00",
+   "finished": "2027-01-02T12:31:34+09:00",
+   "mode": "regular",
+   "queries": 36,
+   "google_cursor": 486,
+   "attempts": {
+    "www.yna.co.kr": 3,
+    "www.newsis.com": 3,
+    "news.google.com": 0
+   },
+   "holds": {
+    "news.google.com": {
+     "until": "2027-01-03T02:29:51.245591+09:00",
+     "streak": 3,
+     "reason": "HTTP 503"
+    }
+   },
+   "fetched": 4,
+   "added": 0,
+   "errors": [
+    {
+     "level": "error",
+     "where": "news.google.com",
+     "msg": "수집 보류 · HTTP 503 · 2027-01-03T02:29:51.245591+09:00 이후 재개"
+    }
+   ]
+  },
+  {
    "started": "2027-01-02T02:29:30+09:00",
    "finished": "2027-01-02T02:29:51+09:00",
    "mode": "regular",
